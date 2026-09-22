@@ -1,0 +1,33 @@
+{
+  "engineVersion": "2026.07.04",
+  "gameVersion": "Beyond All Reason test-31368-8379d65",
+  "gameGitCommit": "8379d65f1d67320dee116cf70a2c0e989c573dca",
+  "rapidPackageHash": "94e5ffea31d0f07f69e196472aeba83a",
+  "map": "Great Divide V1",
+  "replayID": "d2b6b16a453a0b1db4c263d5aa0bc683",
+  "sources": {
+    "engine": "https://github.com/beyond-all-reason/RecoilEngine/releases/download/2026.07.04/recoil_2026.07.04_amd64-linux.7z",
+    "gamePackage": "https://repos.beyondallreason.dev/byar/packages/94e5ffea31d0f07f69e196472aeba83a.sdp",
+    "rapidMaster": "https://repos.beyondallreason.dev/repos.gz",
+    "map": "https://zero-k.info/content/games/great_divide_v1.sd7"
+  },
+  "files": {
+    "engine.7z": {
+      "bytes": 32920431,
+      "sha256": "9824c2c38124e4b90a9b5f7c4e7200c3ea6503c0bd4bff0e0ff46212ec29dcab"
+    },
+    "great_divide_v1.sd7": {
+      "bytes": 32343238,
+      "sha256": "49c9dc7e3bd3fdb44288d54930820711c563336de67c7b6a6471b03d41dc2395"
+    },
+    "bar_sample.sdfz": {
+      "bytes": 229326,
+      "sha256": "250bb9e3135864c71c0460ba35524a86cca6c7d6b7f757dd1b9adfe4ec360e93"
+    },
+    "game_package.sdp": {
+      "bytes": 538365,
+      "sha256": "2ecd498a162f288806de753b79009e26581fd91b16db00cca64521394eddd1ac"
+    }
+  },
+  "note": "Input assets for the completed first-minute export. Custom code in this repository includes documentation and CLI cleanup after that run."
+}

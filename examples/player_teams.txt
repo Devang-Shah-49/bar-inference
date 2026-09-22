@@ -1,0 +1,5 @@
+[game]
+{
+  [player0] { team=0; spectator=0; }
+  [player1] { team=1; spectator=0; }
+}

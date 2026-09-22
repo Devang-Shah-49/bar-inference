@@ -1,0 +1,52 @@
+{
+  "all_20260101_0401": {
+    "total": 259469,
+    "last_start": "2026-03-31T23:59:11.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-01-01&date=2026-04-01&computeTotalResults=true&limit=1"
+  },
+  "all_20260401_0701": {
+    "total": 254264,
+    "last_start": "2026-06-30T23:58:59.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-04-01&date=2026-07-01&computeTotalResults=true&limit=1"
+  },
+  "all_20260701_0901": {
+    "total": 158910,
+    "last_start": "2026-08-31T23:57:59.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-07-01&date=2026-09-01&computeTotalResults=true&limit=1"
+  },
+  "all_20260901_22": {
+    "total": 50637,
+    "last_start": "2026-09-21T23:58:47.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-09-01&date=2026-09-22&computeTotalResults=true&limit=1"
+  },
+  "all_20260921": {
+    "total": 2087,
+    "last_start": "2026-09-21T23:58:47.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-09-21&computeTotalResults=true&limit=1"
+  },
+  "human_duel_20260101_20260922": {
+    "total": 92780,
+    "last_start": "2026-09-21T23:52:53.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-01-01&date=2026-09-22&limit=1&computeTotalResults=true&preset=duel&hasBots=false&endedNormally=true"
+  },
+  "human_duel_20260901_22": {
+    "total": 7005,
+    "last_start": "2026-09-21T23:52:53.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-09-01&date=2026-09-22&preset=duel&hasBots=false&endedNormally=true&computeTotalResults=true&limit=1"
+  },
+  "human_duel_20260921": {
+    "total": 271,
+    "last_start": "2026-09-21T23:52:53.000Z",
+    "url": "https://api.bar-rts.com/replays?date=2026-09-21&preset=duel&hasBots=false&endedNormally=true&computeTotalResults=true&limit=1"
+  },
+  "all_20260101_20260922_partition_sum": {
+    "total": 723280,
+    "component_files": [
+      "all_20260101_0401.json",
+      "all_20260401_0701.json",
+      "all_20260701_0901.json",
+      "all_20260901_22.json"
+    ],
+    "boundary_overlap_check": "Each component response ordered descending has its latest start strictly before its upper-date midnight, so no upper-boundary start exists in that component and no boundary overlap occurs."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "player_to_team": {
+    "1": 1,
+    "0": 0
+  },
+  "state_rows_all_teams": 5403,
+  "state_rows_human_teams": 3602,
+  "state_cadence_by_team": {
+    "0.0": {
+      "count": 1801,
+      "first_frame": 0.0,
+      "last_frame": 1800.0,
+      "nonconsecutive_gaps": 0,
+      "unique_frame_steps": [
+        1.0
+      ]
+    },
+    "1.0": {
+      "count": 1801,
+      "first_frame": 0.0,
+      "last_frame": 1800.0,
+      "nonconsecutive_gaps": 0,
+      "unique_frame_steps": [
+        1.0
+      ]
+    },
+    "2.0": {
+      "count": 1801,
+      "first_frame": 0.0,
+      "last_frame": 1800.0,
+      "nonconsecutive_gaps": 0,
+      "unique_frame_steps": [
+        1.0
+      ]
+    }
+  },
+  "paired_command_records": 36,
+  "paired_original_order_packets": 36,
+  "distinct_player_frame_action_groups": 19,
+  "paired_records_by_player": {
+    "0": 19,
+    "1": 17
+  },
+  "unmatched_commands_in_exported_frame_range": 0,
+  "pair_action_first_frame": 5,
+  "pair_action_last_frame": 1732,
+  "all_states_strictly_before_actions": true,
+  "visibility": "Current LOS plus allied units; radar-only contacts and last-seen memory omitted.",
+  "limits": [
+    "States are exported feature subsets, not serialized full engine state.",
+    "F-1 GameFrame snapshots precede the F-1 physics update, so are conservative earlier inputs, not exact decision-time views.",
+    "Actions are requested original network unit orders, not proofs of engine acceptance or distinct human decisions.",
+    "Same-frame order history, unsupported Lua/game actions, terrain features and observation memory need further work for a complete policy."
+  ]
+}

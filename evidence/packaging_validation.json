@@ -1,0 +1,35 @@
+{
+  "method": "Re-ran packaged parser on four downloaded replays and joined the frozen first-minute runtime output. This validation did not launch the engine again.",
+  "python": "3.12.14",
+  "replays": [
+    {
+      "replay_id": "d2b6b16a453a0b1db4c263d5aa0bc683",
+      "replay_sha256": "250bb9e3135864c71c0460ba35524a86cca6c7d6b7f757dd1b9adfe4ec360e93",
+      "command_records_through_first_gameover": 2802,
+      "command_and_packet_outputs_identical_to_original": true
+    },
+    {
+      "replay_id": "55c3b16aa49bc8dc07319a0c0f7e1a7c",
+      "replay_sha256": "72d92739936a4829c87e969f6275edb8f10d3a11d7a62445f861323dbf029fa4",
+      "command_records_through_first_gameover": 2230,
+      "command_and_packet_outputs_identical_to_original": true
+    },
+    {
+      "replay_id": "66bfb16a57c6308c0d0fc63aa1029b7a",
+      "replay_sha256": "1e3b9a418e51e3a0d94d3bab541a0afd774c7062c5cf8153f390cd45ab308e41",
+      "command_records_through_first_gameover": 14936,
+      "command_and_packet_outputs_identical_to_original": true
+    },
+    {
+      "replay_id": "77c1b16aae254c3828e41af2948cb0a8",
+      "replay_sha256": "024983951f9b32b1db7920c2813fc884d27fe18e5217c607cc6914fd35251e8b",
+      "command_records_through_first_gameover": 5018,
+      "command_and_packet_outputs_identical_to_original": true
+    }
+  ],
+  "paired_command_records": 36,
+  "human_observation_rows": 3602,
+  "unmatched_commands": 0,
+  "all_pairing_outputs_identical_to_original": true,
+  "paired_jsonl_sha256": "65cdeecdd5acb91464e958ce92ad0a8c290d39d65f718f1e74423e4064714817"
+}

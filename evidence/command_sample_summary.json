@@ -1,0 +1,113 @@
+{
+  "audit_date": "2026-09-22",
+  "selection": "Four convenience-sampled normally ended human duels; not representative archive validation.",
+  "command_records": 24986,
+  "order_packets": 10557,
+  "simulation_seconds": 3483.0,
+  "replays": [
+    {
+      "match_id": "d2b6b16a453a0b1db4c263d5aa0bc683",
+      "map": "Great Divide V1",
+      "engine": "2026.07.04",
+      "game": "Beyond All Reason test-31368-8379d65",
+      "metadata_url": "https://api.bar-rts.com/replays/d2b6b16a453a0b1db4c263d5aa0bc683",
+      "decoded_command_records_through_first_gameover": 2802,
+      "decoded_order_packets_through_first_gameover": 860,
+      "first_gameover_sim_seconds": 721.4,
+      "sha256": "250bb9e3135864c71c0460ba35524a86cca6c7d6b7f757dd1b9adfe4ec360e93"
+    },
+    {
+      "match_id": "55c3b16aa49bc8dc07319a0c0f7e1a7c",
+      "start_utc": "2026-09-21T23:52:53.000Z",
+      "map": "SailAway 2",
+      "download_url": "https://storage.uk.cloud.ovh.net/v1/AUTH_10286efc0d334efd917d476d7183232e/BAR/demos/2026-09-21_23-52-53-786_SailAway%202_2026.07.04.sdfz",
+      "metadata_url": "https://api.bar-rts.com/replays/55c3b16aa49bc8dc07319a0c0f7e1a7c",
+      "retrieved_utc": "2026-09-22T01:36:37.372139+00:00",
+      "compressed_bytes": 258046,
+      "engine": "2026.07.04",
+      "game": "Beyond All Reason test-31368-8379d65",
+      "metadata_duration_seconds": 713.033,
+      "first_gameover_sim_seconds": 712.8333333333334,
+      "total_packet_count": 42294,
+      "simulation_frame_packets": 21519,
+      "last_sim_frame": 21518,
+      "verified_keyframe_checkpoints": 1345,
+      "decoded_order_packets_all": 2023,
+      "decoded_order_packets_through_first_gameover": 2023,
+      "decoded_command_records_all": 2230,
+      "decoded_command_records_through_first_gameover": 2230,
+      "per_player_distinct_command_frames": {
+        "0": 918,
+        "1": 623
+      },
+      "per_player_median_distinct_frame_gap_seconds": {
+        "0": 0.3,
+        "1": 0.5
+      },
+      "undecoded_lua_packet_count": 16068,
+      "parser_returncode": 0
+    },
+    {
+      "match_id": "77c1b16aae254c3828e41af2948cb0a8",
+      "start_utc": "2026-09-21T23:44:55.000Z",
+      "map": "Comet Catcher Remake 1.8",
+      "download_url": "https://storage.uk.cloud.ovh.net/v1/AUTH_10286efc0d334efd917d476d7183232e/BAR/demos/2026-09-21_23-44-55-183_Comet%20Catcher%20Remake%201.8_2026.07.04.sdfz",
+      "metadata_url": "https://api.bar-rts.com/replays/77c1b16aae254c3828e41af2948cb0a8",
+      "retrieved_utc": "2026-09-22T01:36:37.372071+00:00",
+      "compressed_bytes": 261674,
+      "engine": "2026.07.04",
+      "game": "Beyond All Reason test-31368-8379d65",
+      "metadata_duration_seconds": 520.8,
+      "first_gameover_sim_seconds": 520.6666666666666,
+      "total_packet_count": 34621,
+      "simulation_frame_packets": 15757,
+      "last_sim_frame": 15756,
+      "verified_keyframe_checkpoints": 985,
+      "decoded_order_packets_all": 2133,
+      "decoded_order_packets_through_first_gameover": 2131,
+      "decoded_command_records_all": 5020,
+      "decoded_command_records_through_first_gameover": 5018,
+      "per_player_distinct_command_frames": {
+        "0": 803,
+        "1": 1021
+      },
+      "per_player_median_distinct_frame_gap_seconds": {
+        "0": 0.26666666666666666,
+        "1": 0.16666666666666666
+      },
+      "undecoded_lua_packet_count": 14458,
+      "parser_returncode": 0
+    },
+    {
+      "match_id": "66bfb16a57c6308c0d0fc63aa1029b7a",
+      "start_utc": "2026-09-21T23:36:06.000Z",
+      "map": "Theta Crystals 1.3",
+      "download_url": "https://storage.uk.cloud.ovh.net/v1/AUTH_10286efc0d334efd917d476d7183232e/BAR/demos/2026-09-21_23-36-06-826_Theta%20Crystals%201.3_2026.07.04.sdfz",
+      "metadata_url": "https://api.bar-rts.com/replays/66bfb16a57c6308c0d0fc63aa1029b7a",
+      "retrieved_utc": "2026-09-22T01:36:54.178055+00:00",
+      "compressed_bytes": 654493,
+      "engine": "2026.07.04",
+      "game": "Beyond All Reason test-31368-8379d65",
+      "metadata_duration_seconds": 1528.233,
+      "first_gameover_sim_seconds": 1528.1,
+      "total_packet_count": 88635,
+      "simulation_frame_packets": 45981,
+      "last_sim_frame": 45980,
+      "verified_keyframe_checkpoints": 2874,
+      "decoded_order_packets_all": 5543,
+      "decoded_order_packets_through_first_gameover": 5543,
+      "decoded_command_records_all": 14936,
+      "decoded_command_records_through_first_gameover": 14936,
+      "per_player_distinct_command_frames": {
+        "0": 2028,
+        "1": 1932
+      },
+      "per_player_median_distinct_frame_gap_seconds": {
+        "0": 0.36666666666666664,
+        "1": 0.4666666666666667
+      },
+      "undecoded_lua_packet_count": 33208,
+      "parser_returncode": 0
+    }
+  ]
+}
