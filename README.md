@@ -1,81 +1,77 @@
-# BAR replay tools
+# hpml
 
-Tools for extracting player observations and recorded game commands from **Beyond All Reason** replays.
+## What we are trying to learn
 
-I built this to check whether BAR can support imitation learning from human games. The pipeline decodes the original order packets, runs the replay with a read-only state exporter, and joins each command to an earlier observation for its issuing player.
+How much history does a real-time BAR policy need, and what does that history cost us in data processing, training and inference?
 
-The first completed test replayed **60 simulation seconds** with the exact engine, game and map. It produced **3,602 human-player observation rows at 30 Hz** and **36 state → command pairs**, with no missing joins. Command decoding also succeeded on four complete replays, yielding **24,986 command records** across approximately 58 match-minutes. Full-match state export and archive-wide compatibility still need validation.
+We will build an imitation-learning policy from recorded Beyond All Reason matches. A useful result is a reproducible account of where longer history improves decisions, how much compute and memory it needs, and whether the resulting policy can issue useful orders on time. The first learned policy can be small. We need to understand its observations, targets and behavior well enough to trust the comparisons that follow.
 
-Author: **Ali Janati**.
+Faynt provides a useful example of the whole research process: constructing a replay dataset, defining the state and action representation, comparing training choices, measuring the complete inference path, and evaluating behavior. Eric Gu's HAL gives us another implementation and a set of focused experiments to read. We will adapt their methods to BAR's changing unit population, partial visibility and event-driven commands.
 
-## Try the included example
+## How the teams fit together
 
-Python 3.10+ is sufficient; the Python tools use only the standard library.
+- **Team A, data:** scale the usable corpus, make state extraction comprehensive, and measure quality and alignment. Build the shared loader and document the information each player can see.
+- **Team B, model and training:** choose a representation and action decoder, establish a small baseline, and study context, training cost and quality.
+- **Team C, inference:** measure the full decision path, compare PyTorch execution choices, investigate vLLM, and find a useful operating point for latency and concurrent games.
+- **Team D, evaluation:** connect the policy to the engine, test order semantics, and run repeatable games that show how prediction quality and runtime behavior affect play.
 
-```bash
-python3 scripts/join_state_commands.py \
-  --states examples/state_frames.jsonl \
-  --commands examples/commands.jsonl \
-  --startscript examples/player_teams.txt \
-  --out output/example
+All four groups have started. Everyone should be able to follow one example from the original replay packet to the order submitted to the engine. Begin with SHARED-01 and a small demonstration from your own part of that path.
 
-python3 -m unittest discover -s tests -v
-```
+## The first version we should build
 
-The example contains three real command records and the state snapshots needed to reproduce their joins. Player names and account information are absent. The expected joined records are in `examples/state_command_pairs.jsonl`.
+Start with one validated complete match and a representative 20-match release. Make a one-snapshot model learn a small set of decisions, then establish held-out baseline results. Team C can begin immediately with released action policies in C00, then use random weights for the first BAR architecture while Team D builds the control loop with a scripted policy.
 
-## Extract a replay
+Use a compact state encoder, preserve the current-unit mapping for recipient and target heads, and write down the action factorization. Expand to H=1/8/32/128 once the baseline and timing are understood. Keep observation rate, policy decision rate and the allowed response time separate. Two policy decisions per second is an initial experiment. Raw states remain at 30 Hz and command timestamps remain event-driven.
 
-The decoder is pinned to **Recoil 2026.07.04**. It rejects other engine versions until their protocol has been audited.
+Scale the data toward 1,000 validated games and repeat the most informative model comparisons. Profile before choosing an optimization. Bring measured runs, traces and examples to the discussion, including the cases where a change does little or makes the system worse.
 
-```bash
-python3 scripts/parse_bar_demo.py path/to/replay.sdfz --out output/decoded
-```
+## What we will borrow from Faynt and HAL
 
-This writes the original startscript, decoded command packets, expanded command records and a summary. The startscript can contain player or server identifiers; keep generated output local unless you have reviewed it.
+Use whole-match splits, fixed validation examples, explicit counts of unique data and processed targets, and a record of sampler state. Make model shapes and action-head conditioning visible. Compare learning choices under matched exposure and measured compute budgets. Preserve optimizer and scheduler state when continuing runs.
 
-State reconstruction also requires the matching engine, game package and map. Follow [the reproducible setup](docs/reproduce.md), then run:
+For inference, measure input preparation, transfers, queueing, model execution, decoding and order submission. Check logits, distributions and decoded actions when changing the implementation. A cached policy may retain information beyond a freshly rebuilt rolling window. Describe the actual computation and evaluate its quality when the context changes.
 
-```bash
-bash scripts/run_replay.sh runtime/engine runtime/data path/to/replay.sdfz
-```
+The reading list distinguishes HAL's revision cited by Faynt from its later work. Its pinned O48 scaling document is a proposed study marked canceled before launch. Treat it as protocol reading. Results from Melee need their own BAR experiment before they support a claim about this project.
 
-After the capture completes, join the outputs:
+## Existing policies the inference team can use now
 
-```bash
-python3 scripts/join_state_commands.py \
-  --states runtime/data/bar_state_frames.jsonl \
-  --commands output/decoded/commands.jsonl \
-  --startscript output/decoded/startscript.txt \
-  --out output/paired
-```
+Start with Faynt 10M and its public Transformers example, then measure a short recorded-state trace. HAL's public 247M checkpoint offers a larger game-policy comparison and a maintained offline replay benchmark. SmolVLA provides a compact robotics policy with recorded LIBERO inputs. OpenVLA 7B is a larger action-token model listed in the current vLLM supported-model documentation.
 
-## What the records mean
+Choose one checkpoint for the first native inference measurement. Add a second architecture when the input path and available GPU are understood. C00 links code, weights and sample-data sources. Keep each policy's original observation and action representation, and report backend comparisons within the same checkpoint and workload. Once Team B has a BAR policy, use the same measurement conventions for it.
 
-- **Observations:** the team's metal and energy, allied and currently visible units, positions, health, construction progress, and its own units' command queues, capped at 16 entries.
-- **Actions:** issuing player, requested recipient units, command ID, parameters, options and replay packet order. A negative command ID requests construction of that unit-definition ID.
-- **Time:** one simulation frame is 1/30 second. Commands are event-driven and can be batched. A command recorded at frame F is paired with the issuing team's `GameFrame` snapshot at F−1.
-- **Grouping:** `command_packets.jsonl` preserves original batches; `commands.jsonl` expands commands within each batch; `state_action_groups.jsonl` groups paired commands by player and frame.
+## Where vLLM fits
 
-An order packet can contain multiple commands or apply to multiple units. Record counts are therefore different from click counts, callback counts and independent human decisions. The AI-named network packet families also carry ordinary Lua UI orders.
+Begin with a short compatibility study for the chosen architecture. State features, unit pointers and conditional action heads need an explicit adapter. A registered model or token/embedding path should preserve the selected policy and its action semantics. Compare the smallest working path with eager PyTorch using the same checkpoint and inputs.
 
-## Current limits
+If that path is sound and the implementation effort fits the course, include vLLM in the cache, graph, batching and concurrency studies. Measure the full decision latency and valid orders arriving within the deadline. Record startup cost, memory, the actual prefix reuse, and any representation changes. A precise explanation of an incompatible operation is also a useful result of the feasibility study.
 
-This is a working extraction prototype. Its observations omit radar-only contacts, remembered enemy positions, terrain features and some other game information. Enemy property filtering has not yet been audited to match everything a human can see. The `GameFrame` snapshot precedes that frame's main simulation update, so F−1 is a conservative earlier observation. Same-frame action history still needs to be modeled.
+## Working on an issue
 
-The decoder covers `COMMAND`, `AICOMMAND`, `AICOMMAND_TRACKED` and `AICOMMANDS`. Other message families can contain gameplay decisions and need separate decoding. Unsupported messages must not be treated as idle labels. Requested orders can be changed, consumed or rejected by game logic. Raw keyboard/mouse labels and language instructions are not part of this dataset.
+Pick one accountable owner and name the teammate reviewing the result. The issue should tell you what question to answer, how to start, which comparisons matter and what evidence to bring back. Large tickets can be split into student-sized subtasks once the first implementation is understood.
 
-The exporter opens its output files in write mode. Preserve a capture before running it again. The joiner currently keeps state rows in memory; streaming storage is a next step for larger runs.
+Use Backlog, Ready, In progress, In review and Done. Use Blocked when a named missing input prevents the next step, and record what would unblock it. Keep the four extension studies Parked until the core comparison and resource plan justify them. Team D is part of the main project.
 
-See [the measured results](docs/results.md), [format and timing notes](docs/semantics.md), and [source attribution](NOTICE.md). Game assets, engine binaries and replay files are obtained separately.
+At the weekly meeting, show one result or inspectable example, explain what it changes in your understanding, and choose the next experiment. Close an issue when its stated question has a documented answer and another student can reproduce the key result. A measured negative or inconclusive result can be useful if its limits are explained.
 
-## Next steps
+## Experiment records and data
 
-1. Validate full matches across maps, factions and supported game versions, including replay checksums, joins and command coverage.
-2. Audit player visibility, add radar and observation memory, and finish the action schema.
-3. Build a versioned dataset with entire matches held out for evaluation, then train and execute a command-prediction baseline.
-4. Add language annotations and instruction-conditioned evaluation once the gameplay baseline is reliable.
+Record code commit, data and split versions, architecture, action vocabulary, seed, hardware, precision, batch, context, cadence, schedule and checkpoint. Keep large data, checkpoints and traces in agreed storage and link their manifests. Keep privileged engine audit state separate from player observations. Check that every training input precedes its target.
 
-## License
+The repository starts from bar-replay-tools at e8b43083e90ba978c1ae11e62f1183451eb506dd. Its current measured proof covers a short paired extraction, with full replay command decoding documented separately. Treat full-match validation, model training and evaluation as work requiring new evidence.
 
-The original tools and documentation in this repository are released under [MIT](LICENSE). BAR, Recoil, maps and third-party replay content retain their own rights and licenses; the repository license does not grant rights to those external materials.
+## Scope and schedule
+
+The main study covers data, a small baseline, context and representation comparisons, training performance, inference performance and closed-loop evaluation. Model-size scaling, demonstration selection, distillation and action chunks are extensions. The default optimizer can be AdamW; Muon is a bounded comparison once the baseline is stable. Choose feasible backends and precisions based on available hardware.
+
+Kickoff was October 19-25. The dates below schedule the work remaining from October 29 through the final deadline on December 23, 2026. Start dates are planned work windows; the board should record actual progress as the teams report it. Finish the main experiments by December 11, the live comparisons and report draft by December 18, and use the remaining days for reproduction, corrections and the final handoff.
+
+| Check-in | What we should have |
+|---|---|
+| Nov 13 | Validate the first 20-match release, agree schema v1, demonstrate the H=1 baseline, and run the scripted engine loop. Team C brings measurements from a released policy. |
+| Nov 20 | Check the loader, history semantics, checkpoint resume, command decoder and serving parity together. Complete the first vLLM compatibility result. |
+| Dec 4 | Release the measured corpus and finish the main history comparison. Choose one focused representation comparison and retain the runs and raw measurements. |
+| Dec 11 | Finish the main experiment matrix, training profiles, serving capacity and precision comparisons. Admit extensions only when their prerequisites and compute leave room for this deadline. |
+| Dec 18 | Complete matched live evaluation, inspect failures and reproduce the headline results. Bring a complete report draft and traceable figures. |
+| Dec 23 | Submit the final report, code, experiment manifests and instructions for reproducing the main findings. Use the last days for corrections and packaging. |
+
+Each issue has a planned start, a concrete checkpoint and a due date. Early fixtures and the 20-match release let other teams start before the larger study finishes. Use November 23-27 for consolidation and limited reruns, with the next main review on December 4. The four extension tickets remain Parked until their prerequisites and remaining time justify them.
