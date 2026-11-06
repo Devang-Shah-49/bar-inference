@@ -1,0 +1,10 @@
+workload,mode,repeat,baseline_allocated_bytes,baseline_reserved_bytes,peak_allocated_bytes,peak_reserved_bytes,persistent_cache_bytes
+recorded_continuous,native_sampled_step,1,51947520,60817408,53471232,60817408,1310744
+recorded_continuous,native_sampled_step,2,51947520,60817408,53471232,60817408,1310744
+recorded_continuous,native_sampled_step,3,51947520,60817408,53471232,60817408,1310744
+recorded_growing_prefix,full_latest,1,51295744,88080384,71543296,88080384,0
+recorded_growing_prefix,cached_latest,1,52608000,60817408,54091776,60817408,1310744
+recorded_growing_prefix,cached_latest,2,52608000,60817408,54091776,60817408,1310744
+recorded_growing_prefix,full_latest,2,51295744,88080384,71543296,88080384,0
+recorded_growing_prefix,full_latest,3,51295744,88080384,71543296,88080384,0
+recorded_growing_prefix,cached_latest,3,52608000,60817408,54091776,60817408,1310744
