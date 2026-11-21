@@ -1,7 +1,0 @@
-batch_size,workload,mode,repeat,baseline_allocated_bytes,baseline_reserved_bytes,peak_allocated_bytes,peak_reserved_bytes,persistent_cache_bytes
-8,recorded_growing_prefix,full_latest,1,51296768,895483904,217373184,895483904,0
-8,recorded_growing_prefix,cached_latest,1,61915136,81788928,73801728,81788928,10485952
-8,recorded_growing_prefix,cached_latest,2,61915136,81788928,73801728,81788928,10485952
-8,recorded_growing_prefix,full_latest,2,51296768,895483904,217373184,895483904,0
-8,recorded_growing_prefix,full_latest,3,51296768,895483904,217373184,895483904,0
-8,recorded_growing_prefix,cached_latest,3,61915136,81788928,73801728,81788928,10485952
