@@ -2,112 +2,123 @@
 
 ## Summary
 
-Below are inference-path measurements for the released Faynt checkpoint on recorded Melee replay inputs.
-
-On Kaggle's Tesla T4 run, the portable cached-step path used less peak allocated CUDA memory but had higher mean latency than full-history recomputation at batch sizes 1 and 8. At batch 8, the mean latency gap narrowed as history length increased, but cached stepping remained slower in every reported history band.
+Inference-path measurements for the released Faynt checkpoint on recorded Melee inputs. Native cached stepping uses less peak allocated memory but has higher mean latency than full recomputation at batches 1 and 8. Batched gathering reduces batch-8 cached latency by **19.65%** and beats full recomputation by **8.76%** in the longest history band; full recomputation retains the lowest overall mean.
 
 ## Run and workload
 
-| Item | Value |
+| Setting | Value |
 |---|---|
-| Device | Kaggle Tesla T4, `cuda:0` (one GPU used; two visible) |
-| Model | `frisson-labs/Faynt-10M-Expert`
-| Model revision | `2314a8c675503f8325653b6dc407b8d4ef6d62c4` |
-| Checkpoint step | 195248 |
-| Precision | FP32 weights, compute, and KV cache |
-| Input | Two recorded Slippi clips starting at frames 64 and 640; growing prefixes from 1 to 256 frames |
-| Repeats | 3; 1536 timed calls per path for each batch size |
-| Batch 8 contents | 8 copies of the same recorded history in each batch |
+| Hardware | One Tesla T4 (`cuda:0`); two GPUs visible |
+| Backend / precision | PyTorch 2.11.0+cu130 eager; FP32 weights, compute and cache |
+| Environment | Python 3.13.16; CUDA 13.0; driver 580.178.04 |
+| Model | `frisson-labs/Faynt-10M-Expert`, revision `2314a8c675503f8325653b6dc407b8d4ef6d62c4` |
+| Batch / context | B=1, 8; growing prefixes of 1–256 frames |
+| Warm-up / repeats | 256 calls per path before each timing repeat; 3 repeats |
+| Batch 8 contents | 8 clips measured separately at batch 1; eight distinct histories at batch 8 |
+| Timed calls per path | Original: 1,536 per batch size; expanded: 6,144 at B=1 and 768 at B=8 |
 
-The replay file was `itemExport.slp`, with SHA-256 `db92955b1155f17420d46c71494709ee8a5e475d6a1eb3d28671cc0a3f2eedfa`. The manifest records the source revision and the remaining environment details.
+| Replay | Clip starts (frames) | Stage |
+|---|---|---|
+| `itemExport.slp` | 64, 640 | Battlefield |
+| `techTester.slp` | 64, 640, 1280 | Final Destination |
+| `facingDirection.slp` | 64, 640, 1280 | Pokémon Stadium |
+
+- **Full recompute:** prefix through the backbone; greedy head on the last frame.
+- **Native cache:** released `step(sample=False)`.
+- **Batched gather:** native cache with vectorized chronological KV gathering.
+- **Latency:** synchronized host wall time, device-ready input → packed greedy controller; excludes input preparation/transfers and warm-up.
+- **Estimated rate:** `batch_size × 1000 / mean_ms`; offline batch throughput, without queueing.
 
 ## Matched full-recompute and cached-step results
 
-| Batch | Path | Mean (ms/batch) | p50 (ms) | p95 (ms) | p99 (ms) | Estimated decisions/s |
-|---:|---|---:|---:|---:|---:|---:|
-| 1 | Full recompute | 19.04 | 18.85 | 20.26 | 22.11 | 52.52 |
-| 1 | Cached step | 20.79 | 20.59 | 22.16 | 23.94 | 48.10 |
-| 8 | Full recompute | 28.04 | 26.05 | 37.03 | 38.50 | 285.35 |
-| 8 | Cached step | 37.03 | 36.73 | 38.91 | 42.01 | 216.07 |
+| Batch | Path | Mean ms | p50 ms | p95 ms | p99 ms | Estimated decisions/s | Peak allocated (MiB) | Persistent KV cache (MiB) |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | Full recompute | 23.84 | 23.53 | 26.06 | 29.56 | 41.95 | 72.63 | 0.00 |
+| 1 | Native cache | 25.91 | 25.68 | 27.69 | 30.84 | 38.60 | 55.99 | 1.25 |
+| 1 | Batched gather | 25.56 | 25.17 | 27.47 | 29.83 | 39.12 | 55.99 | 1.25 |
+| 8 | Full recompute | 27.98 | 25.67 | 37.86 | 39.72 | 285.90 | 212.83 | 0.00 |
+| 8 | Native cache | 36.04 | 35.58 | 38.30 | 41.07 | 221.95 | 78.13 | 10.00 |
+| 8 | Batched gather | 28.96 | 28.86 | 30.32 | 34.17 | 276.21 | 78.13 | 10.00 |
 
-Cached mean latency was 9.2% higher at batch 1 and 32.1% higher at batch 8, calculated as `100 × (cached mean / full mean − 1)`. 
+- B=8 gather vs native: **19.65% lower mean latency**, **24.45% higher estimated throughput**; unchanged peak allocation.
+- B=8 gather vs full: **3.51% slower overall**, **8.76% faster at 129–256 frames**.
+- B=1 gather vs native: **1.34% lower mean**, with one repeat slower.
 
-Estimated throughput is `batch size × 1,000 / mean batch latency in ms`.
+## Mean latency and estimated throughput by history length
 
-### Mean latency and estimated throughput by history length
+means in ms/batch and rates in estimated decisions/s.
 
-| Batch | History (frames) | Full mean (ms/batch) | Cached mean (ms/batch) | Cached latency change | Full decisions/s | Cached decisions/s |
-|---:|---|---:|---:|---:|---:|---:|
-| 1 | 1–32 | 18.95 | 20.80 | +9.8% | 52.76 | 48.07 |
-| 1 | 33–128 | 19.02 | 20.76 | +9.2% | 52.59 | 48.16 |
-| 1 | 129–256 | 19.08 | 20.80 | +9.0% | 52.41 | 48.07 |
-| 8 | 1–32 | 24.53 | 37.07 | +51.1% | 326.19 | 215.83 |
-| 8 | 33–128 | 24.93 | 37.01 | +48.4% | 320.88 | 216.17 |
-| 8 | 129–256 | 31.24 | 37.03 | +18.5% | 256.07 | 216.05 |
+| Batch | Frames | Full mean | Native mean | Gather mean | Full rate | Native rate | Gather rate |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | 1-32 | 23.53 | 25.92 | 25.52 | 42.50 | 38.58 | 39.18 |
+| 1 | 33-128 | 23.89 | 25.90 | 25.46 | 41.85 | 38.61 | 39.28 |
+| 1 | 129-256 | 23.88 | 25.91 | 25.65 | 41.88 | 38.60 | 38.99 |
+| 8 | 1-32 | 23.92 | 35.96 | 28.87 | 334.52 | 222.48 | 277.10 |
+| 8 | 33-128 | 24.19 | 36.21 | 28.88 | 330.70 | 220.93 | 277.03 |
+| 8 | 129-256 | 31.84 | 35.94 | 29.05 | 251.25 | 222.59 | 275.38 |
 
-At batch 8, full recomputation's mean rose from 24.53 ms in the 1–32 frame band to 31.24 ms in the 129–256 frame band. Cached-step mean stayed near 37 ms across bands. This shows the cache reducing context-dependent growth in this benchmark, but not enough to beat full recomputation on latency.
+![Latency, estimated throughput and memory](../../evidence/c00/results_expanded.png)
 
-## CUDA memory
+## Profiling
 
-Peak allocated memory is the maximum recorded across the three repeats. 
+24 matched traces: two workloads × two batch sizes × contexts 32/256 × three paths; four decisions per trace. Profiling runs separately from timing.
 
-| Batch | Path | Peak allocated (MiB) | Persistent KV cache (MiB) |
-|---:|---|---:|---:|
-| 1 | Full recompute | 68.23 | 0.00 |
-| 1 | Cached step | 51.59 | 1.25 |
-| 8 | Full recompute | 207.30 | 0.00 |
-| 8 | Cached step | 70.38 | 10.00 |
-
-The cached path had lower peak allocated memory at both batch sizes in this run. The memory figures are specific to my T4 run and workload.
+![Stream synchronizations per decision](../../evidence/c00/profile_sync_counts.png)
 
 ## Native sampled-path baseline
 
-This is a separate batch-1 measurement using Faynt's native sampled action path. It includes CPU preparation, transfers, model inference/sampling and output handling. 
+B=1, 256 warm-up frames, 768 measured frames × 3 repeats. Includes CPU preparation, transfers, sampling and host output handling.
 
-| Native path latency | Mean | p50 | p95 | p99 |
+| Mean ms | p50 ms | p95 ms | p99 ms |
+|---:|---:|---:|---:|
+| 21.09 | 20.87 | 22.21 | 25.02 |
+
+### Stage timings
+
+| Stage | Mean ms | p50 ms | p95 ms | p99 ms |
 |---|---:|---:|---:|---:|
-| Sampled action call (ms) | 22.37 | 22.11 | 24.15 | 26.19 |
+| Preprocessing | 0.323 | 0.313 | 0.372 | 0.472 |
+| Host-to-device | 0.675 | 0.661 | 0.772 | 0.894 |
+| Model, sampling and codec | 19.916 | 19.710 | 20.982 | 23.765 |
+| Controller packing | 0.140 | 0.132 | 0.162 | 0.219 |
+| Device-to-host | 0.028 | 0.027 | 0.036 | 0.046 |
+| Host postprocessing | 0.010 | 0.009 | 0.011 | 0.022 |
 
-| Stage | Mean (ms) | p50 (ms) | p95 (ms) | p99 (ms) |
-|---|---:|---:|---:|---:|
-| Preprocessing | 0.354 | 0.344 | 0.410 | 0.520 |
-| Host-to-device stage | 0.716 | 0.690 | 0.813 | 0.946 |
-| Model, sampling, and codec | 21.107 | 20.853 | 22.780 | 24.824 |
-| Controller packing | 0.148 | 0.142 | 0.176 | 0.245 |
-| Device-to-host stage | 0.030 | 0.028 | 0.043 | 0.051 |
-| Host postprocessing | 0.010 | 0.010 | 0.012 | 0.027 |
-
+Model/sampling/codec accounts for **94.43%** of mean wall time; this phase includes internal host/device overhead.
 
 ## Output parity and cache checks
 
-| Check | Passed | Evidence |
-|---|---:|---|
-| Batch-1 full-vs-cached recorded prefixes | 512 / 512 | Buttons/stick checks and packed controller checks passed |
-| Batch-1 stock forward spot checks | 10 / 10 | Passed within configured tolerance |
-| Batch-8 full-vs-cached recorded prefixes | 512 / 512 | Buttons, stick, and packed controller checks passed |
-| Cache fill and capacity | Passed | Valid length reached 256 |
-| Cache eviction | Passed | Eviction checked at steps 257 and 513 |
-| Mixed reset | Passed | Reset lane and continuing lane both matched their reference outputs |
+Logit tolerance: `atol=5e-4`, `rtol=1e-4`. All tested button/stick labels and packed controllers agree.
 
-Maximum observed logit differences were `5.34e-5` for buttons and `2.10e-5` for stick at batch 1. 
-
-Maximum observed logit differences were `4.58e-5` for buttons and `2.67e-5` for stick at batch 8.
-
-The manifest's comparison tolerance was `atol=5e-4`, `rtol=1e-4`. 
+| Check | Passed | Max button-logit difference | Max stick-logit difference |
+|---|---:|---:|---:|
+| Full vs native, B=1 | 2048/2048 | 7.63e-05 | 0.000126 |
+| Full vs native, B=8 | 256/256 | 0.000145 | 5.91e-05 |
+| Native vs gather, prefixes | 2304/2304 | 0 | 0 |
+| Stock forward vs full, spot checks | 45/45 | 3.05e-05 | 1.34e-05 |
+| Native vs gather, streaming | 1570/1570 | 0 | 0 |
+| Independent reset / continuing lanes | 4/4 | 7.63e-06 | 7.63e-06 |
+| Gather storage, empty/partial/full/wrapped lanes | 5/5 layers | — | — |
+| Cache fill, eviction and reset metadata | Passed | — | — |
 
 ## Measurement scope and assumptions
 
-- Within each measured clip, the cached path starts with a reset and then processes frames sequentially. Each row times the current-frame step while the cache holds preceding frames. The full path recomputes the current prefix. Both arms are warmed before the measured clips & model loading is outside the timing.
-- The comparison uses device-resident inputs and greedy controller outputs. We have not included replay parsing or host-to-device input transfer.
-- Batch-8 throughput counts eight outputs per batch call and not a measurement with eight distinct simultaneous game streams.
+- Matched paths use the same recorded observations, executed-action history and greedy output rule. Cache resets at each clip; path order rotates across repeats.
+- Matched latency ends at a device-ready controller; the native sampled baseline additionally includes input transfers and host output handling. Compare paths within the same experiment.
+- Memory is maximum PyTorch allocated memory across repeats, including resident model/inputs. Plot shading is p50–p95.
+- Streaming parity preserves native cache behavior through eviction; it does not establish equivalence to rebuilding a truncated rolling window.
+- Offline inference only: no queueing, engine communication, live-game outcomes or gameplay-accuracy measurement.
 
 ## Evidence files
 
-- `manifest.json` — run, model, replay, environment, and timing metadata
-- `comparison_timings.csv`, `batch8_timings.csv` — raw full-vs-cached call timings
-- `timing_summary.csv`, `batch8_summary.csv` — latency percentiles and estimated throughput
-- `memory.csv`, `batch8_memory.csv` — CUDA allocated/reserved memory and cache storage
-- `native_timings.csv`, `native_stage_summary.csv` — native action-path timings and stage summaries
-- `parity.csv`, `batch8_parity.csv`, `cache_checks.json` — output, ring-buffer, and reset checks
-- `native_profile.json` — profiler trace for the native sampled path
-- `faynt_batch_context_comparison.png` — context-band comparison plot
+All paths below are under [`evidence/c00`](../../evidence/c00).
+
+| Files | Contents |
+|---|---|
+| `manifest.json`, `native_manifest.json` | Model/input revisions, environment and run configuration |
+| `matched_timings.csv`, `timing_summary.csv`, `matched_memory.csv` | Raw timings, pooled/per-repeat/context-band summaries and memory |
+| `profile_summary.csv`, `profile_operators.csv` | Per-path counts/durations and operator breakdown |
+| `native_timings.csv`, `native_stage_summary.csv`, `native_examples.json` | Native timings, stage breakdown and example actions |
+| `prefix_parity.csv`, `lifecycle_parity.csv`, `reset_checks.json`, `gather_storage_check.json`, `cache_checks.json`, `synthetic_smoke.json` | Output, storage, ring/reset and shape checks |
+| `results_expanded.png`, `results_original.png`, `profile_sync_counts.png` | Workload comparison curves and synchronization plot |
+| `expanded_b8_h256_*.json.gz`, `native_profile.json.gz` | Three representative matched traces and native sampled trace;compressed |
