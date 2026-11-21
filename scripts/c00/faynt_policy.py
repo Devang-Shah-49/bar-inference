@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Load the pinned Faynt checkpoint and check action and cache behavior."""
 
+from contextlib import contextmanager
 import math
+import sys
 
 import torch
 from transformers import AutoModel
 
-from faynt_fixture import batch_game, inputs, verified_file
+from faynt_fixture import group_id, inputs, lane_groups, verified_file
 
 MODEL_ID = "frisson-labs/Faynt-10M-Expert"
 MODEL_REV = "2314a8c675503f8325653b6dc407b8d4ef6d62c4"
@@ -22,6 +24,8 @@ MODEL_FILES = {
 CAPACITY = 256
 SEED = 2026
 ATOL, RTOL = 5e-4, 1e-4
+LIFECYCLE_STEPS = 3 * CAPACITY + 17
+MODES = ("full_recompute", "cached_native", "cached_gather")
 
 
 def load_model(assets, model_override, device):
@@ -101,6 +105,37 @@ def cached_latest(model, game, cache, reset_mask):
     return model.step(**inputs(game), cache=cache, reset_mask=reset_mask, sample=False)
 
 
+def batched_gather(cache, layer_index, lengths, next_write):
+    offsets = torch.arange(cache.capacity, device=cache.keys.device)
+    valid = offsets[None, :] < lengths[:, None]
+    indices = (next_write[:, None] - lengths[:, None] + offsets[None, :]) % cache.capacity
+    gather_index = indices[:, :, None, None].expand(cache.keys[layer_index].shape)
+    keys = torch.gather(cache.keys[layer_index], 1, gather_index)
+    values = torch.gather(cache.values[layer_index], 1, gather_index)
+    mask = valid[:, :, None, None]
+    return torch.where(mask, keys, 0.0), torch.where(mask, values, 0.0), valid
+
+
+@contextmanager
+def cache_implementation(model, variant):
+    """Temporarily replace only chronological gathering in the pinned model module."""
+    module = sys.modules[model.policy.backbone.__class__.__module__]
+    original = module._chronological_cache_layer
+    assert original is not batched_gather
+    if variant == "cached_gather":
+        module._chronological_cache_layer = batched_gather
+    try:
+        yield
+    finally:
+        module._chronological_cache_layer = original
+
+
+def decision(model, variant, game, cache, reset):
+    if variant == "full_recompute":
+        return full_latest(model, game)
+    return cached_latest(model, game, cache, reset)
+
+
 def logit_check(left, right):
     error = float((left.float() - right.float()).abs().max())
     if not math.isfinite(error):
@@ -132,26 +167,27 @@ def compare(reference, candidate, ref_index=slice(None), candidate_index=slice(N
 
 
 @torch.inference_mode()
-def check_comparison(model, trace, batch_size, clip_starts, device):
+def check_comparison(model, clips, batch, device):
     rows = []
-    reset = torch.ones(batch_size, dtype=torch.bool, device=device)
-    keep = torch.zeros_like(reset)
-    for start in clip_starts:
-        cache = model.init_cache(batch_size=batch_size)
+    for ids in lane_groups("expanded", batch):
+        history = clips.select(ids)
+        native_cache = model.init_cache(batch_size=batch)
+        changed_cache = model.init_cache(batch_size=batch)
+        reset = torch.zeros(batch, dtype=torch.bool, device=device)
         for length in range(1, CAPACITY + 1):
-            index = start + length - 1
-            history = batch_game(trace.prefix(start, index + 1), batch_size)
-            game = batch_game(trace.frame(index), batch_size)
-            full = full_latest(model, history)
-            cached = cached_latest(model, game, cache, reset if length == 1 else keep)
-            identity = {"batch_size": batch_size, "clip_start": start, "frame": index, "context_frames": length}
-            rows.append({"check": "full_latest_vs_cached", **identity, **compare(full, cached)})
+            game = history.frame(length - 1)
+            reset.fill_(length == 1)
+            full = full_latest(model, history.prefix(0, length))
+            native = model.step(**inputs(game), cache=native_cache, reset_mask=reset, sample=False)
+            with cache_implementation(model, "cached_gather"):
+                changed = model.step(**inputs(game), cache=changed_cache, reset_mask=reset, sample=False)
+            identity = {"batch_size": batch, "group": group_id(ids), "context_frames": length}
+            rows.append({"check": "full_vs_native", **identity, **compare(full, native)})
+            rows.append({"check": "native_vs_gather", **identity, **compare(native, changed)})
             if length in (1, 8, 32, 128, CAPACITY):
-                stock = model(**inputs(history))
-                rows.append({
-                    "check": "stock_forward_vs_full_latest", **identity,
-                    **compare(stock, full, ref_index=(slice(None), -1)),
-                })
+                stock = model(**inputs(history.prefix(0, length)))
+                rows.append({"check": "stock_vs_full", **identity,
+                             **compare(stock, full, ref_index=(slice(None), -1))})
     return rows
 
 
@@ -208,3 +244,69 @@ def check_cache_lifecycle(model, trace, device):
         "ring_checkpoints": observations, "cache_storage": ring.storage_report(),
         "mixed_reset": {"metadata": metadata, "fresh_slot": fresh_check, "continuing_slot": ongoing_check},
     }
+
+
+@torch.inference_mode()
+def check_continuous(model, clips, batch, device):
+    history = clips.select(lane_groups("expanded", batch)[0])
+    native_cache = model.init_cache(batch_size=batch)
+    changed_cache = model.init_cache(batch_size=batch)
+    reset_times = [2 * CAPACITY + 11 + 2 * lane for lane in range(batch)]
+    rows = []
+    for step in range(LIFECYCLE_STEPS):
+        reset = torch.tensor([step == 0 or step == when for when in reset_times], device=device)
+        game = history.frame(step)
+        native = model.step(**inputs(game), cache=native_cache, reset_mask=reset, sample=False)
+        with cache_implementation(model, "cached_gather"):
+            changed = model.step(**inputs(game), cache=changed_cache, reset_mask=reset, sample=False)
+        result = compare(native, changed)
+        if step in (0, 254, 255, 256, 511, 512, LIFECYCLE_STEPS - 1) or step in reset_times:
+            age = [step - when + 1 if step >= when else step + 1 for when in reset_times]
+            for cache in (native_cache, changed_cache):
+                assert cache.valid_length.tolist() == [min(a, CAPACITY) for a in age]
+                assert cache.write_position.tolist() == [a % CAPACITY for a in age]
+                assert cache.next_position.tolist() == age
+            for field in ("keys", "values", "valid_length", "write_position", "next_position"):
+                assert torch.equal(getattr(native_cache, field), getattr(changed_cache, field)), field
+        rows.append({"batch_size": batch, "step": step + 1,
+                     "reset_lanes": ",".join(str(i) for i, when in enumerate(reset_times)
+                                             if step == 0 or step == when), **result})
+    return rows
+
+
+@torch.inference_mode()
+def check_independent_reset(model, clips, variant, device):
+    history, ongoing = clips.select((0, 1)), clips.select((1,))
+    cache = model.init_cache(batch_size=2)
+    reference_cache = model.init_cache(batch_size=1)
+    keep_two = torch.zeros(2, dtype=torch.bool, device=device)
+    keep_one = torch.zeros(1, dtype=torch.bool, device=device)
+    with cache_implementation(model, variant):
+        for index in range(8):
+            decision(model, variant, history.frame(index), cache, keep_two)
+            decision(model, variant, ongoing.frame(index), reference_cache, keep_one)
+        actual = decision(model, variant, history.frame(8), cache, torch.tensor([True, False], device=device))
+        fresh = decision(model, variant, clips.select((0,)).frame(8), model.init_cache(batch_size=1), keep_one)
+        continued = decision(model, variant, ongoing.frame(8), reference_cache, keep_one)
+        fresh_check = compare(fresh, actual, ref_index=0, candidate_index=0)
+        ongoing_check = compare(continued, actual, ref_index=0, candidate_index=1)
+        assert cache.valid_length.tolist() == [1, 9]
+    return {"variant": variant, "fresh": fresh_check, "continuing": ongoing_check,
+            "pass": fresh_check["pass"] and ongoing_check["pass"]}
+
+
+@torch.inference_mode()
+def check_gather_storage(model, device):
+    module = sys.modules[model.policy.backbone.__class__.__module__]
+    original_gather = module._chronological_cache_layer
+    generator = torch.Generator(device=device).manual_seed(SEED)
+    cache = model.init_cache(batch_size=8)
+    cache.keys.normal_(generator=generator)
+    cache.values.normal_(generator=generator)
+    lengths = torch.tensor([0, 1, 8, 32, 128, 255, 256, 256], device=device)
+    writes = torch.tensor([0, 1, 8, 32, 128, 255, 0, 17], device=device)
+    for layer in range(cache.n_layers):
+        reference = original_gather(cache, layer, lengths, writes)
+        candidate = batched_gather(cache, layer, lengths, writes)
+        assert all(torch.equal(a, b) for a, b in zip(reference, candidate)), f"Gather mismatch at layer {layer}"
+    return {"layers": cache.n_layers, "lane_lengths": lengths.tolist(), "exact_storage_match": True}
