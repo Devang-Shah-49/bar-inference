@@ -1,0 +1,7 @@
+device,phase,kernel_count,kernel_sum_ms,kernel_capture_status,trace
+cuda:0,early,101.0,0.5555119999999999,captured,profile_cuda_0_early.json
+cuda:0,middle,101.0,0.546901,captured,profile_cuda_0_middle.json
+cuda:0,late,101.0,0.555513,captured,profile_cuda_0_late.json
+cpu,early,,,CPU,profile_cpu_early.json
+cpu,middle,,,CPU,profile_cpu_middle.json
+cpu,late,,,CPU,profile_cpu_late.json
