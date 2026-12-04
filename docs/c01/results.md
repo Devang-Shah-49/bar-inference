@@ -1,127 +1,140 @@
-# C01 trained BAR H=1 benchmark results
+# C01 BAR inference benchmark results
 
 ## Summary
 
-A trained single-observation BAR policy ran at 2 decisions/s on CPU and 1 T4 GPU. All **3,600 steady decisions** finished within the **100 ms** target. CPU mean latency was lower in every recorded phase. Maximum measured latency was **11.42 ms**.
+FP32 snapshot and temporal policies ran on recorded BAR inputs from two matches. All **25,200 steady decisions** met the provisional **100 ms** deadline (the maximum response was **49.28 ms**).
 
-Separate H=1/8/32/128 experiments measured CPU history preparation. They do **not** measure temporal-model inference or a KV-cache optimization. [Reproduction commands](reproduce.md).
+- CPU had lower batch-one latency than T4 in every configuration.
+- Cached temporal latency changed little across H=1/8/32/128.
+- Six/eight-command feedback bursts produced the largest response tails.
 
 ## Run and workload
 
 | Setting | Value |
 |---|---|
-| Hardware / order | One Tesla T4 (`cuda:0`) first, then Intel Xeon @2.00 GHz, one CPU thread; second visible GPU unused |
+| Hardware | Tesla T4 (`cuda:0`); Intel Xeon @2.00 GHz, one CPU thread |
 | Environment | Python 3.13.16; PyTorch 2.11.0+cu130; CUDA 13.0; driver 580.178.04 |
-| Reference | Encoder 32,720 + conditional decoder 203,733 = 236,453 parameters; 36 action types, 864 location classes |
-| Weights | Reconstructed from the [published training commands](https://github.com/Na00s/hpml/blob/team-b/b03-baseline/docs/b03/README.md#what-runs), seed 0, selected step 24 |
-| Replay / perspective | `d2b6b16a453a0b1db4c263d5aa0bc683`, Great Divide V1, controlled team 0 |
-| Precision / backend / output | FP32 eager, greedy decoding, batch 1, model history 1; one order per decision |
-| Cadence / target | Fixed 2 Hz; provisional 100 ms response deadline; configured initial observation age 0 ms |
-| Warm-up / repeats | 20 paced warm-up + 200 steady decisions per phase/device/repeat; 3 repeats |
-| Samples | 600 distinct measured observations, reused across repeats/devices; 600 steady calls per table row |
-| Unit cap | At most 128 model tokens; 10 late-game observations exceed the cap |
+| Precision / backend | FP32 eager, TF32 disabled; batch 1; greedy decoding |
+| Models | Temporal: 394,341 parameters; snapshot: 236,453; unit cap 128 |
+| Weights | Identical random weights across temporal H=1/8/32/128; reconstructed seed-0 trained temporal H=1/H=8 and snapshot H=1 |
+| Cadence / deadline | 2 Hz observations and decisions; 100 ms target; zero initial synthetic observation age |
+| Warm-up / repeats | 254 earlier observations for context fill, including 20 paced warm-ups; 100 steady calls × 3 repeats per recording/phase/configuration/device |
+| Samples per table cell | 600 calls on 200 unique recorded observations; equal contributions from both recordings |
+| Timing boundary | Scheduled release → local JSON receiver, including queue wait |
 
-| Phase | Game-time window | Frames, step 15 | Mean observed units |
-|---|---|---|---:|
-| Early | 70.0–169.5 s | 2100–5085 | 15.50 |
-| Middle | 300.0–399.5 s | 9000–11985 | 69.10 |
-| Late | 600.0–699.5 s | 18000–20985 | 97.64 |
+| Recording / phase | Game-time window | Mean / max units |
+|---|---|---:|
+| Great Divide / Early | 135–184.5 s | 22.98 / 29 |
+| Great Divide / Middle | 300–349.5 s | 65.39 / 76 |
+| Great Divide / Late | 600–649.5 s | 90.41 / 95 |
+| Pinewood Derby / Early | 209–258.5 s | 26.98 / 30 |
+| Pinewood Derby / Middle | 785–834.5 s | 78.09 / 81 |
+| Pinewood Derby / Late | 1396–1445.5 s | 117.24 / 121 |
 
-The fixture contains 981 states including earlier history/warm-up observations. 
+## Response latency
 
-## H=1 response latency
+Each cell is **mean / p99, ms**. Percentiles pool raw steady calls across recordings/repeats.
 
-Milliseconds from **scheduled decision release to local recording receiver**, including queue delay, preparation, transfer, encoder/decoder, conversion and serialization. Warm-up is excluded. Percentiles pool all three repeats.
+### Random weights temporal — T4
 
-| Device | Phase | Mean | p50 | p95 | p99 | Mean service, queue excluded |
-|---|---|---|---|---|---|---:|
-| CPU | Early | 3.13 | 3.11 | 3.63 | 3.98 | 2.94 |
-| CPU | Middle | 4.13 | 4.07 | 4.63 | 6.12 | 3.94 |
-| CPU | Late | 4.58 | 4.52 | 5.22 | 5.57 | 4.39 |
-| T4 | Early | 4.41 | 4.36 | 4.99 | 5.34 | 4.24 |
-| T4 | Middle | 5.39 | 5.34 | 6.02 | 6.35 | 5.20 |
-| T4 | Late | 5.99 | 5.85 | 6.98 | 10.03 | 5.79 |
+| Phase | H=1 | H=8 | H=32 | H=128 |
+|---|---:|---:|---:|---:|
+| Early | 8.36 / 12.95 | 8.32 / 13.06 | 8.33 / 13.78 | 8.22 / 13.07 |
+| Middle | 9.57 / 33.42 | 9.51 / 33.55 | 9.63 / 33.35 | 9.44 / 33.80 |
+| Late | 9.79 / 15.85 | 9.82 / 20.13 | 9.84 / 17.96 | 9.73 / 15.57 |
 
-- Deadline misses: **0/3,600**. Maximum queue delay: **0.412 ms**. Maximum backlog: **0**.
-- GPU late-game p99 includes repeat-2 spikes; no samples were removed. Their cause was not measured.
-- Recorded completion rate is about **2.01 decisions/s**, reflecting 200 scheduled requests over roughly 199 intervals. This is a paced test, not maximum serving capacity.
+### Random weights temporal — CPU
 
-![H=1 service stages, response curves and backlog](../../evidence/c01/timing_curves.png)
+| Phase | H=1 | H=8 | H=32 | H=128 |
+|---|---:|---:|---:|---:|
+| Early | 4.87 / 7.41 | 5.00 / 8.85 | 5.03 / 9.15 | 5.12 / 8.07 |
+| Middle | 6.06 / 17.17 | 6.11 / 16.82 | 6.12 / 18.22 | 6.31 / 17.99 |
+| Late | 6.57 / 13.46 | 6.56 / 10.52 | 6.59 / 9.05 | 6.70 / 10.24 |
 
-## Mean service stages
+### Trained weights temporal — T4
 
-Same H=1 workload and repetitions as above; milliseconds, excluding queue delay. CUDA fences separate stages. CPU's transfer stage is a same-device `.to(cpu)` operation.
+| Phase | H=1 | H=8 |
+|---|---:|---:|
+| Early | 8.19 / 12.64 | 8.26 / 13.01 |
+| Middle | 9.43 / 33.29 | 9.44 / 33.11 |
+| Late | 9.65 / 16.03 | 9.69 / 14.87 |
 
-| Device / phase | History lookup | Preprocess | Transfer | Encoder | Decoder | Order conversion | Recording |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| CPU / Early | 0.012 | 0.673 | 0.023 | 0.881 | 1.289 | 0.025 | 0.039 |
-| CPU / Middle | 0.011 | 1.564 | 0.021 | 0.925 | 1.353 | 0.024 | 0.038 |
-| CPU / Late | 0.011 | 2.018 | 0.021 | 0.922 | 1.355 | 0.024 | 0.037 |
-| T4 / Early | 0.011 | 0.670 | 0.254 | 1.265 | 1.993 | 0.020 | 0.031 |
-| T4 / Middle | 0.011 | 1.566 | 0.258 | 1.291 | 2.021 | 0.020 | 0.032 |
-| T4 / Late | 0.013 | 2.077 | 0.267 | 1.325 | 2.058 | 0.020 | 0.033 |
+### Trained weights temporal — CPU
 
-CPU preprocessing rose from **0.673 to 2.018 ms** across these windows; encoder/decoder means changed less. This is an observed stage breakdown, not a measured optimization speedup.
+| Phase | H=1 | H=8 |
+|---|---:|---:|
+| Early | 4.84 / 7.49 | 5.19 / 9.00 |
+| Middle | 5.87 / 16.42 | 5.97 / 16.69 |
+| Late | 6.67 / 10.39 | 6.30 / 10.12 |
+
+### Trained weights snapshot
+
+| Phase | CPU mean / p99 | T4 mean / p99 |
+|---|---:|---:|
+| Early | 3.25 / 4.31 | 4.42 / 5.30 |
+| Middle | 4.41 / 7.04 | 5.27 / 9.16 |
+| Late | 5.29 / 7.21 | 5.76 / 7.56 |
+
+- Deadline misses: **0/25,200**
+- maximum backlog **0** & maximum queue delay including warm-up **1.20 ms**.
+- Paced completion: approximately **2.02 decisions/s**, limited by the offered 2 Hz schedule and finite measurement window.
+- Trained H=8 GPU means were **54–59% higher** than CPU. Random H=1→128 CPU means increased **2–5%**; GPU means stayed roughly flat.
+
+## Service stages and profiling
+
+![Trained H=8 mean service stages](../../evidence/c01/trained_h8_stages.png)
+
+- T4 temporal OBS update: approximately **3.4 ms**; CPU: **1.5–1.7 ms**.
+- Late-game trained-H=8 CPU preprocessing: **2.10 ms**, about **34%** of service time.
+- Slowest main call: Pinewood middle, trained H=1 GPU, **49.28 ms** response; **40.67 ms** in feedback updating eight commands.
+- Trained-H=8 GPU mean response with 0/1/6/8 committed feedback commands: **8.52 / 12.82 / 33.32 / 41.16 ms**.
+
+Separate profiles: **42 captures**, one decision per configuration/device/phase on Great Divide. Trained-H=8 middle GPU capture: **272 kernels**, **1.257 ms** summed kernel duration, **30 stream synchronizations**, **5 device synchronizations**. Counts include measurement instrumentation; profiles are separate from latency samples.
+
+## Ordered-batch service cost
+
+![Trained H=8 controlled order batches](../../evidence/c01/order_batch_sensitivity.png)
+
+Fixed batches of 1/4/8 generated orders; trained H=8, both recordings/phases/devices, **48 calls per plotted cell**, unpaced. Proposals are fed back between orders within a batch. Eight-order mean service: **23.32–25.66 ms CPU**, **46.97–49.01 ms T4**; largest eight-order GPU p99 **61.93 ms**.
 
 ## CUDA memory
 
-Peak PyTorch allocated/reserved memory during steady decisions, maximum across the three H=1 repeats. Includes resident allocations; not total GPU process memory.
+Random temporal sweep; maxima across phases/recordings/repeats. Allocation is measured during steady calls. KV sizes below also use steady rows.
 
-| Phase | Peak allocated (MiB) | Peak reserved (MiB) |
-|---|---:|---:|
-| Early | 10.09 | 24.00 |
-| Middle | 10.19 | 24.00 |
-| Late | 10.28 | 24.00 |
+| H | Peak allocated (MiB) | Persistent KV (KiB) |
+|---:|---:|---:|
+| 1 | 10.87 | 0.5 |
+| 8 | 10.88 | 11 |
+| 32 | 10.89 | 27 |
+| 128 | 10.95 | 91 |
 
-Host RSS in `memory.csv` samples the whole process every 10 ms. Its cumulative process high-water mark is a separate measure; neither is model-only memory.
-
-## CPU history preparation
-
-Intel Xeon @2.00 GHz, one thread; FP32 CPU feature extraction/collation. One untimed preparation per phase/H, then **8 endpoints × 3 repeats = 24 samples per cell**. Timing includes history lookup, preceding-request selection, feature extraction and padding. No neural model or GPU inference runs here.
-
-| Phase | H=1 mean ms | H=8 mean ms | H=32 mean ms | H=128 mean ms |
-|---|---:|---:|---:|---:|
-| Early | 0.62 | 3.00 | 11.10 | 37.66 |
-| Middle | 1.36 | 9.92 | 38.16 | 144.96 |
-| Late | 1.85 | 13.99 | 53.86 | 204.07 |
-
-H=128 spans **63.5 s** from oldest to newest observation at 2 Hz. Full rebuilding exceeded 100 ms on average in middle/late windows. This does not establish the latency of a future temporal policy or incremental feature cache.
-
-![CPU preparation versus history length](../../evidence/c01/history_preparation.png)
-
-## Profiling
-
-Profiles run after timing: **one H=1 decision per phase/device**, following three warm-up calls. Three CPU and three GPU captures. Kernel counts/durations are from `profile_summary.csv`; operator counts are from the operator CSVs.
-
-| T4 phase | Kernels | Summed kernel durations (ms) | `aten::item` | `cudaStreamSynchronize` |
-|---|---:|---:|---:|---:|
-| Early | 101 | 0.556 | 6 | 22 |
-| Middle | 101 | 0.547 | 6 | 22 |
-| Late | 101 | 0.556 | 6 | 22 |
-
-Stage fences are measurement instrumentation. Kernel sums and CUDA event spans are different quantities; these profiles do not isolate synchronization's contribution to the CPU/GPU gap.
+`memory_summary.csv` retains the notebook’s warm-up-plus-steady KV maximum; H=128 reaches 110 KiB on that basis. Host RSS samples the whole notebook process.
 
 ## Output checks and measurement scope
 
 | Check | Result |
 |---|---|
-| Native `predict_orders` vs instrumented decision | 18/18 spot checks passed |
-| Separate unpaced check | 10 paired endpoints per phase/device, 60 pairs; native/instrumented equality asserted by the notebook |
+| Native/cache checks | 408 saved comparison rows passed; reset assertions passed |
+| Stream vs masked full pass | Maximum hidden difference **4.77e-7** |
+| Trained event-replay heads | 5,684 comparisons passed; maximum logit difference **5.25e-6**; atol=rtol=1e-4 |
+| Saved outputs across devices/repeats | Identical for corresponding inputs/configurations |
 
-- All measured predictions select **`BUILD_UNITDEF_506` and one recipient**. This does not exercise the full action vocabulary, multi-recipient workload or gameplay quality.
-- No new held-out accuracy evaluation was performed. Timing states may overlap training. Legacy observations are not certified player-safe.
-- Observation age equals scheduled response latency here because initial age is configured as zero. Live capture age, transport and engine execution are outside the receiver boundary.
-- The unpaced check changes inference context and instrumentation together (`no_grad` vs `inference_mode`, stage fences). It is not an isolated fence-cost estimate or optimization result.
-- H=1 is stateless across decisions. No BAR temporal cache, cache-reset/eviction implementation, quantization or concurrent-serving result is claimed.
+- Native eager KV streaming; OBS and preceding CMD tokens follow the B04 cache semantics. Two-layer context is filled before measured calls.
+- Training was event-anchored; main timing uses fixed 2 Hz observations. Requested feedback is encoded on the preceding available snapshot.
+- Of **159** unique-window feedback requests, **87** were committed and **72** skipped by codec/mapping rules. Detailed reasons, including prefill, are in `memory.csv`.
+- Trained temporal predictions were one-recipient `MOVE`; snapshot predictions were `BUILD_UNITDEF_506`, reaching 106 recipients on Pinewood.
+- Both recordings are training matches with legacy observations. Pinewood uses the existing checkpoint vocabulary/grid. Stage fences add instrumentation overhead; capture, network and engine costs sit outside the recording boundary.
 
 ## Evidence files
 
-[evidence/c01](../../evidence/c01) contains the original notebook's result CSVs and plots:
+[evidence/c01](../../evidence/c01) contains my Kaggle run’s supporting CSVs and selected figures.
 
 | Files | Contents |
 |---|---|
-| `timings.csv`, `summary.csv`, `stage_summary.csv` | Raw timings and latency/stage summaries |
-| `workload.csv`, `history_preparation.csv` | Observation sizes and history-preparation timings |
-| `memory.csv`, `native_unpaced.csv` | Memory and separate native/instrumented measurements |
-| `profile_summary.csv`, `operators_*.csv` | Kernel summaries and profiler operator tables |
-| `timing_curves.png`, `warmup_queue.png`, `history_preparation.png` | Notebook plots |
+| `timings.csv.gz`, `summary.csv`, `stage_summary.csv` | Raw calls, repeat/recording percentiles and stage summaries |
+| `workload.csv`, `model_sizes.csv`, `action_coverage.csv` | Inputs, model dimensions and output/feedback counts |
+| `memory.csv`, `memory_summary.csv` | Per-repeat memory and aggregates |
+| `native_checks.csv`, `event_replay_checks.csv` | Output/cache agreement and conditioned-head errors |
+| `order_batch_timings.csv`, `order_batch_summary.csv` | Controlled multi-order service measurements |
+| `profile_summary.csv`, `profile_operators.csv.gz` | Kernel summaries and operator tables |
+| `trained_h8_stages.png`, `order_batch_sensitivity.png` | Selected stage and order-count figures |
