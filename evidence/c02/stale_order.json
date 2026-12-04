@@ -1,0 +1,40 @@
+{
+  "order": {
+    "command_id": 20,
+    "command_name": "ATTACK",
+    "unit_ids": [
+      13122,
+      646,
+      5647,
+      29969,
+      22354,
+      12443,
+      7459,
+      30372,
+      31654,
+      12907,
+      6124,
+      8112,
+      6459
+    ],
+    "params": [
+      23513.0
+    ],
+    "options": 16,
+    "pairwise": false
+  },
+  "sent_frame": 15000,
+  "arrival_frame": 15015,
+  "target_in_view": {
+    "15000": true,
+    "15015": false
+  },
+  "executor_on_time": "issued",
+  "executor_on_arrival": [
+    [
+      "reject",
+      "target_gone"
+    ]
+  ],
+  "history_if_reported_anyway": "target_not_in_observation"
+}
