@@ -1,0 +1,865 @@
+model,history,weight_status,architecture,replay,map,phase,device,repeat,source_frame,order_count,service_ms,decoder_and_intrabatch_feedback_ms,recipients,serialized_bytes,peak_allocated_mib,native_orders_match
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4050,1,7.031855,1.792942,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4050,1,7.183124,1.869707,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4050,1,6.928192,1.952959,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4050,4,23.502714,18.409817,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4050,4,23.577667,18.441311,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4050,4,23.53198,18.615124,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4050,8,48.003522,43.025742,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4050,8,50.798954,45.617095,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4050,8,50.417626,45.184675,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4065,1,6.951159,1.719364,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4065,1,7.097307,1.790205,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4065,1,6.934354,1.773197,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4065,4,23.498216,18.525952,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4065,4,23.662049,18.738593,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4065,4,24.033101,18.84958,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4065,8,45.660946,40.727448,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4065,8,45.438423,40.499579,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4065,8,46.483368,41.516478,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4080,1,7.244005,1.914034,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4080,1,7.546718,1.83143,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4080,1,6.688336,1.69625,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4080,4,23.484222,18.37657,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4080,4,23.622286,18.706404,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4080,4,23.228581,18.139454,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4080,8,45.632709,40.740931,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4080,8,46.970328,42.021672,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4080,8,46.22662,41.31564,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4095,1,6.966931,1.700082,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4095,1,7.343016,1.881862,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4095,1,7.013458,1.743808,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4095,4,23.512147,18.638976,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4095,4,23.169541,18.237454,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4095,4,23.419586,18.5246,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4095,8,45.330009,40.425605,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4095,8,47.236384,42.245436,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4095,8,46.10403,40.883525,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4110,1,6.705631,1.824121,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4110,1,6.576937,1.691387,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4110,1,7.787136,2.821193,1,189,10.6953125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4110,4,24.334666,19.255162,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4110,4,23.84337,18.842852,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4110,4,24.011836,18.888948,4,642,10.697265625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4110,8,45.59322,40.629515,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4110,8,46.253415,41.322014,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4110,8,46.155236,40.919215,8,1246,10.69921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4125,1,6.565767,1.694805,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4125,1,6.656284,1.697819,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4125,1,6.639715,1.776531,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4125,4,23.30136,18.369656,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4125,4,23.952106,19.028841,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4125,4,24.325962,18.525276,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4125,8,47.113507,42.124221,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4125,8,46.222604,41.272465,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4125,8,46.153188,40.970279,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4140,1,6.606757,1.675984,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4140,1,6.870304,1.778199,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4140,1,6.964408,1.748304,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4140,4,24.052424,18.97559,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4140,4,23.67938,18.641548,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4140,4,24.538078,19.419301,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4140,8,47.856168,42.755733,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4140,8,47.039951,41.591744,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4140,8,47.450371,42.381937,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4155,1,7.332645,2.082063,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4155,1,6.701211,1.73717,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4155,1,6.666539,1.696475,1,189,10.69677734375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4155,4,24.800806,19.073093,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4155,4,24.628508,19.563836,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4155,4,24.480869,19.464497,4,646,10.69873046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,1,4155,8,46.78462,41.5903,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,2,4155,8,47.367273,42.121357,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cuda:0,3,4155,8,47.532176,42.146252,8,1254,10.70068359375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9000,1,7.290204,1.704362,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9000,1,7.301859,1.77568,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9000,1,7.537976,1.683337,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9000,4,23.991428,18.315732,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9000,4,23.712101,18.223082,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9000,4,24.842783,19.083578,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9000,8,45.886405,40.150511,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9000,8,46.366838,40.477121,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9000,8,46.448175,40.81795,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9015,1,7.509463,1.883597,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9015,1,7.34615,1.696122,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9015,1,7.157132,1.655998,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9015,4,23.831853,18.316049,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9015,4,24.259105,18.584799,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9015,4,24.733825,18.837964,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9015,8,46.892317,41.313763,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9015,8,45.620391,40.151538,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9015,8,45.766672,40.094783,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9030,1,7.174459,1.692304,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9030,1,7.826582,1.752023,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9030,1,7.338146,1.751149,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9030,4,25.64278,20.14588,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9030,4,24.517641,18.698681,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9030,4,25.050337,19.473203,4,643,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9030,8,47.558026,41.871294,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9030,8,46.661126,40.99959,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9030,8,46.950281,41.335736,8,1251,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9045,1,7.931934,1.795407,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9045,1,7.363349,1.675892,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9045,1,7.384871,1.695008,1,188,10.78759765625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9045,4,24.327375,18.699866,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9045,4,24.728365,19.130962,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9045,4,24.040807,18.443011,4,643,10.78955078125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9045,8,47.946899,41.872911,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9045,8,47.037863,41.167391,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9045,8,46.65453,40.637219,8,1251,10.79150390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9060,1,7.802564,1.713043,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9060,1,7.648316,1.843898,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9060,1,7.247445,1.702092,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9060,4,25.19387,19.28632,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9060,4,23.906431,18.332059,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9060,4,24.267811,18.447064,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9060,8,56.002631,50.305484,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9060,8,67.185731,58.046844,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9060,8,48.512315,42.322079,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9075,1,7.257914,1.697522,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9075,1,7.88999,1.797206,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9075,1,7.368093,1.697671,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9075,4,25.115248,19.184569,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9075,4,24.247664,18.67413,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9075,4,25.240803,19.563842,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9075,8,46.689332,41.038969,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9075,8,47.778454,42.010777,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9075,8,47.361089,41.64332,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9090,1,7.245831,1.681331,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9090,1,8.024747,1.728853,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9090,1,7.467422,1.687635,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9090,4,25.734885,19.85631,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9090,4,24.599751,18.718663,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9090,4,25.098865,19.163308,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9090,8,46.55597,40.882588,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9090,8,47.912624,42.005484,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9090,8,49.159737,42.327537,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9105,1,7.678563,1.785315,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9105,1,7.360654,1.72048,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9105,1,7.253504,1.710708,1,188,10.7861328125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9105,4,24.837275,19.037738,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9105,4,25.124389,19.149689,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9105,4,24.491153,18.647016,4,643,10.7880859375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,1,9105,8,46.97774,41.314647,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,2,9105,8,47.944255,42.197503,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cuda:0,3,9105,8,46.707039,40.880747,8,1251,10.7900390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18000,1,8.685023,2.078166,1,189,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18000,1,8.07849,1.820777,1,189,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18000,1,7.950593,1.741596,1,189,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18000,4,25.448832,19.289031,4,644,10.8642578125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18000,4,24.645937,18.307471,4,644,10.8642578125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18000,4,24.460754,18.198386,4,644,10.8642578125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18000,8,48.591655,42.145534,8,1252,10.8662109375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18000,8,49.875718,43.351119,8,1252,10.8662109375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18000,8,49.172656,42.688332,8,1252,10.8662109375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18015,1,12.754185,1.750181,1,189,10.85888671875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18015,1,12.131786,1.709835,1,189,10.85888671875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18015,1,12.250289,1.714197,1,189,10.85888671875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18015,4,31.209928,18.777121,4,645,10.86083984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18015,4,29.361054,18.818543,4,645,10.86083984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18015,4,28.999727,18.696193,4,645,10.86083984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18015,8,50.794917,40.545655,8,1253,10.86279296875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18015,8,52.035784,41.508099,8,1253,10.86279296875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18015,8,52.574908,42.200107,8,1253,10.86279296875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18030,1,8.131834,1.697141,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18030,1,8.056436,1.708995,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18030,1,8.054766,1.73208,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18030,4,25.494848,19.228413,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18030,4,25.19276,18.820669,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18030,4,25.759144,19.373808,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18030,8,48.198725,41.689795,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18030,8,47.986035,41.549812,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18030,8,47.453498,41.147015,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18045,1,7.852144,1.709156,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18045,1,8.120362,1.728278,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18045,1,7.795726,1.702585,1,189,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18045,4,24.719981,18.385598,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18045,4,25.672366,19.534863,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18045,4,25.289344,18.814786,4,644,10.8603515625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18045,8,49.701783,43.243189,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18045,8,48.331286,41.702423,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18045,8,50.287958,43.729812,8,1252,10.8623046875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18060,1,7.98256,1.674012,1,189,10.8544921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18060,1,8.048227,1.732033,1,189,10.8544921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18060,1,7.883576,1.704096,1,189,10.8544921875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18060,4,24.998443,18.684541,4,644,10.8564453125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18060,4,24.65189,18.432825,4,644,10.8564453125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18060,4,25.120336,18.801511,4,644,10.8564453125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18060,8,47.412185,40.924826,8,1252,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18060,8,49.995856,42.994723,8,1252,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18060,8,48.442627,42.049335,8,1252,10.8583984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18075,1,7.879213,1.725909,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18075,1,8.034912,1.737161,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18075,1,7.984125,1.714996,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18075,4,26.076155,19.530251,4,644,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18075,4,25.866516,19.625099,4,644,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18075,4,25.559945,18.909262,4,644,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18075,8,47.683476,41.451169,8,1252,10.85791015625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18075,8,49.453167,43.100361,8,1252,10.85791015625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18075,8,51.839684,45.263289,8,1252,10.85791015625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18090,1,7.931144,1.762847,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18090,1,7.858312,1.734819,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18090,1,8.244394,1.846115,1,189,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18090,4,24.736102,18.463244,4,644,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18090,4,24.786319,18.56968,4,644,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18090,4,26.107545,19.645917,4,644,10.85400390625,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18090,8,47.630812,41.429429,8,1252,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18090,8,47.990305,41.480337,8,1252,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18090,8,49.539615,42.419696,8,1252,10.85595703125,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18105,1,8.084818,1.778431,1,189,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18105,1,7.69557,1.680771,1,189,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18105,1,7.722587,1.667887,1,189,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18105,4,28.014781,21.251653,4,644,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18105,4,26.670695,19.554765,4,644,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18105,4,25.745398,19.344584,4,644,10.84521484375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,1,18105,8,50.495636,43.524323,8,1252,10.84716796875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,2,18105,8,49.143031,42.547438,8,1252,10.84716796875,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cuda:0,3,18105,8,47.478579,41.011621,8,1252,10.84716796875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6270,1,7.361466,1.777376,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6270,1,6.861605,1.725852,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6270,1,6.728061,1.701215,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6270,4,23.875298,18.627747,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6270,4,23.449332,18.376855,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6270,4,24.270923,19.286427,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6270,8,46.106566,41.013418,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6270,8,46.614234,41.542204,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6270,8,46.56543,41.473172,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6285,1,6.63914,1.658686,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6285,1,6.802384,1.673923,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6285,1,6.631942,1.680855,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6285,4,23.231407,18.262691,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6285,4,23.267374,18.285596,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6285,4,23.692371,18.515793,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6285,8,48.118043,42.817589,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6285,8,46.672287,41.224871,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6285,8,46.933948,41.785954,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6300,1,6.860583,1.880434,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6300,1,7.075653,1.815458,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6300,1,6.902913,1.845332,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6300,4,23.630323,18.552777,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6300,4,31.014143,25.851469,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6300,4,33.376316,24.285067,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6300,8,46.060206,40.774833,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6300,8,46.355465,41.364442,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6300,8,66.787472,60.790441,33,1416,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6315,1,8.800722,1.873975,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6315,1,7.436031,1.856312,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6315,1,7.036684,1.674824,1,187,10.71142578125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6315,4,23.396048,18.449344,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6315,4,24.148147,18.919263,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6315,4,23.923309,18.982195,29,808,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6315,8,45.303495,40.305643,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6315,8,46.203842,41.241425,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6315,8,46.310879,41.318588,34,1423,10.7890625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6330,1,6.568233,1.667239,1,187,10.7109375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6330,1,6.704134,1.743575,1,187,10.7109375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6330,1,6.656894,1.677157,1,187,10.7109375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6330,4,22.941109,18.031297,30,815,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6330,4,24.1611,19.171636,30,815,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6330,4,23.752784,18.271276,30,815,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6330,8,45.265016,40.077918,35,1430,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6330,8,46.399038,41.027123,35,1430,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6330,8,45.931982,40.827551,35,1430,10.79248046875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6345,1,6.688175,1.67803,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6345,1,6.693155,1.678388,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6345,1,6.815134,1.664332,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6345,4,23.523496,18.380187,30,815,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6345,4,23.366644,18.257526,30,815,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6345,4,24.048009,18.860296,30,815,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6345,8,46.095445,41.04036,36,1436,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6345,8,45.593242,40.523039,36,1436,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6345,8,46.233388,41.258515,36,1436,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6360,1,6.756048,1.664727,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6360,1,6.535355,1.636938,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6360,1,6.742892,1.67054,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6360,4,23.198615,18.32278,31,821,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6360,4,23.290207,18.355719,31,821,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6360,4,23.658394,18.547987,31,821,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6360,8,46.055066,40.928066,35,1429,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6360,8,45.464367,40.485228,35,1429,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6360,8,46.446473,41.298246,35,1429,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6375,1,6.780846,1.73725,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6375,1,6.92688,1.784832,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6375,1,7.177259,1.889853,1,187,10.708984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6375,4,24.04447,19.04659,32,828,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6375,4,23.424807,18.289599,32,828,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6375,4,23.664288,18.766076,32,828,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,1,6375,8,45.803268,40.739634,38,1449,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,2,6375,8,46.027766,40.719627,38,1449,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cuda:0,3,6375,8,45.548256,40.522401,38,1449,10.79052734375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23550,1,7.798126,1.791593,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23550,1,7.45373,1.68821,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23550,1,7.720042,1.784613,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23550,4,25.950196,18.643583,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23550,4,24.871656,19.012262,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23550,4,24.624472,18.820759,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23550,8,49.741805,43.865319,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23550,8,47.888034,41.448145,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23550,8,46.592271,40.66299,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23565,1,7.583164,1.679956,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23565,1,7.81819,1.830979,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23565,1,7.42786,1.668628,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23565,4,24.468833,18.607421,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23565,4,24.960574,18.640479,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23565,4,24.142919,18.253365,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23565,8,47.416504,41.455592,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23565,8,48.078842,42.09602,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23565,8,48.636299,42.430748,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23580,1,7.47895,1.7097,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23580,1,7.751115,1.693456,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23580,1,7.443398,1.67771,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23580,4,24.756946,18.837506,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23580,4,24.69794,18.672992,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23580,4,24.358529,18.323444,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23580,8,48.708006,42.698434,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23580,8,48.152394,42.135055,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23580,8,47.828167,41.861034,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23595,1,7.917431,1.740062,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23595,1,8.624734,2.160398,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23595,1,9.465455,1.691739,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23595,4,24.678701,18.64912,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23595,4,26.74672,20.745591,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23595,4,25.247308,19.152027,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23595,8,48.335306,42.298001,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23595,8,47.944156,42.001061,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23595,8,47.63408,41.397564,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23610,1,7.750769,1.689392,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23610,1,7.629467,1.754027,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23610,1,7.727242,1.709375,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23610,4,24.478016,18.650016,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23610,4,24.070281,18.246584,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23610,4,24.430635,18.570739,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23610,8,47.494016,41.171244,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23610,8,47.382067,41.428372,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23610,8,48.490168,42.45999,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23625,1,7.699659,1.717411,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23625,1,7.688689,1.720227,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23625,1,7.491023,1.695104,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23625,4,24.645844,18.66599,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23625,4,25.148329,19.056684,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23625,4,24.823749,18.970553,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23625,8,47.461928,41.343515,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23625,8,47.105929,41.145761,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23625,8,50.004821,43.909111,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23640,1,7.741254,1.707416,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23640,1,7.734421,1.791938,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23640,1,7.638099,1.686847,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23640,4,24.314433,18.393834,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23640,4,24.721555,18.851085,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23640,4,25.785401,19.51208,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23640,8,48.129141,42.050552,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23640,8,47.689688,41.751505,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23640,8,48.595585,41.652389,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23655,1,7.610918,1.749118,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23655,1,7.5803,1.710735,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23655,1,7.735544,1.817328,1,186,10.81689453125,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23655,4,25.214253,19.12043,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23655,4,25.115912,19.224537,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23655,4,24.454923,18.531349,104,1295,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,1,23655,8,48.007247,42.014452,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,2,23655,8,47.814911,41.462294,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cuda:0,3,23655,8,51.259466,45.25283,169,2293,11.02294921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41880,1,10.540174,1.924798,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41880,1,8.322982,1.747935,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41880,1,8.475806,1.683468,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41880,4,25.661836,18.691884,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41880,4,26.690429,19.955278,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41880,4,26.189502,19.164479,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41880,8,48.623057,41.760057,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41880,8,48.690025,42.012185,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41880,8,48.593652,42.001878,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41895,1,9.201357,1.904186,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41895,1,8.355406,1.69683,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41895,1,8.271474,1.708922,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41895,4,25.715009,18.965219,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41895,4,25.935854,19.413636,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41895,4,25.36362,18.817731,161,1690,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41895,8,52.341514,45.670889,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41895,8,48.482934,41.497666,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41895,8,47.783362,41.162419,261,2938,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41910,1,8.114881,1.699884,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41910,1,8.145494,1.71086,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41910,1,8.094614,1.683583,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41910,4,29.627179,22.818681,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41910,4,39.21848,28.368778,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41910,4,38.309077,27.196849,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41910,8,49.322556,41.87348,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41910,8,48.995741,42.398492,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41910,8,47.819417,41.100195,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41925,1,8.075593,1.642886,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41925,1,8.230314,1.67409,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41925,1,8.212365,1.643184,1,186,10.9013671875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41925,4,25.405824,18.468396,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41925,4,26.081653,19.657834,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41925,4,25.158686,18.590668,162,1696,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41925,8,46.977256,40.513898,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41925,8,47.753004,41.021862,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41925,8,47.657382,40.927968,262,2944,11.2099609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41940,1,8.161423,1.810837,1,186,10.89794921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41940,1,8.260249,1.852052,1,186,10.89794921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41940,1,8.05168,1.663206,1,186,10.89794921875,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41940,4,25.895107,19.435923,162,1696,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41940,4,25.902397,19.068222,162,1696,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41940,4,27.64713,20.547201,162,1696,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41940,8,49.167945,42.601186,262,2944,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41940,8,47.346574,40.274196,262,2944,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41940,8,48.721431,42.011007,262,2944,11.20947265625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41955,1,9.098618,1.829416,1,186,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41955,1,9.067165,1.901992,1,186,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41955,1,9.119311,1.791495,1,186,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41955,4,26.236087,19.46586,162,1696,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41955,4,26.414644,19.710203,162,1696,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41955,4,24.899386,18.433321,162,1696,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41955,8,48.340379,41.573584,262,2944,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41955,8,49.175141,42.256514,262,2944,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41955,8,49.149603,42.5183,262,2944,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41970,1,8.150533,1.668019,1,187,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41970,1,8.060667,1.67399,1,187,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41970,1,8.078845,1.718208,1,187,10.8974609375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41970,4,25.037027,18.463494,165,1718,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41970,4,24.749336,18.243138,165,1718,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41970,4,24.887196,18.335185,165,1718,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41970,8,47.243422,40.55967,265,2966,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41970,8,46.984451,40.484449,265,2966,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41970,8,48.027382,40.625232,265,2966,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41985,1,14.260669,1.749815,1,186,10.8994140625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41985,1,12.130454,1.722115,1,186,10.8994140625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41985,1,12.945921,1.717923,1,186,10.8994140625,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41985,4,29.477544,18.473865,164,1710,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41985,4,28.970204,18.320282,164,1710,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41985,4,29.009259,18.230204,164,1710,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,1,41985,8,50.837442,40.237226,264,2958,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,2,41985,8,51.22129,40.429093,264,2958,11.208984375,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cuda:0,3,41985,8,50.963348,40.475674,264,2958,11.208984375,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4050,1,3.659382,1.015417,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4050,1,3.967696,1.089805,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4050,1,3.675936,1.017835,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4050,4,14.422413,11.830193,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4050,4,13.52151,10.41722,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4050,4,12.291248,9.634939,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4050,8,23.109478,20.455618,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4050,8,24.934872,22.201224,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4050,8,24.017562,21.383765,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4065,1,3.455105,1.003038,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4065,1,3.647097,1.081743,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4065,1,3.889348,1.046748,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4065,4,12.256222,9.651656,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4065,4,11.972677,9.477228,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4065,4,13.127889,10.244873,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4065,8,24.213329,21.447208,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4065,8,23.825455,21.125099,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4065,8,23.910775,21.191115,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4080,1,3.772586,1.08865,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4080,1,3.805781,1.087642,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4080,1,3.90621,1.107739,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4080,4,12.471553,9.794401,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4080,4,12.848865,10.166519,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4080,4,14.118676,11.304726,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4080,8,23.403491,20.67492,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4080,8,22.564116,20.130872,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4080,8,22.719719,20.173101,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4095,1,3.822051,1.120914,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4095,1,3.81479,1.058759,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4095,1,3.474553,0.94978,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4095,4,12.713041,10.208007,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4095,4,14.841255,11.6082,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4095,4,14.281173,11.281173,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4095,8,22.478223,19.830462,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4095,8,22.84166,20.344898,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4095,8,24.070062,21.424822,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4110,1,3.639062,1.039356,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4110,1,3.687189,0.961218,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4110,1,3.521088,1.059095,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4110,4,12.164489,9.535508,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4110,4,12.162278,9.230033,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4110,4,12.166147,9.338472,4,642,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4110,8,24.231123,21.173893,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4110,8,23.931585,21.008951,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4110,8,22.351951,19.708965,8,1246,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4125,1,4.013487,1.122909,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4125,1,3.593479,1.064064,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4125,1,3.74326,1.021938,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4125,4,12.784401,9.9891,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4125,4,12.717698,9.532555,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4125,4,12.901153,10.020098,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4125,8,23.45194,20.5583,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4125,8,23.078744,20.387636,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4125,8,23.835518,21.049649,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4140,1,3.738082,1.044387,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4140,1,3.524945,1.066139,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4140,1,3.611689,0.943544,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4140,4,12.51097,9.840152,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4140,4,12.533276,9.222044,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4140,4,11.696738,9.101159,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4140,8,23.400758,20.750331,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4140,8,23.226791,20.552282,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4140,8,23.444194,20.883927,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4155,1,3.74891,1.051409,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4155,1,3.66979,0.988143,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4155,1,3.8993,1.271412,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4155,4,13.884761,10.987063,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4155,4,13.889082,10.90835,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4155,4,13.180619,10.477636,4,646,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,1,4155,8,23.863492,21.097582,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,2,4155,8,24.572841,21.64403,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,cpu,3,4155,8,23.591404,20.874251,8,1254,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9000,1,4.482298,1.115206,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9000,1,4.573765,1.090751,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9000,1,4.707521,1.309254,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9000,4,12.977761,9.326061,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9000,4,13.841703,10.374989,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9000,4,13.935596,10.387306,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9000,8,25.917246,22.344082,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9000,8,27.351836,23.716641,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9000,8,26.416886,22.758692,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9015,1,5.012738,1.105207,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9015,1,4.858132,1.118719,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9015,1,4.867646,1.178736,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9015,4,13.608057,10.040388,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9015,4,13.554333,10.117452,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9015,4,13.437571,9.918367,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9015,8,25.039964,21.739148,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9015,8,25.42214,21.850723,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9015,8,25.895537,22.415862,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9030,1,4.554954,1.149159,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9030,1,4.893699,1.080511,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9030,1,4.58585,1.118569,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9030,4,13.710959,10.10257,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9030,4,13.551821,9.969065,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9030,4,12.725215,9.128486,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9030,8,24.664646,20.875088,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9030,8,23.605068,20.320074,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9030,8,22.831861,19.502297,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9045,1,4.228374,1.100976,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9045,1,4.089283,0.933708,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9045,1,4.27785,0.936309,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9045,4,12.289532,9.042576,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9045,4,12.208002,9.04809,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9045,4,12.032672,8.846324,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9045,8,23.057372,19.802582,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9045,8,22.861518,19.682427,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9045,8,23.773929,20.411135,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9060,1,4.169334,1.000804,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9060,1,4.454424,1.004083,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9060,1,4.428271,1.063852,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9060,4,12.520366,9.205659,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9060,4,13.279224,9.863224,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9060,4,13.110273,9.902147,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9060,8,24.081017,20.628495,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9060,8,24.483426,21.149635,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9060,8,24.167212,20.770634,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9075,1,4.708658,1.105264,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9075,1,4.222743,1.004776,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9075,1,4.698164,1.100877,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9075,4,13.26434,10.047527,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9075,4,12.664122,9.248343,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9075,4,12.866356,9.190772,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9075,8,24.366784,20.710274,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9075,8,23.398687,20.094303,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9075,8,23.372116,20.074632,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9090,1,4.384928,1.000295,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9090,1,4.457239,1.134637,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9090,1,4.186041,0.922634,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9090,4,12.514863,9.075357,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9090,4,12.652697,9.39672,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9090,4,12.805841,9.383762,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9090,8,24.053613,20.756925,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9090,8,23.820853,20.547386,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9090,8,24.058376,20.791554,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9105,1,4.547767,1.024468,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9105,1,4.487394,1.083009,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9105,1,4.3871,1.091371,1,188,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9105,4,13.555289,9.810768,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9105,4,13.067596,9.573323,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9105,4,13.672322,9.816209,4,643,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,1,9105,8,23.615667,20.266556,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,2,9105,8,24.958752,21.319881,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,cpu,3,9105,8,24.432496,20.815987,8,1251,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18000,1,4.891236,1.077689,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18000,1,5.047321,1.117712,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18000,1,5.188066,1.386904,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18000,4,13.960898,9.954316,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18000,4,13.508193,9.635977,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18000,4,13.791736,9.83861,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18000,8,24.732277,20.704236,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18000,8,25.836703,21.641285,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18000,8,24.476428,20.448204,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18015,1,6.499884,0.9966,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18015,1,6.886393,1.045933,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18015,1,7.287361,1.125137,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18015,4,15.054571,9.32256,4,645,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18015,4,14.744134,9.155088,4,645,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18015,4,14.682475,9.21338,4,645,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18015,8,24.898034,19.282335,8,1253,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18015,8,25.788436,20.362386,8,1253,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18015,8,26.261171,20.58962,8,1253,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18030,1,4.676119,1.030713,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18030,1,5.134683,1.076531,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18030,1,5.037832,1.038413,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18030,4,13.081778,9.1864,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18030,4,13.542343,9.415603,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18030,4,13.267219,9.183651,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18030,8,24.620532,20.753215,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18030,8,24.903814,21.0106,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18030,8,23.401109,19.505927,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18045,1,4.958541,1.07113,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18045,1,4.878313,1.02483,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18045,1,4.732274,1.014608,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18045,4,13.779484,9.719316,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18045,4,13.116894,9.36021,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18045,4,13.457505,9.478802,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18045,8,23.188789,19.345581,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18045,8,24.165405,20.276861,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18045,8,24.199925,20.193065,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18060,1,5.014882,0.982946,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18060,1,4.629626,0.924496,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18060,1,4.491474,0.898879,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18060,4,22.548234,17.346028,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18060,4,22.85116,16.863373,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18060,4,19.620319,13.216564,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18060,8,24.822332,20.49286,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18060,8,24.622597,20.475927,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18060,8,24.092019,20.142688,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18075,1,4.940706,1.123946,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18075,1,4.744008,1.012823,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18075,1,5.200252,1.03819,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18075,4,13.642319,9.717704,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18075,4,13.527907,9.173399,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18075,4,12.995628,9.234139,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18075,8,23.486567,19.684266,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18075,8,24.225807,20.412558,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18075,8,24.405022,20.383866,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18090,1,4.780136,1.007575,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18090,1,4.597299,0.928346,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18090,1,4.783267,1.016744,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18090,4,12.930682,9.012645,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18090,4,13.272781,9.219445,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18090,4,13.153043,9.254425,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18090,8,24.628243,20.772261,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18090,8,25.657062,21.626882,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18090,8,24.614694,20.431323,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18105,1,4.899379,1.032862,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18105,1,4.61061,0.993208,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18105,1,5.017526,0.971515,1,189,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18105,4,12.633185,8.908245,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18105,4,13.67083,9.856943,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18105,4,13.307687,9.333724,4,644,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,1,18105,8,24.859114,21.146322,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,2,18105,8,24.724157,20.92006,8,1252,,True
+trained_temporal_h8,8,trained,temporal,d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,cpu,3,18105,8,23.937144,20.229007,8,1252,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6270,1,3.757627,1.002049,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6270,1,3.603198,0.958278,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6270,1,3.608622,0.982727,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6270,4,12.088984,9.182823,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6270,4,11.688603,8.970136,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6270,4,11.579861,9.028617,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6270,8,23.4114,20.616163,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6270,8,23.205252,20.619661,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6270,8,22.639525,19.877657,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6285,1,3.846227,1.064959,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6285,1,3.663921,0.944701,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6285,1,3.574265,0.967389,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6285,4,12.553316,9.81762,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6285,4,11.378598,8.763536,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6285,4,11.876385,9.289657,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6285,8,23.355295,20.208701,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6285,8,22.307483,19.714342,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6285,8,22.605698,19.981809,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6300,1,3.506912,0.958853,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6300,1,3.517778,0.955533,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6300,1,4.077976,1.354488,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6300,4,11.844525,9.02771,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6300,4,11.903042,9.315792,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6300,4,12.765924,10.175033,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6300,8,23.482708,20.506864,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6300,8,22.896697,20.132835,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6300,8,22.937979,20.280675,33,1416,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6315,1,3.611469,0.962073,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6315,1,3.577707,0.963673,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6315,1,4.35936,1.346098,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6315,4,11.766818,9.204415,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6315,4,12.738131,10.065192,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6315,4,12.645142,10.091952,29,808,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6315,8,23.740375,20.960438,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6315,8,22.664207,19.882686,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6315,8,22.624017,20.033484,34,1423,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6330,1,3.694386,1.100105,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6330,1,3.596217,1.067628,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6330,1,3.687527,0.975893,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6330,4,11.610991,8.939491,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6330,4,11.663181,9.074667,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6330,4,12.673276,9.780048,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6330,8,22.487677,19.717443,35,1430,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6330,8,23.01191,20.23528,35,1430,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6330,8,22.414124,19.742332,35,1430,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6345,1,3.497525,0.883847,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6345,1,3.775125,0.966243,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6345,1,3.471815,0.954544,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6345,4,12.095014,9.573712,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6345,4,12.079657,9.412555,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6345,4,12.910897,10.218923,30,815,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6345,8,24.316791,21.305606,36,1436,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6345,8,23.571495,20.83898,36,1436,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6345,8,22.855571,20.107758,36,1436,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6360,1,3.672655,0.959395,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6360,1,3.611424,0.97646,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6360,1,3.647408,0.971238,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6360,4,12.090348,9.527513,31,821,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6360,4,12.098858,9.258556,31,821,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6360,4,12.495443,9.841704,31,821,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6360,8,21.899858,19.016969,35,1429,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6360,8,22.577423,19.938552,35,1429,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6360,8,21.778845,19.190609,35,1429,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6375,1,3.676063,0.995426,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6375,1,3.814247,1.153565,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6375,1,3.747541,0.961726,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6375,4,11.516024,8.828991,32,828,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6375,4,11.442336,8.930343,32,828,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6375,4,12.24307,9.543801,32,828,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,1,6375,8,24.45264,21.696707,38,1449,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,2,6375,8,24.219962,21.335334,38,1449,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,cpu,3,6375,8,24.718499,21.957187,38,1449,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23550,1,4.707082,1.12593,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23550,1,4.894485,1.114287,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23550,1,4.898825,1.398292,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23550,4,13.915544,9.995911,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23550,4,13.777345,10.076927,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23550,4,14.311991,10.505164,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23550,8,24.776726,21.138491,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23550,8,26.284751,22.486671,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23550,8,25.74394,22.051954,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23565,1,4.680837,1.070895,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23565,1,4.518395,1.095797,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23565,1,4.415101,1.000582,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23565,4,13.654861,9.920328,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23565,4,13.674685,10.133199,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23565,4,13.786611,10.044173,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23565,8,25.578441,21.627358,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23565,8,25.789428,22.091955,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23565,8,26.726935,22.943541,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23580,1,4.684694,1.057022,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23580,1,4.620981,1.018212,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23580,1,4.931591,1.155449,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23580,4,15.204769,11.608453,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23580,4,13.601528,9.903554,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23580,4,14.049696,10.404798,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23580,8,25.529127,21.785426,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23580,8,25.305847,21.611457,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23580,8,25.369068,21.602529,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23595,1,4.430352,1.033267,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23595,1,4.87876,1.17586,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23595,1,4.972576,1.26054,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23595,4,13.852831,10.212439,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23595,4,13.405876,9.909335,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23595,4,13.301115,9.783657,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23595,8,25.387254,21.733829,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23595,8,24.537007,20.816751,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23595,8,25.012512,21.489485,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23610,1,4.659362,1.077894,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23610,1,4.441584,0.996568,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23610,1,4.39207,1.0004,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23610,4,13.955602,9.932302,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23610,4,13.649204,10.202077,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23610,4,14.079709,10.108362,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23610,8,25.14324,21.416568,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23610,8,25.949314,22.154158,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23610,8,24.994566,21.352537,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23625,1,4.372429,0.970593,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23625,1,4.318975,0.912602,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23625,1,4.530487,1.091956,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23625,4,13.976003,10.229553,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23625,4,13.712696,10.009256,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23625,4,13.881507,10.245627,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23625,8,24.613441,20.805196,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23625,8,24.480431,20.833377,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23625,8,25.206883,21.398907,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23640,1,4.439258,1.005253,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23640,1,4.540924,1.112279,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23640,1,4.619912,1.031403,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23640,4,13.245646,9.794382,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23640,4,13.007142,9.529521,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23640,4,13.530784,9.898439,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23640,8,24.876682,21.379648,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23640,8,27.036815,21.515011,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23640,8,24.618281,20.997477,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23655,1,4.555439,1.015433,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23655,1,4.597333,1.037175,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23655,1,4.313116,0.8602,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23655,4,12.719311,9.192807,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23655,4,12.718563,9.244818,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23655,4,13.297593,9.713746,104,1295,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,1,23655,8,26.119768,22.532962,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,2,23655,8,25.26305,21.526932,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,cpu,3,23655,8,24.735213,21.193103,169,2293,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41880,1,5.289872,1.060433,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41880,1,5.1668,1.036418,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41880,1,5.607792,1.243441,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41880,4,15.456632,10.467595,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41880,4,14.850953,10.574485,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41880,4,14.905643,10.722739,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41880,8,25.434901,21.170538,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41880,8,26.462591,21.975986,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41880,8,26.095638,21.751861,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41895,1,5.088181,1.01948,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41895,1,5.014353,1.057718,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41895,1,5.014582,1.0191,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41895,4,15.199022,10.965822,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41895,4,14.110586,9.86996,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41895,4,13.891107,9.853516,161,1690,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41895,8,26.586568,21.915888,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41895,8,25.391131,21.220913,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41895,8,26.558461,22.156084,261,2938,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41910,1,5.034881,0.988247,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41910,1,5.002907,0.936865,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41910,1,5.083127,0.959456,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41910,4,14.709364,10.071185,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41910,4,15.090029,10.901302,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41910,4,13.848157,9.749191,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41910,8,27.108472,22.722092,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41910,8,25.994769,21.823029,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41910,8,26.692976,22.206452,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41925,1,5.636008,1.025886,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41925,1,5.105875,1.034487,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41925,1,5.433794,1.098048,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41925,4,13.931613,9.850543,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41925,4,14.482643,10.29025,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41925,4,14.712737,10.371627,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41925,8,26.406532,22.099498,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41925,8,26.056162,21.760122,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41925,8,26.38284,22.054742,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41940,1,5.469244,1.177029,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41940,1,5.542744,1.046003,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41940,1,5.043397,1.039683,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41940,4,14.585102,10.272965,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41940,4,14.82897,10.518593,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41940,4,15.762781,10.98532,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41940,8,27.237388,22.752883,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41940,8,26.98681,22.542083,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41940,8,26.583757,21.726151,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41955,1,5.435748,1.043112,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41955,1,5.119095,1.020777,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41955,1,5.383134,1.06816,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41955,4,13.896309,9.589697,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41955,4,14.042012,9.837746,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41955,4,14.097636,9.975371,162,1696,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41955,8,26.314354,22.065921,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41955,8,26.596985,22.379527,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41955,8,26.901517,22.617972,262,2944,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41970,1,5.365611,1.027677,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41970,1,5.140247,1.023098,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41970,1,5.544324,1.027708,1,187,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41970,4,14.99067,10.636334,165,1718,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41970,4,14.917165,10.503402,165,1718,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41970,4,14.922702,10.613595,165,1718,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41970,8,26.8336,22.45053,265,2966,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41970,8,26.46026,22.112808,265,2966,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41970,8,26.322677,22.052834,265,2966,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41985,1,7.110955,1.03796,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41985,1,6.905567,1.036012,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41985,1,7.330728,1.064875,1,186,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41985,4,17.017117,11.145786,164,1710,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41985,4,15.296161,9.568231,164,1710,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41985,4,16.108557,10.357288,164,1710,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,1,41985,8,27.876362,21.686563,264,2958,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,2,41985,8,28.421457,22.594761,264,2958,,True
+trained_temporal_h8,8,trained,temporal,4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,cpu,3,41985,8,29.651753,23.368616,264,2958,,True

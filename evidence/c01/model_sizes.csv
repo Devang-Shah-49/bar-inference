@@ -1,0 +1,8 @@
+model,history,weight_status,architecture,encoder,decoder,history_parameters,total_parameters,action_types,location_classes,unit_cap
+random_temporal,1,random,temporal,32720,203733,157888,394341,36,864,128
+random_temporal,8,random,temporal,32720,203733,157888,394341,36,864,128
+random_temporal,32,random,temporal,32720,203733,157888,394341,36,864,128
+random_temporal,128,random,temporal,32720,203733,157888,394341,36,864,128
+trained_temporal_h1,1,trained,temporal,32720,203733,157888,394341,36,864,128
+trained_temporal_h8,8,trained,temporal,32720,203733,157888,394341,36,864,128
+trained_snapshot,1,trained,snapshot,32720,203733,0,236453,36,864,128
