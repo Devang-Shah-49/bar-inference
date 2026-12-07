@@ -20,9 +20,9 @@ def main():
     )
     parser.add_argument(
         "--backend",
-        choices=["stream", "reference", "vllm"],
+        choices=["stream", "reference", "vllm", "vllm_stream"],
         default="stream",
-        help="vllm: the C03 backend (scripts/c03/vllm_backend.py); needs the vLLM runtime",
+        help="vllm, vllm_stream: the C03 backends (scripts/c03/vllm_backend.py); need the vLLM runtime",
     )
     parser.add_argument(
         "--devices", nargs="+", choices=["cpu", "cuda:0"], default=["cpu", "cuda:0"]
@@ -34,7 +34,7 @@ def main():
 
     study = Study(args)
     engine_stats = None
-    if args.backend == "vllm":
+    if args.backend.startswith("vllm"):
         import sys
 
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "c03"))

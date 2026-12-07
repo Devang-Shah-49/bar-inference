@@ -90,4 +90,26 @@ python scripts/c02/check_parity.py --inputs tmp/c01-inputs --fixtures tmp/c02-ch
     --backend vllm --devices cuda:0 --skip-controls --output-dir tmp/c02-vllm
 ```
 
-`completion.json` must report `"passed": true` with 909 decisions. `vllm_engines.json` records each engine's startup time, request count, mask-table loads and prefix-cache counters. Optional environment variables: `C03_VLLM_MAX_MODEL_LEN` (default 1024), `C03_VLLM_KV_CACHE_BYTES` (256 MiB), `C03_VLLM_GPU_MEMORY_UTILIZATION` (0.2).
+`completion.json` must report `"passed": true` with 909 decisions. `--backend vllm_stream` checks the step 5 backend the same way. `vllm_engines.json` records each engine's startup time, request count, mask-table loads and prefix-cache counters. Optional environment variables: `C03_VLLM_MAX_MODEL_LEN` (default 1024), `C03_VLLM_KV_CACHE_BYTES` (256 MiB), `C03_VLLM_GPU_MEMORY_UTILIZATION` (0.2).
+
+## 6. Decision latency (vLLM runtime)
+
+`latency.py` replays C01's workload with C01's cadence: both recordings, early/middle/late phases, 254 context observations including 20 warm-ups, then 100 steady decisions at 2 Hz. It runs each path in its own subprocess: eager stream on cuda:0 and on CPU, `vllm_full`, `vllm_stream`, and `vllm_stream_inproc`. The full run takes about 40 minutes on a T4.
+
+```sh
+pip install vllm==0.34.0 pandas matplotlib psutil
+python scripts/c03/latency.py --inputs tmp/c01-inputs --output-dir tmp/c03-latency
+# quick check, about 3 minutes
+python scripts/c03/latency.py --inputs tmp/c01-inputs --output-dir tmp/c03-latency-quick \
+    --clips trace_data01.json --phases early --measured 20 --no-pace
+```
+
+Outputs:
+
+- `summary.md`, `summary.csv`, `results.json`.
+- Per path: `timings.csv` with stages, vLLM table/generate time and prompt/cached tokens; `orders.jsonl`; `hidden.pt`; `worker.json` with startup and memory.
+- `logs/`.
+
+Orders and hidden states are compared with `eager_cuda` decision by decision.
+
+`--prewarm-tokens 1024` makes each vLLM engine replay a synthetic growing episode at startup. That moves FlexAttention's kernel compiles out of the measured decisions; the startup time includes them. Rerun only the vLLM paths with `--paths vllm_stream vllm_stream_inproc vllm_stream_b16`.

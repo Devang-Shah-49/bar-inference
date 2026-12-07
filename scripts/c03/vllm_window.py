@@ -68,16 +68,21 @@ def _install(model, window, max_len):
     return {"layers": layers, "window": window, "table_size": max_len, "device": str(device)}
 
 
-def _set_steps(model, steps):
-    """Runs in the worker: load one episode's token timesteps into the table."""
+def _set_steps(model, steps, start=0):
+    """Runs in the worker: write token timesteps into the table from position `start`.
+
+    start=0 loads a new episode. A larger start appends to the episode already loaded.
+    """
     import torch
 
     table = getattr(model, ATTR)
-    if len(steps) > table.shape[0]:
-        raise ValueError(f"episode has {len(steps)} tokens, table holds {table.shape[0]}")
-    table.zero_()
-    table[: len(steps)] = torch.tensor(steps, dtype=torch.int32, device=table.device)
-    return len(steps)
+    end = start + len(steps)
+    if end > table.shape[0]:
+        raise ValueError(f"episode has {end} tokens, table holds {table.shape[0]}")
+    if start == 0:
+        table.zero_()
+    table[start:end] = torch.tensor(steps, dtype=torch.int32, device=table.device)
+    return end
 
 
 def _by_value():
@@ -92,7 +97,7 @@ def install(llm, window, max_len):
     return llm.apply_model(functools.partial(_install, window=int(window), max_len=int(max_len)))
 
 
-def set_episode(llm, steps):
-    """Make the mask use these per-token timesteps (logical position i -> steps[i])."""
+def set_episode(llm, steps, start=0):
+    """Make the mask use these per-token timesteps (logical position start + i -> steps[i])."""
     _by_value()
-    return llm.apply_model(functools.partial(_set_steps, steps=[int(s) for s in steps]))
+    return llm.apply_model(functools.partial(_set_steps, steps=[int(s) for s in steps], start=int(start)))

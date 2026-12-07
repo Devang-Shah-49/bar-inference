@@ -1,0 +1,6 @@
+[eager_cpu] trace_data01.json early r1: median 6.12 ms
+[eager_cpu] trace_data01.json middle r1: median 7.07 ms
+[eager_cpu] trace_data01.json late r1: median 7.48 ms
+[eager_cpu] trace_pinewood.json early r1: median 6.17 ms
+[eager_cpu] trace_pinewood.json middle r1: median 7.20 ms
+[eager_cpu] trace_pinewood.json late r1: median 8.03 ms
