@@ -1,0 +1,838 @@
+{
+  "config": {
+    "backends": [
+      "default",
+      "FLEX_ATTENTION",
+      "TRITON_ATTN",
+      "TORCH_SDPA",
+      "XFORMERS",
+      "FLASH_ATTN"
+    ],
+    "variants": [
+      "b04_fp32",
+      "hd64_fp32",
+      "b04_fp16"
+    ],
+    "lengths": [
+      1,
+      7,
+      64,
+      200
+    ],
+    "tolerance": 0.0001,
+    "seed": 0
+  },
+  "env": {
+    "status": "ok",
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.34.0",
+    "transformers": "5.22.2",
+    "triton": "3.8.0",
+    "xformers": "not importable: ModuleNotFoundError",
+    "flashinfer": "0.7.3",
+    "cuda_available": true,
+    "torch_cuda": "13.0",
+    "gpus": [
+      {
+        "name": "Tesla T4",
+        "capability": "7.5",
+        "memory_gib": 14.56
+      }
+    ],
+    "bf16_supported": true,
+    "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB",
+    "wall_s": 10.3,
+    "log_backend_lines": []
+  },
+  "inspect": {
+    "status": "ok",
+    "vllm_path": "/usr/local/lib/python3.13/dist-packages/vllm",
+    "backend_enum": "vllm.platforms.interface.AttentionBackendEnum",
+    "backend_names": [
+      "FLASH_ATTN",
+      "FLASH_ATTN_DIFFKV",
+      "TRITON_ATTN",
+      "TRITON_ATTN_DIFFKV",
+      "TRITON_FLASH_ATTN",
+      "ROCM_ATTN",
+      "ROCM_SEGMENTED_ATTN",
+      "ROCM_AITER_MLA",
+      "ROCM_AITER_TRITON_MLA",
+      "ROCM_AITER_FA",
+      "ROCM_AITER_MLA_SPARSE",
+      "XPU_MLA_SPARSE",
+      "TORCH_SDPA",
+      "FLASHINFER",
+      "FLASHINFER_TS",
+      "TRITON_FLASHINFER",
+      "FLASHINFER_MLA",
+      "TOKENSPEED_MLA",
+      "FLASHINFER_MLA_SPARSE",
+      "FLASHINFER_MLA_SPARSE_SM120",
+      "FLASHINFER_MLA_SPARSE_SM90",
+      "TRITON_MLA",
+      "CUTLASS_MLA",
+      "FLASHMLA",
+      "FLASHMLA_SPARSE",
+      "FLASHMLA_SPARSE_DSV4",
+      "FLASHINFER_MLA_SPARSE_DSV4",
+      "ROCM_FLASHMLA_SPARSE_DSV4",
+      "FLASHMLA_SPARSE_DSV41",
+      "FLASHINFER_MLA_SPARSE_DSV41",
+      "ROCM_FLASHMLA_SPARSE_DSV41",
+      "FLASHMLA_MEGA_ATTN_DSV41",
+      "B12X",
+      "FLASH_ATTN_MLA",
+      "FLASH_ATTN_MLA_SPARSE",
+      "FLASH_ATTN_MLA_SPARSE_FA4",
+      "MINIMAX_M3_SPARSE",
+      "CUTLASS_MSA",
+      "TRITON_MSA",
+      "STEP5_DSA",
+      "KIMI_K3_KV_BALANCED_MLA",
+      "NO_ATTENTION",
+      "FLEX_ATTENTION",
+      "HPC_ATTN",
+      "ROCM_AITER_UNIFIED_ATTN",
+      "CPU_ATTN",
+      "CPU_MLA",
+      "AMX_MLA",
+      "TURBOQUANT",
+      "ROCM_OCTAVE",
+      "ULTRAQUANT",
+      "CUSTOM"
+    ],
+    "engine_args": {
+      "enable_prompt_embeds": true,
+      "logprobs_mode": true,
+      "skip_tokenizer_init": true,
+      "max_logprobs": true,
+      "enable_prefix_caching": true,
+      "attention_backend": true,
+      "attention_config": true,
+      "override_pooler_config": false,
+      "pooler_config": true,
+      "runner": true,
+      "task": false
+    },
+    "model_registry_register_model": true,
+    "flex_attention_files": [
+      {
+        "file": "v1/attention/backends/flex_attention.py",
+        "matching_lines": [
+          "17: _mask_mod_signature,",
+          "20: create_block_mask,",
+          "55: create_block_mask_compiled = torch.compile(",
+          "56: create_block_mask, fullgraph=True, mode=\"reduce-overhead\"",
+          "113: def supports_sliding_window(cls) -> bool:",
+          "320: def causal_mask_mod(",
+          "326: def bidirectional_mask_mod(",
+          "341: Use this with custom mask_mods that are sparse to avoid",
+          "391: block_mask: BlockMask | None = None",
+          "393: logical_mask_mod: _mask_mod_signature = causal_mask_mod",
+          "400: sliding_window: int | None = None",
+          "452: def get_paged_mask_mod(self) -> _mask_mod_signature:",
+          "453: \"\"\"Creates the mask_mod function for FlexAttention.",
+          "461: mask_mod functions. This allows mask mod functions to be agnostic to",
+          "466: def final_mask_mod(",
+          "475: return is_valid & self.logical_mask_mod(b, h, logical_q_idx, logical_kv_idx)",
+          "477: return final_mask_mod",
+          "479: def get_bidirectional_mask_mod(self) -> _mask_mod_signature:",
+          "480: \"\"\"Creates the encoder mask_mod function for FlexAttention.",
+          "491: def final_mask_mod(",
+          "499: return final_mask_mod",
+          "501: def get_sliding_window_mask_mod(self) -> _mask_mod_signature:",
+          "502: \"\"\"Creates the sliding window mask_mod function for FlexAttention.",
+          "507: if self.sliding_window is None:",
+          "508: raise ValueError(\"sliding_window must be set for sliding window attention\")",
+          "510: def sliding_window_mask_mod(",
+          "513: return torch.abs(q_idx - kv_idx) < self.sliding_window",
+          "515: def final_mask_mod(",
+          "526: sliding_window_mask_mod(b, h, logical_q_idx, logical_kv_idx),",
+          "530: return final_mask_mod if self.uses_paged_kv else sliding_window_mask_mod",
+          "532: def get_prefix_lm_mask_mod(self) -> _mask_mod_signature:",
+          "533: \"\"\"Creates the prefix LM mask_mod function for FlexAttention.\"\"\"",
+          "537: def prefix_lm_mask_mod(",
+          "553: def final_mask_mod(",
+          "564: prefix_lm_mask_mod(b, h, q_idx, logical_q_idx, logical_kv_idx),",
+          "568: return final_mask_mod",
+          "570: def get_rswa_mask_mod(self) -> _mask_mod_signature:",
+          "571: \"\"\"Creates the Reference Sliding Window Attention (R-SWA) mask_mod.",
+          "587: def rswa_mask_mod(",
+          "597: def final_mask_mod(",
+          "609: rswa_mask_mod(q_req, logical_q_idx, logical_kv_idx),",
+          "613: return final_mask_mod",
+          "615: def get_mask_mod(self):",
+          "616: # Stage-1: initialize the base mask_mod",
+          "619: mask_mod = self.get_paged_mask_mod()",
+          "621: mask_mod = self.get_bidirectional_mask_mod()",
+          "622: # stage-2: add external mask_mod for special attention during",
+          "623: # forwarding runtime to create the combined mask_mod.",
+          "624: if self.sliding_window is not None:",
+          "626: sliding_window_mask_mod = self.get_sliding_window_mask_mod()",
+          "627: mask_mod = and_masks(mask_mod, sliding_window_mask_mod)",
+          "630: prefix_lm_mask_mod = self.get_prefix_lm_mask_mod()",
+          "631: mask_mod = or_masks(mask_mod, prefix_lm_mask_mod)",
+          "635: mask_mod = and_masks(mask_mod, self.get_rswa_mask_mod())",
+          "636: return mask_mod",
+          "642: index conversion, similar to how get_mask_mod works for mask functions.",
+          "676: def _build_block_mask_direct(self) -> BlockMask:",
+          "681: generic create_block_mask approach.",
+          "722: self.causal or self.sliding_window or custom_hint or use_rswa",
+          "743: if self.sliding_window:"
+        ],
+        "total_matches": 116
+      }
+    ],
+    "wall_s": 11.3,
+    "log_backend_lines": []
+  },
+  "flex": {
+    "status": "ok",
+    "tokens": 256,
+    "timesteps": 99,
+    "window": 8,
+    "eager": {
+      "max_abs_diff": 4.76837158203125e-07,
+      "passed": true
+    },
+    "compiled": {
+      "max_abs_diff": 1.7881393432617188e-07,
+      "passed": true
+    },
+    "wall_s": 15.7,
+    "log_backend_lines": [
+      "/usr/local/lib/python3.13/dist-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.",
+      "SOLUTION: Use torch.compile(flex_attention)(...)",
+      "torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True"
+    ]
+  },
+  "prepare": {
+    "b04": {
+      "status": "ok",
+      "shape": {
+        "hidden": 64,
+        "layers": 2,
+        "heads": 4,
+        "kv_heads": 2,
+        "intermediate": 172
+      },
+      "head_dim": 16,
+      "rope_theta": null,
+      "rope_parameters": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      },
+      "attn_implementation": "sdpa",
+      "parameters": 99136,
+      "cpu_fp32_vs_cpu_fp64_max_abs": 1.5795230865478516e-06,
+      "cuda_fp32_vs_cpu_fp64_max_abs": 1.6689300537109375e-06,
+      "reference": "cuda_fp32",
+      "wall_s": 10.5,
+      "log_backend_lines": []
+    },
+    "hd64": {
+      "status": "ok",
+      "shape": {
+        "hidden": 256,
+        "layers": 2,
+        "heads": 4,
+        "kv_heads": 2,
+        "intermediate": 688
+      },
+      "head_dim": 64,
+      "rope_theta": null,
+      "rope_parameters": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      },
+      "attn_implementation": "sdpa",
+      "parameters": 1582336,
+      "cpu_fp32_vs_cpu_fp64_max_abs": 2.384185791015625e-06,
+      "cuda_fp32_vs_cpu_fp64_max_abs": 2.3245811462402344e-06,
+      "reference": "cuda_fp32",
+      "wall_s": 11.4,
+      "log_backend_lines": []
+    }
+  },
+  "vllm": {
+    "b04_fp32/default": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "default",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.7,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 39.2,
+      "log_backend_lines": [
+        "(EngineCore pid=4857) INFO 12-07 04:36:45 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/FLEX_ATTENTION": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "FLEX_ATTENTION",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.13,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 38.2,
+      "log_backend_lines": [
+        "(EngineCore pid=5092) INFO 12-07 04:37:23 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/TRITON_ATTN": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "TRITON_ATTN",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 16.63,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 37.6,
+      "log_backend_lines": [
+        "(EngineCore pid=5326) INFO 12-07 04:38:01 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/TORCH_SDPA": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "TORCH_SDPA",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.14,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 7.748603820800781e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 38.5,
+      "log_backend_lines": [
+        "(EngineCore pid=5558) INFO 12-07 04:38:38 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/XFORMERS": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "XFORMERS",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.68,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 38.9,
+      "log_backend_lines": [
+        "(EngineCore pid=5801) INFO 12-07 04:39:17 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/FLASH_ATTN": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "FLASH_ATTN",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.21,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 8.67992639541626e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 8.344650268554688e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.960464477539062e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 39.0,
+      "log_backend_lines": [
+        "(EngineCore pid=6040) INFO 12-07 04:39:56 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "hd64_fp32/default": {
+      "status": "ok",
+      "variant": "hd64_fp32",
+      "dtype": "float32",
+      "requested_backend": "default",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 32.82,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 1.3113021850585938e-06,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.3113021850585938e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 1.0728836059570312e-06,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 2.1457672119140625e-06,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 1.3113021850585938e-06,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.1920928955078125e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 1.5497207641601562e-06,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 2.1457672119140625e-06,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 2.1457672119140625e-06,
+      "passed": true,
+      "wall_s": 53.7,
+      "log_backend_lines": [
+        "(EngineCore pid=6280) INFO 12-07 04:40:35 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp16/default": {
+      "status": "ok",
+      "variant": "b04_fp16",
+      "dtype": "float16",
+      "requested_backend": "default",
+      "cudagraph": false,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 26.25,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 0.001879572868347168,
+          "passed": false
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 0.002502262592315674,
+          "passed": false
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 0.0021520033478736877,
+          "passed": false
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 0.002647995948791504,
+          "passed": false
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 0.001879572868347168,
+          "passed": false
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 0.002502262592315674,
+          "passed": false
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 0.0021520033478736877,
+          "passed": false
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 0.002647995948791504,
+          "passed": false
+        }
+      ],
+      "max_abs_diff": 0.002647995948791504,
+      "passed": false,
+      "wall_s": 52.4,
+      "log_backend_lines": [
+        "(EngineCore pid=6600) INFO 12-07 04:41:29 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/default+prefix_cache": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "default",
+      "cudagraph": false,
+      "prefix_cache": true,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 17.15,
+      "parity": [
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true,
+          "request_s": 0.547
+        },
+        {
+          "length": 201,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true,
+          "request_s": 0.4057
+        }
+      ],
+      "prefix_cache_metrics": {
+        "vllm:prefix_cache_queries": 401,
+        "vllm:prefix_cache_hits": 192,
+        "vllm:external_prefix_cache_queries": 0,
+        "vllm:external_prefix_cache_hits": 0
+      },
+      "max_abs_diff": 7.152557373046875e-07,
+      "passed": true,
+      "wall_s": 37.9,
+      "log_backend_lines": [
+        "(EngineCore pid=6901) INFO 12-07 04:42:22 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    },
+    "b04_fp32/default+cudagraph": {
+      "status": "ok",
+      "variant": "b04_fp32",
+      "dtype": "float32",
+      "requested_backend": "default",
+      "cudagraph": true,
+      "prefix_cache": false,
+      "logprobs_mode": "raw_logits",
+      "startup_s": 54.9,
+      "parity": [
+        {
+          "length": 1,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 5.736947059631348e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "parity_unbatched": [
+        {
+          "length": 1,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        },
+        {
+          "length": 7,
+          "max_abs_diff": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "length": 64,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        },
+        {
+          "length": 200,
+          "max_abs_diff": 7.152557373046875e-07,
+          "passed": true
+        }
+      ],
+      "max_abs_diff": 1.6689300537109375e-06,
+      "passed": true,
+      "wall_s": 85.2,
+      "log_backend_lines": [
+        "(EngineCore pid=7135) INFO 12-07 04:42:59 [cuda.py:549] Using FLEX_ATTENTION attention backend out of potential backends: ['FLEX_ATTENTION']."
+      ]
+    }
+  }
+}

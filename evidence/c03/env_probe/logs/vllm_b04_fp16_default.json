@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "variant": "b04_fp16",
+  "dtype": "float16",
+  "requested_backend": "default",
+  "cudagraph": false,
+  "prefix_cache": false,
+  "logprobs_mode": "raw_logits",
+  "startup_s": 26.25,
+  "parity": [
+    {
+      "length": 1,
+      "max_abs_diff": 0.001879572868347168,
+      "passed": false
+    },
+    {
+      "length": 7,
+      "max_abs_diff": 0.002502262592315674,
+      "passed": false
+    },
+    {
+      "length": 64,
+      "max_abs_diff": 0.0021520033478736877,
+      "passed": false
+    },
+    {
+      "length": 200,
+      "max_abs_diff": 0.002647995948791504,
+      "passed": false
+    }
+  ],
+  "parity_unbatched": [
+    {
+      "length": 1,
+      "max_abs_diff": 0.001879572868347168,
+      "passed": false
+    },
+    {
+      "length": 7,
+      "max_abs_diff": 0.002502262592315674,
+      "passed": false
+    },
+    {
+      "length": 64,
+      "max_abs_diff": 0.0021520033478736877,
+      "passed": false
+    },
+    {
+      "length": 200,
+      "max_abs_diff": 0.002647995948791504,
+      "passed": false
+    }
+  ],
+  "max_abs_diff": 0.002647995948791504,
+  "passed": false
+}

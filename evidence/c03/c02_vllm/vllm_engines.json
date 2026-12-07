@@ -1,0 +1,59 @@
+{
+  "036adfcb0610": {
+    "startup_s": 27.66,
+    "window": 8,
+    "requests": 783,
+    "table_loads": 783,
+    "mask": [
+      {
+        "layers": [
+          "model.layers.0.self_attn.attn",
+          "model.layers.1.self_attn.attn"
+        ],
+        "window": 8,
+        "table_size": 1024,
+        "device": "cuda:0"
+      }
+    ],
+    "vllm:prefix_cache_queries": 36549,
+    "vllm:prefix_cache_hits": 5312
+  },
+  "b3de9ab4e59b": {
+    "startup_s": 25.8,
+    "window": 1,
+    "requests": 783,
+    "table_loads": 783,
+    "mask": [
+      {
+        "layers": [
+          "model.layers.0.self_attn.attn",
+          "model.layers.1.self_attn.attn"
+        ],
+        "window": 1,
+        "table_size": 1024,
+        "device": "cuda:0"
+      }
+    ],
+    "vllm:prefix_cache_queries": 36549,
+    "vllm:prefix_cache_hits": 5312
+  },
+  "d13b890cbad1": {
+    "startup_s": 26.24,
+    "window": 8,
+    "requests": 1321,
+    "table_loads": 1321,
+    "mask": [
+      {
+        "layers": [
+          "model.layers.0.self_attn.attn",
+          "model.layers.1.self_attn.attn"
+        ],
+        "window": 8,
+        "table_size": 1024,
+        "device": "cuda:0"
+      }
+    ],
+    "vllm:prefix_cache_queries": 36549,
+    "vllm:prefix_cache_hits": 5312
+  }
+}

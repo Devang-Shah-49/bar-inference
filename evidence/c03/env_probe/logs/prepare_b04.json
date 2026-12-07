@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "shape": {
+    "hidden": 64,
+    "layers": 2,
+    "heads": 4,
+    "kv_heads": 2,
+    "intermediate": 172
+  },
+  "head_dim": 16,
+  "rope_theta": null,
+  "rope_parameters": {
+    "rope_theta": 10000.0,
+    "rope_type": "default"
+  },
+  "attn_implementation": "sdpa",
+  "parameters": 99136,
+  "cpu_fp32_vs_cpu_fp64_max_abs": 1.5795230865478516e-06,
+  "cuda_fp32_vs_cpu_fp64_max_abs": 1.6689300537109375e-06,
+  "reference": "cuda_fp32"
+}
