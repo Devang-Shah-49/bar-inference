@@ -89,14 +89,24 @@ class Engine:
         self.d = history.norm.weight.shape[0]
         self.window = int(history.window)
         start = time.perf_counter()
+        execution = os.environ.get("C03_VLLM_EXECUTION", "eager")
+        compilation = {
+            "eager": {"mode": 0, "cudagraph_mode": "NONE"},
+            "NONE": {"mode": 3, "cudagraph_mode": "NONE"},
+            "PIECEWISE": {"mode": 3, "cudagraph_mode": "PIECEWISE"},
+        }[execution]
         self.llm = LLM(
-            model=model_dir, dtype="float32", seed=0, enforce_eager=True,
+            model=model_dir, dtype="float32", seed=0,
+            enforce_eager=execution == "eager", compilation_config=compilation,
             enable_prompt_embeds=True, skip_tokenizer_init=True, max_model_len=MAX_MODEL_LEN,
             max_logprobs=self.d, logprobs_mode="raw_logits", enable_prefix_caching=True,
             kv_cache_memory_bytes=KV_CACHE_BYTES, gpu_memory_utilization=GPU_MEMORY_UTILIZATION,
             disable_log_stats=False, **({"block_size": BLOCK_SIZE} if BLOCK_SIZE else {}),
         )
         self.startup_s = time.perf_counter() - start
+        config = self.llm.llm_engine.vllm_config
+        self.compilation_mode = config.compilation_config.mode.name
+        self.cudagraph_mode = config.compilation_config.cudagraph_mode.name
         try:
             self.block_size = self.llm.llm_engine.vllm_config.cache_config.block_size
         except AttributeError:
@@ -160,6 +170,7 @@ class Engine:
     def stats(self):
         out = {"startup_s": round(self.startup_s, 2), "window": self.window, "inproc": INPROC,
                "block_size": self.block_size, "prewarm": self.prewarm,
+               "compilation_mode": self.compilation_mode, "cudagraph_mode": self.cudagraph_mode,
                "requests": self.requests, "table_loads": self.table_loads, "table_appends": self.table_appends,
                "prompt_tokens": self.prompt_tokens, "cached_tokens": self.cached_tokens, "mask": self.mask_info,
                "note": "prompt/cached tokens are per engine; vllm:prefix_cache_* metrics are process-wide"}

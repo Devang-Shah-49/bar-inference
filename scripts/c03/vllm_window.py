@@ -22,8 +22,8 @@ episodes: requests carry a per-episode `cache_salt`.
 
 The functions below run inside vLLM's worker process through `LLM.apply_model`, which sends
 callables with cloudpickle; that needs VLLM_ALLOW_INSECURE_SERIALIZATION=1 (local use only).
-CUDA graphs must stay off (`enforce_eager=True`), because full-graph mode fixes the mask
-when the engine starts, before this hook is installed.
+Full CUDA graphs must stay off: they fix the mask when the engine starts, before this
+hook is installed. C04 separately checks PIECEWISE graphs, leaving attention eager.
 """
 
 from __future__ import annotations
