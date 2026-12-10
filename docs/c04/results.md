@@ -8,6 +8,20 @@ The explicit decoder-graph candidate reduced trained-H=8 steady mean latency by 
 - vLLM PIECEWISE passed correctness checks and reduced vLLM mean latency by **5.9%**, but remained **64.3% slower** than its same-environment native reference.
 - Explicit graphs met every paced deadline in the ablation study. `max-autotune` missed **11 H=8 / 12 H=1** deadlines in the preset study.
 
+## Recommended candidate
+
+Use **`cuda_graph_decoder`**, FP32, batch 1. It combines:
+
+- **KV slicing:** CPU timestep indices select contiguous cached history without CUDA boolean indexing.
+- **Tensor decoding:** greedy conditional heads and selection stay in tensors, followed by one packed output copy.
+- **Bucketed CUDA graphs:** power-of-two unit padding with masks, static decoder buffers and capture/replay per bucket.
+
+**Why:** the preset study confirms **17.3% lower steady latency (7.98 → 6.60 ms)**; the separate ablation shows **21.6%**. Trained H=1/H=8 paced graph checks have **zero deadline misses**, and C02 checks pass. Random H=1/8/32/128 graph reductions are **18.3–19.3%**.
+
+The allocation trade-off is **65.70 versus 10.86 MiB**. `max-autotune` matches steady speed but introduces first-use deadline misses; vLLM PIECEWISE remains slower than native PyTorch.
+
+Encoder/history updates and host order handling remain outside capture. Sampled/forced decoding retains the native decoder. Use native eager as the reference and this graph path as the C06 candidate; [commands and reuse](reproduce.md#recommended-candidate) follow the same checked policy interface.
+
 ## Run and workload
 
 | Setting | Value |
@@ -29,17 +43,19 @@ The explicit decoder-graph candidate reduced trained-H=8 steady mean latency by 
 
 Trained H=8, ablation run; 1,800 matched steady calls per path, or 1,797 for compiler/graph paths.
 
-| Path | Mean (ms) | Change from native |
-|---|---:|---:|
-| Native eager | 10.16 | — |
-| KV slicing | 9.55 | −6.0% |
-| Packed transfers | 10.14 | −0.2% |
-| Tensor decoder | 10.12 | −0.4% |
-| KV slicing + tensor decoder | 9.48 | −6.7% |
-| Fixed decoder padding | 9.73 | −4.3% |
-| Bucketed decoder padding | 9.69 | −4.6% |
-| Compile-only | 8.87 | −12.7% |
-| Explicit decoder graphs | 7.97 | −21.6% |
+| Path | Mean (ms) | Change from native | Peak allocated (MiB) | C02 |
+|---|---:|---:|---:|---|
+| Native eager | 10.16 | — | 10.86 | Reference |
+| KV slicing | 9.55 | −6.0% | 10.86 | Passed |
+| Packed transfers | 10.14 | −0.2% | 10.86 | Passed |
+| Tensor decoder | 10.12 | −0.4% | 11.23 | Passed |
+| KV slicing + tensor decoder | 9.48 | −6.7% | 11.23 | Passed |
+| Fixed decoder padding | 9.73 | −4.3% | 11.30 | Passed |
+| Bucketed decoder padding | 9.69 | −4.6% | 11.30 | Passed |
+| Compile-only | 8.87 | −12.7% | 11.20 | Passed |
+| Explicit decoder graphs | 7.97 | −21.6% | 65.70 | Passed |
+
+Memory uses isolated cases: the eager-memory run for the first six paths, the preset run for the remaining three. The eager-memory run completed **108/108 cases** with **10,800 recorded-order comparisons and zero mismatches**; peaks are maxima across 18 cases per path.
 
 Graphs combine slicing, tensor decoding and bucketed capture. Fixed padding added **116.6%** decoder slots; buckets added **37.0%**, including context fill. Encoder/history updates and host output handling remain uncaptured.
 
@@ -62,6 +78,22 @@ Trained H=8, preset run. Steady means exclude three first-use calls; post-warmup
 
 - `max-autotune` and explicit graphs differ by only **0.021 ms** in steady mean; their startup behavior separates them.
 - Great Divide frame **9660**, measured index **44**, first requires a **128-slot** decoder bucket. Compilation occurs there once per repeat; live serving needs shape prewarm.
+
+### Preparation and session cost
+
+Trained H=8, means over 18 isolated cases. Totals include model loading, recorded context fill, warm-up and the first 10 or all 100 measured decisions. Compiler disk caches were reused.
+
+| Path | Preparation + 10 decisions (s) | Preparation + 100 decisions (s) |
+|---|---:|---:|
+| Native eager | 2.98 | 3.70 |
+| Explicit decoder graphs | **2.64** | **3.24** |
+| Compile-only | 7.21 | 7.93 |
+| `reduce-overhead` | 7.13 | 7.82 |
+| `max-autotune` | 12.48 | 13.88 |
+| vLLM eager | 26.31 | 27.62 |
+| vLLM PIECEWISE | 37.76 | 39.00 |
+
+These are cumulative processing costs, not paced elapsed durations. At the measured steady savings, excess setup projects to roughly **7600 decisions** for `max-autotune` versus native and **13300** for PIECEWISE versus vLLM eager, assuming no unseen shapes. Graphs already improve both measured prefixes.
 
 ### History confirmation
 
@@ -112,6 +144,8 @@ All unpaced calls stayed below 100 ms. KV reservation: **256 MiB**. Full graphs 
 
 ## Profiling and correctness
 
+Seven decoder buckets (**2–128 slots**) were observed; measured greedy cases recorded **zero decoder fallbacks**. H=8 compiler timing logs contain **24 recompilation messages per PyTorch compiler mode**, with no graph-break messages.
+
 Matched late-game quiet/burst profiles: four captures and 15 decisions per path, separate from headline timing.
 
 | Operator | Native | Explicit graphs | vLLM eager | vLLM PIECEWISE |
@@ -126,6 +160,7 @@ Matched late-game quiet/burst profiles: four captures and 15 decisions per path,
 |---|---|
 | Ablation C02 checks | 19,215 decisions; 184,170 direct head comparisons; 99 service checks passed |
 | Preset/vLLM C02 checks | 5,165 decisions; 76,097 direct head comparisons; 121 service checks passed |
+| Eager-memory recorded orders | 10,800 comparisons; zero mismatches |
 | Preset-run recorded orders | 36,720 comparisons; zero mismatches |
 | vLLM output agreement | Greedy and common-RNG sampled orders: 100%; maximum logit difference 4.77e−6 |
 | Numerical tolerances | atol=rtol=1e−4; KL≤1e−6; exact masks/unit mapping |
@@ -138,6 +173,9 @@ Matched late-game quiet/burst profiles: four captures and 15 decisions per path,
 |---|---|
 | `timings.csv.gz`, `presets_summary.csv` | Preset/vLLM raw calls and per-phase/pooled summaries |
 | `ablation_timings.csv.gz`, `ablation_summary.csv`, `ablation_changes.csv`, `ablation_shapes.csv` | Eager/shape comparisons and trained paced graph checks |
+| `eager_memory.csv`, `eager_timings.csv.gz`, `eager_output_checks.csv`, `eager_runtime.txt` | Isolated eager allocation, raw calls, output comparisons and runtime |
+| `history_graph_changes.csv` | Matched graph reductions across trained and random histories |
+| `session_totals.csv`, `session_summary.csv`, `amortization.csv`, `compiler_logs.csv` | Preparation/prefix totals and compiler diagnostics from the preset run |
 | `runtime.txt` | Measured software and GPU information |
 | `memory.csv`, `startup.csv`, `vllm_engine.csv` | Fresh-process allocation, shape setup and engine counters |
 | `parity_checks.csv`, `parity_summary.csv`, `output_checks.csv` | C02 completion and recorded-order agreement |
