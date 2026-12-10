@@ -97,6 +97,7 @@ def collect(root):
             })
     pd.DataFrame(startup).to_csv(root / "startup.csv", index=False)
     paired_changes(rows, memory).to_csv(root / "changes.csv", index=False)
+    session_costs(rows, memory, root)
     plot(rows, root)
 
 
@@ -126,6 +127,61 @@ def paired_changes(rows, memory):
             "setup_break_even_decisions": setup / saving if saving > 0 else None,
         })
     return pd.DataFrame(changes)
+
+
+def session_costs(rows, memory, root):
+    keys = ["config", "label", "replay", "phase", "repeat"]
+    groups = rows[rows.workload == "timing"].groupby(keys)
+    cases = []
+    for entry in memory:
+        if entry["workload"] != "timing":
+            continue
+        group = groups.get_group(tuple(entry[key] for key in keys))
+        measured = group[group["index"] >= 0]
+        steady = measured[measured.sample_phase == "steady"].wall_ms.mean()
+        preparation = (entry["model_load_ms"] + entry["prefill_ms"]
+                       + group.loc[group["index"] < 0, "wall_ms"].sum())
+        for count in (10, 100):
+            prefix = measured[measured["index"] < count]
+            if len(prefix) != count:
+                continue
+            cases.append({
+                **{key: entry[key] for key in keys}, "decisions": count,
+                "preparation_ms": preparation, "decision_total_ms": prefix.wall_ms.sum(),
+                "total_ms": preparation + prefix.wall_ms.sum(),
+                "steady_ms": steady,
+                "effective_setup_ms": preparation + measured.wall_ms.sum()
+                                      - len(measured) * steady,
+            })
+    if not cases:
+        return
+    table = pd.DataFrame(cases)
+    table.to_csv(root / "session_totals.csv", index=False)
+    summary = table.groupby(["config", "label", "decisions"]).agg(
+        cases=("repeat", "size"), preparation_ms=("preparation_ms", "mean"),
+        decision_total_ms=("decision_total_ms", "mean"), total_ms=("total_ms", "mean"),
+        steady_ms=("steady_ms", "mean"), effective_setup_ms=("effective_setup_ms", "mean"),
+    ).reset_index()
+    summary.to_csv(root / "session_summary.csv", index=False)
+    estimates = []
+    for config, group in summary[summary.decisions == 100].groupby("config"):
+        lookup = group.set_index("label")
+        for label, candidate in lookup.iterrows():
+            if label in ("native_eager", "vllm_reference", "eager", "vllm_eager"):
+                continue
+            vllm = label in ("NONE", "PIECEWISE", "vllm_NONE", "vllm_PIECEWISE")
+            reference = ("eager" if "eager" in lookup.index else "vllm_eager") if vllm else "native_eager"
+            if reference not in lookup.index:
+                continue
+            base = lookup.loc[reference]
+            saving = base.steady_ms - candidate.steady_ms
+            extra = candidate.effective_setup_ms - base.effective_setup_ms
+            estimates.append({
+                "config": config, "label": label, "reference": reference,
+                "extra_setup_ms": extra, "steady_saving_ms": saving,
+                "estimated_break_even_decisions": max(0, extra / saving) if saving > 0 else None,
+            })
+    pd.DataFrame(estimates).to_csv(root / "amortization.csv", index=False)
 
 
 def plot(rows, root):

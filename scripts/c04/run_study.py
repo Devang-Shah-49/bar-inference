@@ -179,6 +179,19 @@ def torch_study(study):
                 study.measure(sys.executable, config, candidate, candidate, baseline, paced=True)
 
 
+def memory_study(study):
+    config = study.args.configs[0]
+    modes = ("native_eager", "cache_slice", "packed_transfer", "decoder_tensor",
+             "combined_eager", "fixed_eager")
+    reference = None
+    for mode in modes:
+        directory = study.measure(sys.executable, config, mode, mode, reference)
+        if directory is None:
+            return
+        if mode == "native_eager":
+            reference = directory
+
+
 def vllm_study(study, python):
     config = study.args.configs[0]
     baseline = study.measure(python, config, "vllm_reference", "native_eager")
@@ -195,7 +208,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inputs", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
-    parser.add_argument("--study", choices=("baseline", "presets", "vllm"), default="presets")
+    parser.add_argument("--study", choices=("baseline", "presets", "vllm", "memory"), default="presets")
     parser.add_argument("--configs", nargs="+", choices=CONFIGS, default=list(CONFIGS))
     parser.add_argument("--modes", nargs="+", choices=MODES)
     parser.add_argument("--device", choices=("cpu", "cuda:0"), default="cuda:0")
@@ -221,7 +234,9 @@ def main():
         study.run([args.vllm_python.resolve(), "-c", runtime], "vllm_environment",
                   study.environment("vllm_reference"))
     try:
-        if args.study == "vllm":
+        if args.study == "memory":
+            memory_study(study)
+        elif args.study == "vllm":
             vllm_study(study, sys.executable)
         else:
             torch_study(study)
