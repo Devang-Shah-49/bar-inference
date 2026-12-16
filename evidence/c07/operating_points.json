@@ -1,0 +1,17 @@
+{
+  "reference": {
+    "1": "fp32",
+    "8": "fp32"
+  },
+  "candidate": {
+    "1": "fp32",
+    "8": "fp32"
+  },
+  "backend": "graph",
+  "minimum_mean_latency_gain": 0.02,
+  "recommended": {
+    "1": "fp32",
+    "8": "fp32"
+  },
+  "load_check_passed": true
+}

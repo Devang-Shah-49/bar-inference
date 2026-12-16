@@ -1,0 +1,475 @@
+experiment,precision,history,map,phase,repeat,model_load_ms,prefill_ms,bucket_setups,bucket_setup_ms
+timing,fp16_safe,1,Great Divide V1,early,1,264.131833,2554.052151,0,0.0
+timing,fp16_safe,1,Great Divide V1,early,2,264.225413,2446.774532,0,0.0
+timing,fp16_safe,1,Great Divide V1,early,3,263.243735,2483.730096,0,0.0
+timing,fp16_safe,1,Great Divide V1,late,1,263.036501,3127.525135,0,0.0
+timing,fp16_safe,1,Great Divide V1,late,2,264.877883,3008.015342,0,0.0
+timing,fp16_safe,1,Great Divide V1,late,3,263.334845,3014.479551,0,0.0
+timing,fp16_safe,1,Great Divide V1,middle,1,265.182889,2554.613195,0,0.0
+timing,fp16_safe,1,Great Divide V1,middle,2,264.362267,2490.859023,0,0.0
+timing,fp16_safe,1,Great Divide V1,middle,3,265.810755,2611.777262,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,early,1,271.844994,2544.361521,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,early,2,265.069806,2505.888047,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,early,3,260.216358,2566.439495,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,late,1,260.590898,2877.565675,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,late,2,272.89137,2901.397701,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,late,3,267.207943,2857.037799,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,middle,1,267.093355,2776.241074,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,middle,2,266.360191,2714.125933,0,0.0
+timing,fp16_safe,1,Pinewood_Derby_V1,middle,3,263.18534,2746.103396,0,0.0
+timing,fp16_safe,8,Great Divide V1,early,1,264.635501,2397.299728,0,0.0
+timing,fp16_safe,8,Great Divide V1,early,2,265.933023,2431.86385,0,0.0
+timing,fp16_safe,8,Great Divide V1,early,3,267.844154,2478.592551,0,0.0
+timing,fp16_safe,8,Great Divide V1,late,1,261.897936,3101.128392,0,0.0
+timing,fp16_safe,8,Great Divide V1,late,2,265.31821,3091.324998,0,0.0
+timing,fp16_safe,8,Great Divide V1,late,3,265.904441,3065.181865,0,0.0
+timing,fp16_safe,8,Great Divide V1,middle,1,263.451386,2545.46212,0,0.0
+timing,fp16_safe,8,Great Divide V1,middle,2,268.258855,2567.655324,0,0.0
+timing,fp16_safe,8,Great Divide V1,middle,3,263.01225,2519.632359,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,early,1,270.568316,2737.974349,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,early,2,264.595537,2589.61277,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,early,3,270.249744,2563.749963,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,late,1,263.196609,2879.805045,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,late,2,264.67938,2899.561723,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,late,3,274.70885,2924.58281,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,middle,1,268.82892,2721.087079,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,middle,2,270.137048,2729.602369,0,0.0
+timing,fp16_safe,8,Pinewood_Derby_V1,middle,3,267.405906,2757.943512,0,0.0
+timing,fp32,1,Great Divide V1,early,1,321.437475,2021.632324,0,0.0
+timing,fp32,1,Great Divide V1,early,2,320.814605,2030.832981,0,0.0
+timing,fp32,1,Great Divide V1,early,3,320.681545,1974.039521,0,0.0
+timing,fp32,1,Great Divide V1,late,1,325.267394,2672.022018,0,0.0
+timing,fp32,1,Great Divide V1,late,2,322.510403,2651.900223,0,0.0
+timing,fp32,1,Great Divide V1,late,3,324.368475,2620.208574,0,0.0
+timing,fp32,1,Great Divide V1,middle,1,327.385296,2147.396121,0,0.0
+timing,fp32,1,Great Divide V1,middle,2,328.144369,2148.623116,0,0.0
+timing,fp32,1,Great Divide V1,middle,3,320.995486,2129.834787,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,early,1,320.731121,2168.365347,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,early,2,323.992262,2142.034256,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,early,3,325.341772,2081.747795,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,late,1,333.661017,2462.786253,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,late,2,319.861221,2443.95939,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,late,3,325.189692,2502.074987,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,middle,1,321.807271,2297.277681,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,middle,2,321.572155,2256.942207,0,0.0
+timing,fp32,1,Pinewood_Derby_V1,middle,3,324.000953,2280.370705,0,0.0
+timing,fp32,8,Great Divide V1,early,1,328.457609,2005.232412,0,0.0
+timing,fp32,8,Great Divide V1,early,2,322.055386,2024.715369,0,0.0
+timing,fp32,8,Great Divide V1,early,3,330.57334,2027.093805,0,0.0
+timing,fp32,8,Great Divide V1,late,1,323.916042,2562.496348,0,0.0
+timing,fp32,8,Great Divide V1,late,2,321.011611,2656.987963,0,0.0
+timing,fp32,8,Great Divide V1,late,3,330.914993,2596.10875,0,0.0
+timing,fp32,8,Great Divide V1,middle,1,326.449152,2196.655283,0,0.0
+timing,fp32,8,Great Divide V1,middle,2,321.212158,2189.38367,0,0.0
+timing,fp32,8,Great Divide V1,middle,3,321.132164,2174.579221,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,early,1,331.638255,2291.437422,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,early,2,320.896561,2158.236666,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,early,3,320.940496,2179.914785,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,late,1,323.573018,2447.977734,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,late,2,322.160544,2523.79614,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,late,3,323.727862,2455.608074,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,middle,1,321.098975,2318.556229,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,middle,2,319.909217,2305.586865,0,0.0
+timing,fp32,8,Pinewood_Derby_V1,middle,3,321.150274,2297.786447,0,0.0
+timing,int8_dynamic,1,Great Divide V1,early,1,1648.23269,24102.681399,0,0.0
+timing,int8_dynamic,1,Great Divide V1,early,2,1658.274826,24222.002442,0,0.0
+timing,int8_dynamic,1,Great Divide V1,early,3,1622.29793,23906.316672,0,0.0
+timing,int8_dynamic,1,Great Divide V1,late,1,1627.222356,21929.182706,0,0.0
+timing,int8_dynamic,1,Great Divide V1,late,2,1629.262292,21872.902195,0,0.0
+timing,int8_dynamic,1,Great Divide V1,late,3,1640.486292,21851.212275,0,0.0
+timing,int8_dynamic,1,Great Divide V1,middle,1,1696.977185,18943.093921,0,0.0
+timing,int8_dynamic,1,Great Divide V1,middle,2,1632.779812,19026.68251,0,0.0
+timing,int8_dynamic,1,Great Divide V1,middle,3,1633.480322,18862.085495,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,early,1,1627.632498,21375.463048,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,early,2,1668.050023,21732.619445,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,early,3,1639.225857,21774.839538,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,late,1,1633.865258,19598.710264,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,late,2,1607.796994,19621.021236,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,late,3,1617.190035,19656.652878,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,middle,1,1639.078457,19626.990267,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,middle,2,1629.118815,19398.417531,0,0.0
+timing,int8_dynamic,1,Pinewood_Derby_V1,middle,3,1639.596885,19468.736896,0,0.0
+timing,int8_dynamic,8,Great Divide V1,early,1,1695.233986,24027.030515,0,0.0
+timing,int8_dynamic,8,Great Divide V1,early,2,1642.309098,23895.092944,0,0.0
+timing,int8_dynamic,8,Great Divide V1,early,3,1638.423299,24169.959357,0,0.0
+timing,int8_dynamic,8,Great Divide V1,late,1,1662.023164,22184.96582,0,0.0
+timing,int8_dynamic,8,Great Divide V1,late,2,1629.347758,22058.981257,0,0.0
+timing,int8_dynamic,8,Great Divide V1,late,3,1655.405555,22304.656454,0,0.0
+timing,int8_dynamic,8,Great Divide V1,middle,1,1622.064031,18922.830784,0,0.0
+timing,int8_dynamic,8,Great Divide V1,middle,2,1642.68293,19118.738571,0,0.0
+timing,int8_dynamic,8,Great Divide V1,middle,3,1632.253594,19172.221389,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,early,1,1688.332301,22162.404074,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,early,2,1640.818341,21300.36733,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,early,3,1672.903605,21990.988309,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,late,1,1642.876758,19703.254592,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,late,2,1640.837019,19541.735105,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,late,3,1627.270737,19927.053962,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,middle,1,1651.369036,19725.023523,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,middle,2,1641.333398,19362.829193,0,0.0
+timing,int8_dynamic,8,Pinewood_Derby_V1,middle,3,1644.382238,19609.545419,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,early,1,1683.494801,9243.608294,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,early,2,1626.380915,9099.496288,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,early,3,1625.406495,9071.110196,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,late,1,1622.52395,11678.244645,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,late,2,1615.387368,11650.992929,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,late,3,1630.006003,11771.136969,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,middle,1,1655.325922,9328.784564,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,middle,2,1619.2635,9152.641113,0,0.0
+timing,int8_dynamic_history,1,Great Divide V1,middle,3,1624.742128,9055.823119,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,early,1,1625.712645,9831.050566,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,early,2,1661.38587,9716.035885,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,early,3,1623.291258,9826.90492,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,late,1,1615.867795,9665.264409,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,late,2,1641.177096,9802.048703,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,late,3,1649.714141,9660.945265,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,middle,1,1625.600717,9828.426466,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,middle,2,1606.41659,9466.345164,0,0.0
+timing,int8_dynamic_history,1,Pinewood_Derby_V1,middle,3,1616.573661,9528.960901,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,early,1,1626.615813,9257.047961,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,early,2,1627.311944,9270.327463,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,early,3,1664.281411,9279.49897,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,late,1,1821.628284,11991.92915,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,late,2,1620.330913,11784.334055,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,late,3,1632.709078,11829.815901,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,middle,1,1618.344581,9172.485707,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,middle,2,1611.404295,9121.21915,0,0.0
+timing,int8_dynamic_history,8,Great Divide V1,middle,3,1613.924315,9123.170775,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,early,1,1630.644223,9837.37155,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,early,2,1620.696672,9683.132109,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,early,3,1618.025757,9938.86019,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,late,1,1622.586915,9630.844671,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,late,2,1617.470964,9751.544774,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,late,3,1694.593009,10014.603237,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,middle,1,1632.799548,9761.957856,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,middle,2,1614.529474,9648.193499,0,0.0
+timing,int8_dynamic_history,8,Pinewood_Derby_V1,middle,3,1616.226215,9760.379596,0,0.0
+timing,int8_weight,1,Great Divide V1,early,1,1753.524862,2494.090336,0,0.0
+timing,int8_weight,1,Great Divide V1,early,2,1630.737905,2469.941081,0,0.0
+timing,int8_weight,1,Great Divide V1,early,3,1624.586743,2401.332764,0,0.0
+timing,int8_weight,1,Great Divide V1,late,1,1640.200027,3099.67444,0,0.0
+timing,int8_weight,1,Great Divide V1,late,2,1622.098564,3102.605704,0,0.0
+timing,int8_weight,1,Great Divide V1,late,3,1633.877703,3164.830555,0,0.0
+timing,int8_weight,1,Great Divide V1,middle,1,1655.406689,2638.3471,0,0.0
+timing,int8_weight,1,Great Divide V1,middle,2,1627.365649,2493.860576,0,0.0
+timing,int8_weight,1,Great Divide V1,middle,3,1637.434905,2558.020843,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,early,1,1629.525074,2575.420531,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,early,2,1675.652221,2553.710234,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,early,3,1633.34276,2670.586661,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,late,1,1628.946977,2914.314814,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,late,2,1644.908611,2927.488996,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,late,3,1622.48747,2878.055229,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,middle,1,1649.666099,2768.522258,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,middle,2,1633.937835,2754.60395,0,0.0
+timing,int8_weight,1,Pinewood_Derby_V1,middle,3,1639.216629,2742.567378,0,0.0
+timing,int8_weight,8,Great Divide V1,early,1,1646.596899,2483.425935,0,0.0
+timing,int8_weight,8,Great Divide V1,early,2,1654.489942,2504.108483,0,0.0
+timing,int8_weight,8,Great Divide V1,early,3,1621.451681,2454.348332,0,0.0
+timing,int8_weight,8,Great Divide V1,late,1,1638.595973,3132.887686,0,0.0
+timing,int8_weight,8,Great Divide V1,late,2,1681.14465,3120.805933,0,0.0
+timing,int8_weight,8,Great Divide V1,late,3,1673.327843,3236.198772,0,0.0
+timing,int8_weight,8,Great Divide V1,middle,1,1631.259552,2622.343974,0,0.0
+timing,int8_weight,8,Great Divide V1,middle,2,1629.676213,2562.350488,0,0.0
+timing,int8_weight,8,Great Divide V1,middle,3,1645.786452,2676.940853,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,early,1,1740.135632,2686.689256,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,early,2,1628.149494,2562.176531,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,early,3,1666.6263,2587.889419,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,late,1,1640.912936,2916.861587,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,late,2,1634.817574,2903.82084,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,late,3,1656.184085,2944.904354,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,middle,1,1647.124366,2703.784982,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,middle,2,1675.461397,2736.623301,0,0.0
+timing,int8_weight,8,Pinewood_Derby_V1,middle,3,1676.932739,2836.735736,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,early,1,1588.416021,3078.418103,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,early,2,1569.928613,2978.614286,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,early,3,1574.926923,2970.115978,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,late,1,1603.312328,3759.104794,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,late,2,1558.434869,3728.802554,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,late,3,1565.996949,3666.106904,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,middle,1,1575.835448,3122.787999,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,middle,2,1562.425975,3025.376659,0,0.0
+timing,int8_weight_fp16,1,Great Divide V1,middle,3,1561.579681,3003.954973,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,early,1,1587.7386,3116.405042,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,early,2,1606.712449,3075.332134,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,early,3,1574.763158,3046.433272,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,late,1,1572.134584,3398.262951,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,late,2,1571.28194,3414.337657,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,late,3,1618.675833,3404.655424,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,middle,1,1591.481132,3200.013075,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,middle,2,1561.933649,3287.560254,0,0.0
+timing,int8_weight_fp16,1,Pinewood_Derby_V1,middle,3,1559.185748,3200.172503,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,early,1,1565.89221,3037.195659,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,early,2,1576.299326,3062.169942,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,early,3,1578.00544,2941.994814,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,late,1,1730.547876,4115.820374,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,late,2,1572.171106,3661.000585,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,late,3,1577.220104,3759.756223,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,middle,1,1567.210082,3056.718577,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,middle,2,1573.376377,3171.779504,0,0.0
+timing,int8_weight_fp16,8,Great Divide V1,middle,3,1637.416584,3276.654032,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,early,1,1569.921606,3083.215837,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,early,2,1563.952092,3121.422,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,early,3,1586.516176,3109.683916,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,late,1,1563.509964,3457.184889,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,late,2,1570.380972,3503.823921,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,late,3,1591.668546,3551.558664,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,middle,1,1558.544493,3161.967149,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,middle,2,1592.337966,3281.836255,0,0.0
+timing,int8_weight_fp16,8,Pinewood_Derby_V1,middle,3,1581.080969,3306.477177,0,0.0
+timing,int8_weight_history,1,Great Divide V1,early,1,1708.733688,2238.688854,0,0.0
+timing,int8_weight_history,1,Great Divide V1,early,2,1621.577713,2172.085668,0,0.0
+timing,int8_weight_history,1,Great Divide V1,early,3,1617.91813,2152.640339,0,0.0
+timing,int8_weight_history,1,Great Divide V1,late,1,1612.801477,2759.574985,0,0.0
+timing,int8_weight_history,1,Great Divide V1,late,2,1616.54072,2815.709582,0,0.0
+timing,int8_weight_history,1,Great Divide V1,late,3,1615.26699,2744.749013,0,0.0
+timing,int8_weight_history,1,Great Divide V1,middle,1,1634.177555,2270.236146,0,0.0
+timing,int8_weight_history,1,Great Divide V1,middle,2,1618.117429,2265.533197,0,0.0
+timing,int8_weight_history,1,Great Divide V1,middle,3,1616.625756,2265.384793,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,early,1,1633.317686,2281.834236,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,early,2,1611.227425,2301.086479,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,early,3,1660.972758,2277.075178,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,late,1,1610.607707,2601.044197,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,late,2,1645.707772,2558.075853,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,late,3,1606.714488,2571.556263,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,middle,1,1632.043692,2399.167526,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,middle,2,1639.53393,2376.273266,0,0.0
+timing,int8_weight_history,1,Pinewood_Derby_V1,middle,3,1619.521453,2385.86445,0,0.0
+timing,int8_weight_history,8,Great Divide V1,early,1,1615.089837,2134.863472,0,0.0
+timing,int8_weight_history,8,Great Divide V1,early,2,1648.507783,2196.922149,0,0.0
+timing,int8_weight_history,8,Great Divide V1,early,3,1634.523806,2150.915928,0,0.0
+timing,int8_weight_history,8,Great Divide V1,late,1,1643.339471,2766.523121,0,0.0
+timing,int8_weight_history,8,Great Divide V1,late,2,1625.846798,2776.606522,0,0.0
+timing,int8_weight_history,8,Great Divide V1,late,3,1635.148359,2831.850029,0,0.0
+timing,int8_weight_history,8,Great Divide V1,middle,1,1637.674186,2255.109458,0,0.0
+timing,int8_weight_history,8,Great Divide V1,middle,2,1639.602131,2239.094113,0,0.0
+timing,int8_weight_history,8,Great Divide V1,middle,3,1631.614685,2266.713943,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,early,1,1723.932527,2491.218639,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,early,2,1621.177613,2302.732795,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,early,3,1619.880147,2257.179855,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,late,1,1629.526812,2540.426168,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,late,2,1647.041845,2595.603332,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,late,3,1611.517139,2585.630474,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,middle,1,1618.509697,2368.163085,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,middle,2,1610.673977,2373.387773,0,0.0
+timing,int8_weight_history,8,Pinewood_Derby_V1,middle,3,1615.649288,2398.399516,0,0.0
+graph,fp16_safe,1,Great Divide V1,early,1,267.366653,2106.863313,5,133.83564599962483
+graph,fp16_safe,1,Great Divide V1,early,2,267.937441,2098.702251,5,128.9439020010832
+graph,fp16_safe,1,Great Divide V1,early,3,259.477156,1985.592398,5,126.1326480007483
+graph,fp16_safe,1,Great Divide V1,late,1,261.540219,2621.904147,1,91.20151000001897
+graph,fp16_safe,1,Great Divide V1,late,2,261.054964,2602.374363,1,90.34580399975312
+graph,fp16_safe,1,Great Divide V1,late,3,269.953567,2597.349775,1,89.21302800035846
+graph,fp16_safe,1,Great Divide V1,middle,1,269.256544,2251.205647,3,118.60429300008946
+graph,fp16_safe,1,Great Divide V1,middle,2,262.502952,2135.943481,3,108.56290399942736
+graph,fp16_safe,1,Great Divide V1,middle,3,262.264808,2175.51293,3,110.15721799958555
+graph,fp16_safe,1,Pinewood_Derby_V1,early,1,265.96733,2189.991901,2,99.80847099996026
+graph,fp16_safe,1,Pinewood_Derby_V1,early,2,263.819452,2144.207454,2,100.33860400017147
+graph,fp16_safe,1,Pinewood_Derby_V1,early,3,260.398623,2172.926284,2,99.20197799965536
+graph,fp16_safe,1,Pinewood_Derby_V1,late,1,266.068005,2491.303601,1,92.17502799992872
+graph,fp16_safe,1,Pinewood_Derby_V1,late,2,267.160895,2478.100627,1,90.11522499986313
+graph,fp16_safe,1,Pinewood_Derby_V1,late,3,265.248806,2476.753318,1,97.27198600012343
+graph,fp16_safe,1,Pinewood_Derby_V1,middle,1,260.353234,2325.633402,2,100.78415099974336
+graph,fp16_safe,1,Pinewood_Derby_V1,middle,2,260.804155,2306.236434,2,99.42830699992555
+graph,fp16_safe,1,Pinewood_Derby_V1,middle,3,265.173707,2358.798808,2,100.13983199996801
+graph,fp16_safe,8,Great Divide V1,early,1,266.81015,2065.862553,5,130.3459330001715
+graph,fp16_safe,8,Great Divide V1,early,2,261.515914,2104.5213,5,129.89017500058253
+graph,fp16_safe,8,Great Divide V1,early,3,264.972149,2078.520581,5,127.96994600012113
+graph,fp16_safe,8,Great Divide V1,late,1,261.421792,2706.829048,1,90.36743700016814
+graph,fp16_safe,8,Great Divide V1,late,2,261.054961,2613.28186,1,90.62287600045238
+graph,fp16_safe,8,Great Divide V1,late,3,264.25568,2611.473113,1,93.13622699937696
+graph,fp16_safe,8,Great Divide V1,middle,1,261.851992,2165.267011,3,109.54809899976681
+graph,fp16_safe,8,Great Divide V1,middle,2,267.584195,2150.006019,3,109.89015900031518
+graph,fp16_safe,8,Great Divide V1,middle,3,261.587412,2197.035116,3,110.97153300033824
+graph,fp16_safe,8,Pinewood_Derby_V1,early,1,268.716925,2287.438951,2,107.49916299937468
+graph,fp16_safe,8,Pinewood_Derby_V1,early,2,267.53581,2206.947663,2,102.93018799984566
+graph,fp16_safe,8,Pinewood_Derby_V1,early,3,263.414435,2169.967143,2,100.01831600038713
+graph,fp16_safe,8,Pinewood_Derby_V1,late,1,262.852321,2502.431161,1,91.21680600037507
+graph,fp16_safe,8,Pinewood_Derby_V1,late,2,263.069976,2490.126138,1,92.46791300029145
+graph,fp16_safe,8,Pinewood_Derby_V1,late,3,264.068303,2461.328032,1,91.91601400016225
+graph,fp16_safe,8,Pinewood_Derby_V1,middle,1,262.531845,2298.813712,2,99.12804200030223
+graph,fp16_safe,8,Pinewood_Derby_V1,middle,2,261.284187,2311.712848,2,99.47931699934998
+graph,fp16_safe,8,Pinewood_Derby_V1,middle,3,267.975427,2426.577821,2,100.63212299974111
+graph,fp32,1,Great Divide V1,early,1,327.205487,1738.557252,5,119.81839800000671
+graph,fp32,1,Great Divide V1,early,2,319.206963,1697.238979,5,115.51649800003361
+graph,fp32,1,Great Divide V1,early,3,321.017848,1741.814305,5,117.41347600036534
+graph,fp32,1,Great Divide V1,late,1,321.940036,2297.906499,1,91.85898900000211
+graph,fp32,1,Great Divide V1,late,2,325.705296,2274.699939,1,86.437898999975
+graph,fp32,1,Great Divide V1,late,3,318.274045,2270.204098,1,86.74264899991613
+graph,fp32,1,Great Divide V1,middle,1,320.339202,1830.079601,3,104.0138640000805
+graph,fp32,1,Great Divide V1,middle,2,330.946539,1798.633183,3,101.90621999981886
+graph,fp32,1,Great Divide V1,middle,3,322.908146,1845.192286,3,101.51936299962472
+graph,fp32,1,Pinewood_Derby_V1,early,1,331.712806,1814.95421,2,94.91204099981587
+graph,fp32,1,Pinewood_Derby_V1,early,2,328.915667,1825.591752,2,95.54050399992775
+graph,fp32,1,Pinewood_Derby_V1,early,3,332.062233,1859.415462,2,95.36863499988613
+graph,fp32,1,Pinewood_Derby_V1,late,1,327.319637,2146.70204,1,92.7532840000822
+graph,fp32,1,Pinewood_Derby_V1,late,2,319.503237,2185.068986,1,87.7178810001169
+graph,fp32,1,Pinewood_Derby_V1,late,3,316.622076,2161.331363,1,88.11233500000526
+graph,fp32,1,Pinewood_Derby_V1,middle,1,327.977755,1988.291776,2,96.7188699999042
+graph,fp32,1,Pinewood_Derby_V1,middle,2,342.553692,1991.341693,2,96.14500199995746
+graph,fp32,1,Pinewood_Derby_V1,middle,3,320.91533,2009.089044,2,95.5686769998465
+graph,fp32,8,Great Divide V1,early,1,328.262772,1776.196451,5,117.64943200159905
+graph,fp32,8,Great Divide V1,early,2,326.512587,1729.021972,5,120.02373399991484
+graph,fp32,8,Great Divide V1,early,3,318.495024,1726.17014,5,116.97812600050383
+graph,fp32,8,Great Divide V1,late,1,324.005388,2344.629148,1,87.39235199936957
+graph,fp32,8,Great Divide V1,late,2,321.230211,2284.756136,1,92.0868960001826
+graph,fp32,8,Great Divide V1,late,3,325.676316,2390.261455,1,92.84061000016663
+graph,fp32,8,Great Divide V1,middle,1,319.29997,1833.033834,3,103.0948180004998
+graph,fp32,8,Great Divide V1,middle,2,324.111714,1849.571189,3,104.05039200031752
+graph,fp32,8,Great Divide V1,middle,3,328.817888,1842.006247,3,103.3279160001257
+graph,fp32,8,Pinewood_Derby_V1,early,1,350.497425,1891.536319,2,101.36899600092875
+graph,fp32,8,Pinewood_Derby_V1,early,2,320.251733,1836.951866,2,96.92366499984928
+graph,fp32,8,Pinewood_Derby_V1,early,3,325.286153,1797.869631,2,97.40819200123951
+graph,fp32,8,Pinewood_Derby_V1,late,1,325.655248,2152.531144,1,88.11760300068272
+graph,fp32,8,Pinewood_Derby_V1,late,2,320.652225,2113.152906,1,89.48229099951277
+graph,fp32,8,Pinewood_Derby_V1,late,3,323.052878,2186.209278,1,91.129534999709
+graph,fp32,8,Pinewood_Derby_V1,middle,1,324.564981,1983.080372,2,94.60008699988975
+graph,fp32,8,Pinewood_Derby_V1,middle,2,322.846682,2033.003292,2,102.44529400006286
+graph,fp32,8,Pinewood_Derby_V1,middle,3,327.422381,1979.806462,2,94.56184100054088
+graph,int8_dynamic_history,1,Great Divide V1,early,1,1665.399565,8998.743406,5,127.58646399993268
+graph,int8_dynamic_history,1,Great Divide V1,early,2,1649.995166,8940.527746,5,121.30393899951741
+graph,int8_dynamic_history,1,Great Divide V1,early,3,1613.891132,8951.552459,5,122.77130300026329
+graph,int8_dynamic_history,1,Great Divide V1,late,1,1621.70322,11291.215856,1,94.29046599984758
+graph,int8_dynamic_history,1,Great Divide V1,late,2,1616.473632,11240.468961,1,89.40084599998954
+graph,int8_dynamic_history,1,Great Divide V1,late,3,1657.113603,11577.377927,1,89.47036700010358
+graph,int8_dynamic_history,1,Great Divide V1,middle,1,1631.758514,8935.296155,3,109.57230300004994
+graph,int8_dynamic_history,1,Great Divide V1,middle,2,1617.085967,8879.215602,3,105.62601700030427
+graph,int8_dynamic_history,1,Great Divide V1,middle,3,1654.919214,8908.661138,3,105.92424199967354
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,early,1,1631.859617,9680.340839,2,95.24363799982893
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,early,2,1642.455207,9444.388308,2,95.60029900012523
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,early,3,1611.119776,9592.906536,2,96.40874699971391
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,late,1,1617.947831,9397.718892,1,90.53621200018824
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,late,2,1594.60494,9393.241779,1,90.64022899974589
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,late,3,1644.771694,9433.000807,1,86.83149099988441
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,middle,1,1622.027046,9425.021032,2,95.94631900017703
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,middle,2,1618.576945,9223.439264,2,96.33044500014876
+graph,int8_dynamic_history,1,Pinewood_Derby_V1,middle,3,1638.314307,9404.942379,2,96.0057689999303
+graph,int8_dynamic_history,8,Great Divide V1,early,1,1645.070218,8941.790887,5,119.4220450006469
+graph,int8_dynamic_history,8,Great Divide V1,early,2,1629.636494,9057.683434,5,121.75431900050171
+graph,int8_dynamic_history,8,Great Divide V1,early,3,1637.841731,8967.41063,5,122.18536999989738
+graph,int8_dynamic_history,8,Great Divide V1,late,1,1648.897327,11948.872266,1,95.8580679998704
+graph,int8_dynamic_history,8,Great Divide V1,late,2,1603.923215,11407.98481,1,87.4618850002662
+graph,int8_dynamic_history,8,Great Divide V1,late,3,1631.879423,11270.637042,1,95.73854700010997
+graph,int8_dynamic_history,8,Great Divide V1,middle,1,1632.356852,8918.625841,3,105.76381599912565
+graph,int8_dynamic_history,8,Great Divide V1,middle,2,1604.015063,9072.737474,3,116.27902100008214
+graph,int8_dynamic_history,8,Great Divide V1,middle,3,1662.783457,8922.437465,3,104.37731899946812
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,early,1,1700.086946,9518.789757,2,98.24320200004877
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,early,2,1604.660953,9431.248429,2,95.74175000034302
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,early,3,1644.396791,9634.72941,2,97.41331599980185
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,late,1,1680.54775,9554.361041,1,89.86870499938959
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,late,2,1611.438599,9354.062985,1,86.37817599992559
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,late,3,1674.543438,9527.186437,1,91.23051599999599
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,middle,1,1624.981572,9425.549546,2,96.57521499957511
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,middle,2,1619.361824,9313.346271,2,94.77305799919122
+graph,int8_dynamic_history,8,Pinewood_Derby_V1,middle,3,1641.476555,9214.023879,2,98.23439499905362
+graph,int8_weight,1,Great Divide V1,early,1,1685.092914,2063.004436,5,151.18565300008413
+graph,int8_weight,1,Great Divide V1,early,2,1634.830894,2026.822543,5,147.04268699961176
+graph,int8_weight,1,Great Divide V1,early,3,1625.356011,2014.73549,5,147.33935099957307
+graph,int8_weight,1,Great Divide V1,late,1,1634.247044,2636.019216,1,95.91596099994604
+graph,int8_weight,1,Great Divide V1,late,2,1625.999698,2677.29634,1,92.47474899984809
+graph,int8_weight,1,Great Divide V1,late,3,1625.297383,2608.790855,1,93.33121899999242
+graph,int8_weight,1,Great Divide V1,middle,1,1647.830194,2165.521298,3,118.16030399972988
+graph,int8_weight,1,Great Divide V1,middle,2,1617.891324,2068.896172,3,116.80505399999674
+graph,int8_weight,1,Great Divide V1,middle,3,1626.106844,2092.609019,3,123.27809099997467
+graph,int8_weight,1,Pinewood_Derby_V1,early,1,1662.312678,2212.191376,2,103.2453280001846
+graph,int8_weight,1,Pinewood_Derby_V1,early,2,1654.563272,2154.227403,2,107.55360600023778
+graph,int8_weight,1,Pinewood_Derby_V1,early,3,1639.098045,2165.893239,2,106.03491799975018
+graph,int8_weight,1,Pinewood_Derby_V1,late,1,1633.909929,2468.431732,1,93.97609600000578
+graph,int8_weight,1,Pinewood_Derby_V1,late,2,1659.086472,2374.965414,1,93.26558000020668
+graph,int8_weight,1,Pinewood_Derby_V1,late,3,1612.140921,2399.546679,1,91.84073500000522
+graph,int8_weight,1,Pinewood_Derby_V1,middle,1,1642.591116,2236.28541,2,103.73452599992561
+graph,int8_weight,1,Pinewood_Derby_V1,middle,2,1615.013334,2258.727429,2,103.53404199986471
+graph,int8_weight,1,Pinewood_Derby_V1,middle,3,1623.715379,2300.376672,2,105.55803099987315
+graph,int8_weight,8,Great Divide V1,early,1,1640.493294,2005.760603,5,146.25606299978244
+graph,int8_weight,8,Great Divide V1,early,2,1632.473828,2005.512298,5,147.52752299955318
+graph,int8_weight,8,Great Divide V1,early,3,1640.690171,2038.674864,5,147.96423299958406
+graph,int8_weight,8,Great Divide V1,late,1,1638.505399,2603.301632,1,93.7283440007377
+graph,int8_weight,8,Great Divide V1,late,2,1663.944461,2627.380493,1,93.29984499981947
+graph,int8_weight,8,Great Divide V1,late,3,1636.919147,2669.730191,1,93.78576400013117
+graph,int8_weight,8,Great Divide V1,middle,1,1665.992597,2088.176654,3,116.47700400044414
+graph,int8_weight,8,Great Divide V1,middle,2,1652.703688,2169.686706,3,119.7567600002003
+graph,int8_weight,8,Great Divide V1,middle,3,1657.501807,2141.89235,3,121.85375900116924
+graph,int8_weight,8,Pinewood_Derby_V1,early,1,1752.022364,2313.637268,2,111.87421300019196
+graph,int8_weight,8,Pinewood_Derby_V1,early,2,1629.166643,2139.238236,2,103.48558700025023
+graph,int8_weight,8,Pinewood_Derby_V1,early,3,1637.854223,2139.726559,2,104.47020300125587
+graph,int8_weight,8,Pinewood_Derby_V1,late,1,1620.358828,2425.021861,1,92.99385199938115
+graph,int8_weight,8,Pinewood_Derby_V1,late,2,1626.722904,2485.540445,1,94.77392200005852
+graph,int8_weight,8,Pinewood_Derby_V1,late,3,1653.144184,2435.768246,1,94.1351580004266
+graph,int8_weight,8,Pinewood_Derby_V1,middle,1,1638.864797,2236.462718,2,104.45787600019685
+graph,int8_weight,8,Pinewood_Derby_V1,middle,2,1661.010682,2257.173817,2,104.88415400050144
+graph,int8_weight,8,Pinewood_Derby_V1,middle,3,1663.813283,2287.47352,2,104.76186000050802
+graph,int8_weight_fp16,1,Great Divide V1,early,1,1614.648793,2520.346818,5,166.88238800020372
+graph,int8_weight_fp16,1,Great Divide V1,early,2,1584.367562,2466.931092,5,159.37212899871156
+graph,int8_weight_fp16,1,Great Divide V1,early,3,1585.571759,2399.900932,5,153.39211600030467
+graph,int8_weight_fp16,1,Great Divide V1,late,1,1581.346386,3206.719372,1,98.0859909998344
+graph,int8_weight_fp16,1,Great Divide V1,late,2,1568.492851,3027.927908,1,94.8610259997622
+graph,int8_weight_fp16,1,Great Divide V1,late,3,1578.132297,3121.55844,1,99.89700899996024
+graph,int8_weight_fp16,1,Great Divide V1,middle,1,1573.460791,2497.596898,3,127.55257599997094
+graph,int8_weight_fp16,1,Great Divide V1,middle,2,1593.604437,2534.851686,3,127.3390880005536
+graph,int8_weight_fp16,1,Great Divide V1,middle,3,1557.30149,2520.375896,3,126.24282500019035
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,early,1,1574.613224,2553.70456,2,112.38354000010986
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,early,2,1603.746872,2597.346836,2,113.6281949993645
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,early,3,1565.357675,2598.033288,2,110.30355499997313
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,late,1,1574.44708,2882.323058,1,97.71008999996411
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,late,2,1559.410838,2771.848059,1,99.0622359995541
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,late,3,1605.357296,2880.752479,1,96.44442499984507
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,middle,1,1583.976525,2803.110996,2,112.2557720000259
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,middle,2,1569.814119,2644.733597,2,110.41808299978584
+graph,int8_weight_fp16,1,Pinewood_Derby_V1,middle,3,1569.328853,2676.41016,2,110.39238800003659
+graph,int8_weight_fp16,8,Great Divide V1,early,1,1575.76272,2448.181965,5,158.6072129985041
+graph,int8_weight_fp16,8,Great Divide V1,early,2,1568.893338,2469.73806,5,157.2604599987244
+graph,int8_weight_fp16,8,Great Divide V1,early,3,1570.862064,2456.404146,5,157.21648999897297
+graph,int8_weight_fp16,8,Great Divide V1,late,1,1715.148216,3286.618955,1,106.43142000026273
+graph,int8_weight_fp16,8,Great Divide V1,late,2,1578.67719,3079.968689,1,100.08629200001451
+graph,int8_weight_fp16,8,Great Divide V1,late,3,1587.545615,3130.274881,1,99.31932199924631
+graph,int8_weight_fp16,8,Great Divide V1,middle,1,1575.162443,2576.553386,3,128.6268329995437
+graph,int8_weight_fp16,8,Great Divide V1,middle,2,1590.960272,2534.08416,3,135.98350000029313
+graph,int8_weight_fp16,8,Great Divide V1,middle,3,1580.2674,2548.876303,3,127.82507900010387
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,early,1,1573.603712,2531.169,2,111.53825100063841
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,early,2,1568.628695,2544.677267,2,111.24631600068824
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,early,3,1632.733657,2569.719362,2,110.55892500007758
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,late,1,1585.428751,2855.804725,1,95.33460599959653
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,late,2,1570.66962,2821.0283,1,94.79120100058935
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,late,3,1603.419815,2902.397447,1,101.47432399935497
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,middle,1,1573.786145,2706.261453,2,110.73007499908272
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,middle,2,1658.411803,2721.027249,2,113.75065200081735
+graph,int8_weight_fp16,8,Pinewood_Derby_V1,middle,3,1604.081482,2739.258448,2,114.90931000025739
+graph,int8_weight_history,1,Great Divide V1,early,1,1710.636667,1873.498693,5,121.94250599986844
+graph,int8_weight_history,1,Great Divide V1,early,2,1614.756203,1871.138933,5,117.21871100007775
+graph,int8_weight_history,1,Great Divide V1,early,3,1615.530643,1865.455107,5,119.02209800018682
+graph,int8_weight_history,1,Great Divide V1,late,1,1653.507247,2465.771999,1,92.2517589999643
+graph,int8_weight_history,1,Great Divide V1,late,2,1607.835503,2462.799946,1,88.94015099986063
+graph,int8_weight_history,1,Great Divide V1,late,3,1618.708455,2448.804939,1,86.55628499991508
+graph,int8_weight_history,1,Great Divide V1,middle,1,1621.290507,2008.454493,3,110.35685099977854
+graph,int8_weight_history,1,Great Divide V1,middle,2,1637.065514,1998.149686,3,101.47197199967195
+graph,int8_weight_history,1,Great Divide V1,middle,3,1618.809598,1936.360769,3,101.47244800009503
+graph,int8_weight_history,1,Pinewood_Derby_V1,early,1,1619.215251,1982.183947,2,94.71944500000973
+graph,int8_weight_history,1,Pinewood_Derby_V1,early,2,1668.665892,1990.509779,2,94.4374619998598
+graph,int8_weight_history,1,Pinewood_Derby_V1,early,3,1621.230984,1976.200916,2,98.95821600002819
+graph,int8_weight_history,1,Pinewood_Derby_V1,late,1,1603.865608,2291.932142,1,87.41743199993834
+graph,int8_weight_history,1,Pinewood_Derby_V1,late,2,1613.719931,2242.871826,1,87.80598900011682
+graph,int8_weight_history,1,Pinewood_Derby_V1,late,3,1605.408081,2248.238528,1,88.85329599979741
+graph,int8_weight_history,1,Pinewood_Derby_V1,middle,1,1620.78278,2231.008898,2,97.29680999976154
+graph,int8_weight_history,1,Pinewood_Derby_V1,middle,2,1641.675741,2076.21788,2,93.96310399961294
+graph,int8_weight_history,1,Pinewood_Derby_V1,middle,3,1647.349331,2126.188782,2,95.37802800014106
+graph,int8_weight_history,8,Great Divide V1,early,1,1638.602022,1824.32604,5,114.69571800171252
+graph,int8_weight_history,8,Great Divide V1,early,2,1660.365391,1906.034458,5,118.22559500069474
+graph,int8_weight_history,8,Great Divide V1,early,3,1614.640858,1843.06631,5,117.80706699937582
+graph,int8_weight_history,8,Great Divide V1,late,1,1675.600401,2470.010444,1,90.9195770000224
+graph,int8_weight_history,8,Great Divide V1,late,2,1630.392321,2444.982903,1,91.16721600003075
+graph,int8_weight_history,8,Great Divide V1,late,3,1647.230875,2492.012338,1,89.48387100008404
+graph,int8_weight_history,8,Great Divide V1,middle,1,1625.575227,2011.205055,3,104.42167699875426
+graph,int8_weight_history,8,Great Divide V1,middle,2,1628.935149,1983.956535,3,102.51794600026187
+graph,int8_weight_history,8,Great Divide V1,middle,3,1658.938175,1969.499874,3,102.47700399941095
+graph,int8_weight_history,8,Pinewood_Derby_V1,early,1,1674.154155,1991.384275,2,98.61881400047423
+graph,int8_weight_history,8,Pinewood_Derby_V1,early,2,1649.046924,2017.657389,2,97.77589199984504
+graph,int8_weight_history,8,Pinewood_Derby_V1,early,3,1650.027791,1977.322522,2,94.21527800077456
+graph,int8_weight_history,8,Pinewood_Derby_V1,late,1,1624.221804,2275.350581,1,92.33762099938758
+graph,int8_weight_history,8,Pinewood_Derby_V1,late,2,1611.197333,2336.776262,1,88.51079299984121
+graph,int8_weight_history,8,Pinewood_Derby_V1,late,3,1645.302346,2318.795821,1,87.74957100013125
+graph,int8_weight_history,8,Pinewood_Derby_V1,middle,1,1673.920429,2231.104774,2,97.76213499935693
+graph,int8_weight_history,8,Pinewood_Derby_V1,middle,2,1618.695375,2074.822722,2,95.35818999938783
+graph,int8_weight_history,8,Pinewood_Derby_V1,middle,3,1622.289864,2120.66969,2,94.38332699937746
+paced,fp32,1,Great Divide V1,late,1,329.009149,2285.562712,1,90.21504599968466
+paced,fp32,1,Great Divide V1,late,2,322.467814,2330.120728,1,100.32420399966213
+paced,fp32,1,Great Divide V1,late,3,320.059671,2299.153664,1,95.37520499998209
+paced,fp32,8,Great Divide V1,late,1,329.63018,2338.752119,1,93.14437900047778
+paced,fp32,8,Great Divide V1,late,2,333.990539,2298.121956,1,90.7997880003677
+paced,fp32,8,Great Divide V1,late,3,322.229187,2260.967174,1,94.34902399971179
