@@ -14,12 +14,6 @@ python -m pip install -r scripts/c01/requirements-bar.txt
 python -m pip install --upgrade matplotlib
 ```
 
-On Windows PowerShell, activate the environment with:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
 ## Run everything
 
 ```sh
