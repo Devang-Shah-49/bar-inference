@@ -1,0 +1,19 @@
+{
+  "backend": "vllm_apc_hash_semantics_simulation",
+  "vllm_version": "0.11.0",
+  "vllm_commit": "b8b302cde434df8c9289a2b465406b47ebab1c2d",
+  "source": "https://github.com/vllm-project/vllm/tree/b8b302cde434df8c9289a2b465406b47ebab1c2d/vllm/v1/core",
+  "hash": "sha256(parent_block_hash, block_start, serialized_float32_embeddings)",
+  "block_size": 16,
+  "input_serialization": "contiguous little-endian float32 embedding bytes",
+  "equality_reuse_verified": true,
+  "preceding_context_change_invalidates_hash": true,
+  "mean_prefix_hit_rate_by_phase": {
+    "first_eviction": 0.47058823529411764,
+    "repeated_eviction": 0.31080151358789126,
+    "reset": 0.0625,
+    "warm_up": 0.0
+  },
+  "runtime_executed": false,
+  "note": "Hash-level estimate only; this custom B04 architecture is not run by vLLM."
+}
