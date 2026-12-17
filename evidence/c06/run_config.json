@@ -1,0 +1,95 @@
+{
+  "repo_commit": null,
+  "inputs": "c01-inputs",
+  "checkpoint": "temporal_h8.pt",
+  "history_window": 8,
+  "parameters": 394341,
+  "model_kwargs": {
+    "d_model": 64,
+    "layers": 2,
+    "n_heads": 4,
+    "n_kv": 2,
+    "hidden": 172,
+    "window": 8,
+    "max_recipients": 32
+  },
+  "python": "3.13.18",
+  "torch": "2.11.0+cu129",
+  "numpy": "2.1.3",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4",
+  "cuda": "12.9",
+  "device": "cuda:0",
+  "cpu_threads": 1,
+  "precision": "FP32, TF32 off",
+  "decoding": "greedy",
+  "games": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "schedules": [
+    "synchronized",
+    "staggered",
+    "burst"
+  ],
+  "arms": {
+    "serial_eager": {
+      "engine": "native_eager",
+      "policy": "serial",
+      "batch": 1
+    },
+    "serial_graphs": {
+      "engine": "cuda_graph_decoder",
+      "policy": "serial",
+      "batch": 1
+    },
+    "serial_batched": {
+      "engine": "batched",
+      "policy": "serial",
+      "batch": 1
+    },
+    "fixed_b8": {
+      "engine": "batched",
+      "policy": "fixed",
+      "batch": 8
+    },
+    "dynamic_w2": {
+      "engine": "batched",
+      "policy": "dynamic",
+      "batch": 128,
+      "wait_ms": 2
+    },
+    "dynamic_w10": {
+      "engine": "batched",
+      "policy": "dynamic",
+      "batch": 128,
+      "wait_ms": 10
+    }
+  },
+  "deadlines_ms": [
+    50,
+    100,
+    200
+  ],
+  "repeats": 3,
+  "tick_ms": 500.0,
+  "warmup_ticks": 4,
+  "measured_ticks": 40,
+  "prime_ticks": 24,
+  "max_burst_orders": 4,
+  "cold_games": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "overload": 2.0,
+  "stale_rule": "Requests of one game are served in order. A queued request that a newer one from the same game overtakes is replaced: it gets no order, and its observation still enters that game's history before the newer one. This is Team D's latest-cancel arm (eval05): a request already on the GPU is not cancelled. A reply that reaches the client after the deadline is counted as a miss; Team D's 90-frame (3 s) order age limit is looser than every deadline tested here.",
+  "cache_reset": "warm: a game's history is reset only when the game starts. cold: the server resets the game before every request and rebuilds it from the last H snapshots the client resends."
+}

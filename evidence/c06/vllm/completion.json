@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "batching_check_decisions": 0,
+  "batching_check_orders_different": 0,
+  "batching_check_history_max_diff": null,
+  "batching_check_type_logit_max_diff": null,
+  "client_limited_runs": 0,
+  "runs": 116,
+  "decisions_delivered": 44787,
+  "decisions_different_from_alone": 0,
+  "errors": 0
+}
