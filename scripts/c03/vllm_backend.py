@@ -107,7 +107,8 @@ class Engine:
         self.requests = self.table_loads = self.table_appends = 0
         self.prompt_tokens = self.cached_tokens = 0
         self.last = {}  # timings and token counts of the latest request
-        self.prewarm = self._prewarm(min(PREWARM_TOKENS, MAX_MODEL_LEN)) if PREWARM_TOKENS else None
+        # vLLM needs room for one output token, so the longest prompt is MAX_MODEL_LEN - 1.
+        self.prewarm = self._prewarm(min(PREWARM_TOKENS, MAX_MODEL_LEN - 1)) if PREWARM_TOKENS else None
         self.requests = self.table_loads = self.table_appends = 0
         self.prompt_tokens = self.cached_tokens = 0
 

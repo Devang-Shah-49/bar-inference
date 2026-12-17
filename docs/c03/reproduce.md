@@ -90,7 +90,9 @@ python scripts/c02/check_parity.py --inputs tmp/c01-inputs --fixtures tmp/c02-ch
     --backend vllm --devices cuda:0 --skip-controls --output-dir tmp/c02-vllm
 ```
 
-`completion.json` must report `"passed": true` with 909 decisions. `--backend vllm_stream` checks the step 5 backend the same way. `vllm_engines.json` records each engine's startup time, request count, mask-table loads and prefix-cache counters. Optional environment variables: `C03_VLLM_MAX_MODEL_LEN` (default 1024), `C03_VLLM_KV_CACHE_BYTES` (256 MiB), `C03_VLLM_GPU_MEMORY_UTILIZATION` (0.2).
+`completion.json` must report `"passed": true` with 909 decisions. `--backend vllm_stream` checks the step 5 backend the same way. `vllm_engines.json` records each engine's startup time, request count, mask-table loads and prefix-cache counters. Optional environment variables: `C03_VLLM_MAX_MODEL_LEN` (default 1024), `C03_VLLM_PREWARM_TOKENS` (0, no warm-up), `C03_VLLM_KV_CACHE_BYTES` (256 MiB), `C03_VLLM_GPU_MEMORY_UTILIZATION` (0.2).
+
+vLLM reserves room for one output token, so a prompt can hold at most `C03_VLLM_MAX_MODEL_LEN - 1` tokens. The startup warm-up is capped at that length. Real episodes are not: a decision whose episode is longer fails with a length error, so set `C03_VLLM_MAX_MODEL_LEN` above the longest episode you plan to run.
 
 ## 6. Decision latency (vLLM runtime)
 
