@@ -6,17 +6,17 @@ The served path (B04 `HistoryStream`, with its KV cache) makes the same decision
 
 ## Run and workload
 
-These results come from my local machine. I will run the same command again on Google Colab and add those results here.
+Run on a Google Colab T4 with Devang's shared input bundle (`hpml-c04-b04-frozen-inputs.zip`). The trained weights are the bundle's, and the fixtures are rebuilt from it by the run.
 
 | Setting | Value |
 |---|---|
-| Hardware | RTX 4080, Intel i9-13900KF (4 threads), WSL2 |
-| Software | Python 3.12, PyTorch 2.11.0+cu130, FP32, TF32 off |
+| Hardware | Tesla T4, 2 vCPUs (PyTorch set to 4 threads), Google Colab |
+| Software | Python 3.13, PyTorch 2.11.0+cu129, FP32, TF32 off |
 | Reference | `HistoryPolicy.run` full pass over the whole episode at every decision, on CPU |
 | Served | `HistoryStream` on CPU and GPU |
 | Weights | Random H=8, and the reconstructed trained H=1 and H=8 from C01 |
 
-The reference was first checked against Team B's own training pass on the 203 B04 validation orders (max difference 1.4e-6).
+The reference was first checked against Team B's own training pass on the 203 B04 validation orders (max difference 2.4e-6).
 
 Each case is 40 snapshots (20 s) from the C01 recordings. A decision follows every snapshot and every recorded order.
 
@@ -35,14 +35,14 @@ Both paths get the same preceding action (the next recorded order, or the refere
 
 | Device | Weights | Max logit diff | Max KL | Greedy / sampled orders equal | Closed-loop divergence |
 |---|---|---:|---:|---:|---|
-| CPU | Random H=8 | 7.7e-7 | 1.7e-13 | 100% / 100% | none |
-| CPU | Trained H=1 | 2.4e-6 | 4.6e-13 | 100% / 100% | none |
-| CPU | Trained H=8 | 2.9e-6 | 4.3e-13 | 100% / 100% | none |
-| GPU | Random H=8 | 9.5e-7 | 2.4e-13 | 100% / 100% | none |
-| GPU | Trained H=1 | 4.8e-6 | 8.1e-13 | 100% / 100% | none |
-| GPU | Trained H=8 | 4.3e-6 | 7.6e-13 | 100% / 100% | none |
+| CPU | Random H=8 | 6.9e-7 | 2.7e-13 | 100% / 100% | none |
+| CPU | Trained H=1 | 2.9e-6 | 8.8e-13 | 100% / 100% | none |
+| CPU | Trained H=8 | 2.4e-6 | 7.6e-13 | 100% / 100% | none |
+| T4 | Random H=8 | 1.0e-6 | 4.9e-13 | 100% / 100% | none |
+| T4 | Trained H=1 | 4.8e-6 | 1.4e-12 | 100% / 100% | none |
+| T4 | Trained H=8 | 4.8e-6 | 1.1e-12 | 100% / 100% | none |
 
-Unit mappings and masks were identical everywhere. The remaining differences are rounding, since the cache and the full pass add terms in a different order. Trained weights round about 5× more than random ones.
+Unit mappings and masks were identical everywhere. The remaining differences are rounding, since the cache and the full pass add terms in a different order. Trained weights round about 3–5× more than random ones.
 
 ![Largest per-head logit error, trained H=8](../../evidence/c02/head_logit_errors.png)
 
@@ -68,7 +68,7 @@ A 13-unit ATTACK on unit 23513 is issued from frame 15000. The target dies (heal
 
 ## Scope
 
-- Trained weights are the C01 reconstruction because Team B has not released a checkpoint. Real checkpoints can be added as new configs.
+- Trained weights are the C01 reconstruction from the shared bundle, because Team B has not released a checkpoint. Real checkpoints can be added as new configs.
 - Only the eager FP32 stream is checked here. C03–C07 backends should be run against these fixtures.
 - `check_executable` is B02's proposal, not yet agreed with Team D.
 

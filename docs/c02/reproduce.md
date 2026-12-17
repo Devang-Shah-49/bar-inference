@@ -4,12 +4,12 @@ Replays fixed recorded sequences through the training pass and the served KV-cac
 
 ## Setup and inputs
 
-C02 uses the C01 environment and inputs. See [C01 reproduction](../c01/reproduce.md).
+C02 uses the C01 environment and Devang's shared input bundle (`hpml-c04-b04-frozen-inputs.zip`). Do not rebuild the weights. See [C01 reproduction](../c01/reproduce.md).
 
 ```sh
 python -m pip install torch==2.11.0
 python -m pip install -r scripts/c01/requirements-bar.txt
-python scripts/c01/prepare_inputs.py --output-dir tmp/c01-inputs
+unzip hpml-c04-b04-frozen-inputs.zip -d tmp
 ```
 
 ## Run
@@ -34,14 +34,14 @@ python scripts/c02/serve_reference.py --inputs tmp/c01-inputs --port 8765
 curl 'http://127.0.0.1:8765/decision?match=d2b6b16a453a0b1db4c263d5aa0bc683&decision=640'
 ```
 
-On Colab, use a GPU runtime and upload `c01-inputs.zip` (from `prepare_inputs.py --zip`):
+On Colab, use a T4 runtime and upload the bundle zip. Colab's notebook plotting backend does not work in scripts, hence `MPLBACKEND=Agg`:
 
 ```sh
 !git clone -b team-c/c02-parity-checks https://github.com/Na00s/hpml.git
 %cd hpml
 !pip install -q -r scripts/c01/requirements-bar.txt
-!unzip -q /content/c01-inputs.zip -d tmp/c01-inputs
-!python scripts/c02/check_parity.py --inputs tmp/c01-inputs --output-dir tmp/c02-colab
+!unzip -q /content/hpml-c04-b04-frozen-inputs.zip -d tmp
+!MPLBACKEND=Agg python scripts/c02/check_parity.py --inputs tmp/c01-inputs --devices cpu cuda:0 --output-dir tmp/c02-colab
 ```
 
 ## Code and outputs

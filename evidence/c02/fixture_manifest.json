@@ -6,12 +6,12 @@
    "fixture_schema": "c02-parity-fixture-v1",
    "checkpoint": {
     "file": "random_temporal.pt",
-    "sha256": "334c3a1a0f5c6dc972c34f1c91f4380a2e4f464d3ccf1d1f70fa2e47de633312",
+    "sha256": "4709db7f7efbe95184120e3ec5fcd34d087cc8af18142b1b9b3da738301d8027",
     "format": "b04-history-checkpoint-v1"
    },
    "feature_codec": {
     "version": 2,
-    "sha256": "1c94c8fa94e2ce0fae2667b0eea986045d072c6d87b63f03b144ad416408e9c0"
+    "sha256": "2e031e60845f696fec0b1467563ef2f78d23241b5b91c508075fe44091e539de"
    },
    "action_codec": {
     "version": 1,
@@ -22,12 +22,12 @@
    "fixture_schema": "c02-parity-fixture-v1",
    "checkpoint": {
     "file": "temporal_h1.pt",
-    "sha256": "739c40b4fd6c7aec13a5c57dfc4a8dc5347aea8cdb833d0060eac15755957f7d",
+    "sha256": "850ef560e1e628f2ee41bc2bb729ef5f60d89e42645dc7531e04acf8a9f5e7be",
     "format": "b04-history-checkpoint-v1"
    },
    "feature_codec": {
     "version": 2,
-    "sha256": "1c94c8fa94e2ce0fae2667b0eea986045d072c6d87b63f03b144ad416408e9c0"
+    "sha256": "2e031e60845f696fec0b1467563ef2f78d23241b5b91c508075fe44091e539de"
    },
    "action_codec": {
     "version": 1,
@@ -38,12 +38,12 @@
    "fixture_schema": "c02-parity-fixture-v1",
    "checkpoint": {
     "file": "temporal_h8.pt",
-    "sha256": "4d433250f34de3dff1a3eff25e0b4e80c8a915c7c4409d25918a79cac336321f",
+    "sha256": "e25b11f73ac85a4149ee58c4ed99d2cecdb921a72a8e91904856bc947fb200b7",
     "format": "b04-history-checkpoint-v1"
    },
    "feature_codec": {
     "version": 2,
-    "sha256": "1c94c8fa94e2ce0fae2667b0eea986045d072c6d87b63f03b144ad416408e9c0"
+    "sha256": "2e031e60845f696fec0b1467563ef2f78d23241b5b91c508075fe44091e539de"
    },
    "action_codec": {
     "version": 1,
@@ -63,15 +63,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/quiet_opening.pt",
-     "sha256": "ccb6b32cfeac3641cbece20b90980d7fd69bda026714370dc8eba0cbc17d7340"
+     "sha256": "00da897f479e26f8d70fe41dcc04822cc32d3d0ee8643f78c31ef21fab693376"
     },
     "trained_h1": {
      "file": "trained_h1/quiet_opening.pt",
-     "sha256": "8b22c438607e3514b5bc2d2370c6dcabea74d3b3a31f0e68e6b149d1c2cf4c99"
+     "sha256": "f75b6c1a13e171f356f1f3b9859e06409a4de311ca6277b8c093426dcfb2e2a8"
     },
     "trained_h8": {
      "file": "trained_h8/quiet_opening.pt",
-     "sha256": "14a0ace597f1ea4fea33e631de71b4131a6f27df19a2d73fe8a25e98f964e6ab"
+     "sha256": "2ff4863f66edee95747874a988f7301aaf36e2b6570386312c5d47a537d9fac1"
     }
    }
   },
@@ -86,15 +86,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/construction.pt",
-     "sha256": "85389d6a72ba53cc3224be81cdd99c214e6eada4fc7ba9b94831e99af94f32d9"
+     "sha256": "593314a44281f836e638f4fa0f31881c6053a38230e5a0903b41ba0c368df996"
     },
     "trained_h1": {
      "file": "trained_h1/construction.pt",
-     "sha256": "a033fc08e7b3fc62bd91e34e5a494c071ad6db9c5dfd33cfe5fedab5686af975"
+     "sha256": "4ba50a82e316e24b775231f7ffa3d4519fa8fa7c4dce057314c6de21eb4e8a8f"
     },
     "trained_h8": {
      "file": "trained_h8/construction.pt",
-     "sha256": "0e8dd9e4b6668de59dfebd1a23e0ac654ef293f104d834712fda5eb0b0f88ba1"
+     "sha256": "ebfff2729f18dfa2659dc0d748bfa16653493f1071883a0e6a7adf36c79af2e7"
     }
    }
   },
@@ -109,15 +109,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/several_orders_one_frame.pt",
-     "sha256": "dd4c12443d085a1f89be3640c037e7efc72c362f07bcaf924d2759de280e4ff0"
+     "sha256": "8feeec21d1a3625f64208e8e605e52c681e068db7a6ad306e34907d216b9d857"
     },
     "trained_h1": {
      "file": "trained_h1/several_orders_one_frame.pt",
-     "sha256": "ba9b56868f781b419f96d3b104d56014614db9edc1eb2ea21e33efe30aa493e1"
+     "sha256": "d9413c0fb51d6cd11e11e84309a05e3b69dcb8014e76daca4d5c156365dd918b"
     },
     "trained_h8": {
      "file": "trained_h8/several_orders_one_frame.pt",
-     "sha256": "96cb9a97ce467b67e336851cf55663f1776a1c0f56d9263317eafa5f623dea3d"
+     "sha256": "6d750e2eae759969a69d3ace5423f3ba8b0156f98a97dcbdc43be95a30755feb"
     }
    }
   },
@@ -132,15 +132,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/combat.pt",
-     "sha256": "bbda098a1a4aa9b081c1e65834e976ce410af71527167d657c7fd97530dc762e"
+     "sha256": "281f9b8206525afa3e3ca265002f9206c3ca2e1f28ce0dac9fbc24709128a145"
     },
     "trained_h1": {
      "file": "trained_h1/combat.pt",
-     "sha256": "d64bcc4e6e575970f7fba09507cb1da7a76971aa22302698a3975c29677170b3"
+     "sha256": "ad613f6a5dc75b4f7daaef385f5d5b7b6ba80749e54fa6d95884e45d8b2b54e2"
     },
     "trained_h8": {
      "file": "trained_h8/combat.pt",
-     "sha256": "fb55e38b99f200f5541aa87a6b773be47cd891db4abbeddbb1368c73aca8e6b7"
+     "sha256": "23f887cec698fd90d7573b4f286ade3cf12d505408293aeb7d48d158e3b2a8cb"
     }
    }
   },
@@ -155,15 +155,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/disappearing_target.pt",
-     "sha256": "1528d3b44ea1357c3a640be26848116344e7770c00c8f6f89a461566204d03f4"
+     "sha256": "3c3ac53d3c94d4334787ac21d8c5c836a737deda2908a2f1d1dbc78e9102d263"
     },
     "trained_h1": {
      "file": "trained_h1/disappearing_target.pt",
-     "sha256": "394b1a9b92d3f453ae63ebdbc76fd3eb2d332ae1ecb1f9cb76669c8d2626b3dc"
+     "sha256": "bde8e7de18ab5417e98e64dba151b9ae2c1fe67fa9c2b51f6e7da5fb5fc14aff"
     },
     "trained_h8": {
      "file": "trained_h8/disappearing_target.pt",
-     "sha256": "a741547b73ddead15d724bb75df17125fc803704126e9912396bfaa5a0b0e47a"
+     "sha256": "302804a954c3b071a36c8214099e72c4f3c96604825a079ad61e51458c6b8ad4"
     }
    }
   },
@@ -182,15 +182,15 @@
    "fixtures": {
     "random_h8": {
      "file": "random_h8/game_reset.pt",
-     "sha256": "d99a99d55990a656436029e405421a0678b5c416b9eab3670bbae1f93cae9036"
+     "sha256": "04db0acd3dc2478269dba05611f2a8eb69b484abc4b756126e18695fde9c6b52"
     },
     "trained_h1": {
      "file": "trained_h1/game_reset.pt",
-     "sha256": "ffb21c1073439feb9903752ae2bba5ab15b43c135f801d16455fb401f005fb52"
+     "sha256": "03101ce2b1478ae085711a4ca6562e389d4072eca3b21e4e8a49a2ba976fe7d3"
     },
     "trained_h8": {
      "file": "trained_h8/game_reset.pt",
-     "sha256": "d7ca9311eb9ad3d4e43ce3c22e75b8cfb924cb9b001cff55421de41c4a60632c"
+     "sha256": "ad877623f41d579b4319d97047a367f7a001aede4e876728cad33ced68cefcae"
     }
    }
   }
@@ -198,7 +198,7 @@
  "reference_vs_training_pass": {
   "episodes": 3,
   "orders": 203,
-  "max_abs_logit_diff": 1.430511474609375e-06,
+  "max_abs_logit_diff": 2.384185791015625e-06,
   "within_tolerance": true
  }
 }
