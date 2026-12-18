@@ -45,6 +45,11 @@ Splitting the repeated-eviction rows by what happened: steps that start a new ti
 
 6. Latency and memory (curves.png, sweep.csv)
 
+The checked-in timing values are hardware-unverified: the entrypoint in the
+prior code loaded the checkpoint explicitly on CPU, while the saved completion
+manifest records no device. The prose claim that these values came from a
+Kaggle T4 is not substantiated. Rerun C05 before making GPU latency claims.
+
 Steady state after two or more full windows, ms per token, history part only, mean ± sd over 3 blocks. Window overridden at inference (the model was trained at H = 8), so these are serving costs, not quality at other H.
 
 H	Window tokens	Stream	Recompute	KV cache
@@ -59,6 +64,8 @@ Recompute grows with the window and the stream stays roughly flat, so the cache 
 The stream's quality as an approximate policy is not evaluated. The stream sees up to 15 timesteps where exact-H sees 8. Only numerical agreement is shown; there is no accuracy comparison and no live-game result, which the issue asks for.
 Controlled streams use random token vectors, not real encoder outputs.
 The vLLM numbers are a simulation; no vLLM runtime or latency was measured.
-Hardware label. curves.png is titled "CPU" (hardcoded in the plot function), but the run was on a Kaggle T4. completion.json records no device. Fix the label and record the device before publishing.
+Hardware metadata and synchronized GPU timings are now recorded by the C05
+runner. Existing evidence still needs a CUDA rerun before it can support a GPU
+recommendation.
 "Asynchronous reset" needs a definition from Team B.
 The Dec 1 checkpoint and Dec 4 due dates have passed; confirm the revised target.

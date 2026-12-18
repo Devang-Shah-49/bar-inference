@@ -42,7 +42,8 @@ def make_controlled_tokens(policy, fspec, aspec, n_steps, seed=0, max_cmds=2,
     rng = random.Random(seed)
     chosen = [rng.choice(examples) for _ in range(n_steps)]
     obs = [enc for _, enc, _ in chosen]
-    ob = {k: v for k, v in HM.collate(obs).items()}
+    device = next(policy.parameters()).device
+    ob = {k: v.to(device) for k, v in HM.collate(obs).items()}
     encoded = policy.encoder(ob)
     obs_tokens = encoded["state_token"] + policy.history.kind.weight[Hs.OBS]
 
@@ -66,6 +67,7 @@ def make_controlled_tokens(policy, fspec, aspec, n_steps, seed=0, max_cmds=2,
         cmd_y = HM.D.collate_targets(
             [token_targets[i] for i in cmd_idx], k, policy.max_recipients
         )
+        cmd_y = {key: value.to(device) for key, value in cmd_y.items()}
         cmd_units = torch.stack([token_units[i] for i in cmd_idx])
         cmd_vecs = (
             policy.history.cmd(cmd_y, cmd_units) + policy.history.kind.weight[Hs.CMD]
@@ -82,9 +84,10 @@ def make_controlled_tokens(policy, fspec, aspec, n_steps, seed=0, max_cmds=2,
         return result
     k = encoded["unit_repr"].shape[1]
     ob_own, ob_valid_target = HM.D.candidate_masks(ob)
-    obs_for_token = torch.tensor([s for s in steps], dtype=torch.long)
+    obs_for_token = torch.tensor([s for s in steps], dtype=torch.long, device=device)
     units = torch.stack(token_units)
     y = HM.D.collate_targets(token_targets, k, policy.max_recipients)
+    y = {key: value.to(device) for key, value in y.items()}
     ctx = {
         "unit_repr": units,
         "own": ob_own[obs_for_token],

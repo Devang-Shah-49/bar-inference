@@ -17,17 +17,20 @@ from c05.tokens import make_controlled_tokens
 def full_pass(policy: HM.HistoryPolicy, x, pos, step, window):
     """Masked full pass (training computation). Reaches up to layers x H back."""
     b, t, _ = x.shape
-    valid = torch.ones((b, t), dtype=torch.bool)
+    valid = torch.ones((b, t), dtype=torch.bool, device=x.device)
+    step = step.to(x.device)
     mask = Hs.history_mask(step, valid, window)
-    return policy.history(x, pos, mask)[0]
+    return policy.history(x, pos.to(x.device), mask)[0]
 
 
 def recompute_one(policy: HM.HistoryPolicy, x, pos, step, p, window):
     """Exact-window recompute for token p: last `window` timesteps from scratch."""
     s = int((step[0] <= step[0, p] - window).sum())  # first token inside window
     n = p + 1 - s
-    causal = torch.tril(torch.ones(n, n, dtype=torch.bool))[None]
-    return policy.history(x[:, s : p + 1], pos[:, s : p + 1], causal)[0, -1]
+    causal = torch.tril(torch.ones(n, n, dtype=torch.bool, device=x.device))[None]
+    return policy.history(
+        x[:, s : p + 1], pos[:, s : p + 1].to(x.device), causal
+    )[0, -1]
 
 
 def exact_window_recompute(policy: HM.HistoryPolicy, x, pos, step, window):
@@ -52,8 +55,8 @@ class ManualStream:
         """x_tok: [d]. Returns the history output [d] for this token."""
         d = x_tok.shape[-1]
         x_p = x_tok.view(1, 1, d)
-        pos_p = torch.tensor([[self.pos]])
-        steps_new = torch.tensor([cur_step])
+        pos_p = torch.tensor([[self.pos]], device=x_tok.device)
+        steps_new = torch.tensor([cur_step], device=x_tok.device)
         for li, blk in enumerate(self.policy.history.blocks):
             q, k, v = blk.attn.qkv(blk.n1(x_p), pos_p)
             if self.cache[li] is not None:
@@ -65,7 +68,7 @@ class ManualStream:
             else:
                 steps = steps_new
             self.cache[li] = (k, v, steps)
-            mask = torch.ones(1, 1, k.shape[2], dtype=torch.bool)
+            mask = torch.ones(1, 1, k.shape[2], dtype=torch.bool, device=x_tok.device)
             x_p = x_p + blk.attn.attend(q, k, v, mask)
             x_p = x_p + blk.mlp(blk.n2(x_p))
         self.pos += 1
@@ -102,7 +105,8 @@ class RingBufferStream:
         self.capacity = max(1, self.window)
         self.start = self.length = self.pos = self.max_length = 0
         self.step_slots = [None] * self.capacity
-        self.valid_slots = torch.zeros(self.capacity, dtype=torch.bool)
+        device = next(self.policy.parameters()).device
+        self.valid_slots = torch.zeros(self.capacity, dtype=torch.bool, device=device)
 
     def _grow(self):
         old_capacity = self.capacity
@@ -121,8 +125,9 @@ class RingBufferStream:
         old_steps = self.step_slots
         self.step_slots = [old_steps[i] for i in order] + [None] * (new_capacity - self.length)
         self.valid_slots = torch.cat(
-            (torch.ones(self.length, dtype=torch.bool),
-             torch.zeros(new_capacity - self.length, dtype=torch.bool))
+            (torch.ones(self.length, dtype=torch.bool, device=self.valid_slots.device),
+             torch.zeros(new_capacity - self.length, dtype=torch.bool,
+                         device=self.valid_slots.device))
         )
         self.capacity, self.start = new_capacity, 0
 
