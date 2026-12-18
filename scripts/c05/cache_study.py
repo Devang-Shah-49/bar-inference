@@ -35,6 +35,10 @@ def main():
         default=str(ROOT / "tmp" / "c01-inputs" / "temporal_h8.pt"),
     )
     parser.add_argument("--out-dir", default=str(ROOT / "evidence" / "c05"))
+    parser.add_argument(
+        "--device", default="cuda:0",
+        help="model device (default: cuda:0; pass cpu only for a non-performance check)",
+    )
     parser.add_argument("--H", type=int, default=8)
     parser.add_argument(
         "--n-steps", type=int, default=None,
@@ -46,12 +50,27 @@ def main():
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     H = args.H
+    device = torch.device(args.device)
+    if device.type == "cuda":
+        if not torch.cuda.is_available():
+            parser.error("CUDA is unavailable; install a CUDA-enabled PyTorch build or pass --device cpu")
+        torch.cuda.set_device(device)
+        props = torch.cuda.get_device_properties(device)
+        hardware = {
+            "name": props.name,
+            "capability": f"{props.major}.{props.minor}",
+            "total_memory_bytes": props.total_memory,
+        }
+    elif device.type == "cpu":
+        hardware = {"name": "CPU"}
+    else:
+        parser.error("--device must be cpu or cuda:N")
     n_steps = args.n_steps or 3 * H
     if H < 1 or n_steps < 2 * H + 1:
         parser.error("H must be positive and n-steps must be at least 2*H+1")
 
     with torch.inference_mode():
-        policy, fspec, aspec, _ = HM.load_checkpoint(args.checkpoint, device="cpu")
+        policy, fspec, aspec, _ = HM.load_checkpoint(args.checkpoint, device=device)
         policy.history.window = H
         policy.eval()
         layers = len(policy.history.blocks)
@@ -119,7 +138,10 @@ def main():
         )
 
     figures.draw_retained_info(out / "retained_info.png", H=H, layers=layers)
-    figures.draw_curves(out / "curves.png", sweep_rows, layers, 4, 2, 16)
+    figures.draw_curves(
+        out / "curves.png", sweep_rows, layers, 4, 2, 16,
+        device=str(device), hardware=hardware["name"],
+    )
 
     hal_rows = [row for row in rows if row["pair"] == "stream_vs_recomp"]
     hal_accum = {}
@@ -166,8 +188,14 @@ def main():
     )
 
     completion = {
-        "schema": "c05-cache-study-v2",
+        "schema": "c05-cache-study-v3",
         "checkpoint": args.checkpoint,
+        "device": str(device),
+        "hardware": hardware,
+        "torch": torch.__version__,
+        "torch_cuda_build": torch.version.cuda,
+        "cuda_available": torch.cuda.is_available(),
+        "timing_synchronizes_cuda": device.type == "cuda",
         "b04_commit": "1cca97da573ca25f4579d8147f0a4d547f1fbadf",
         "H": H,
         "layers": layers,

@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from c05.common import HEADS_WIRED
 
 
-def draw_curves(path, rows, layers, heads, kv_heads, head_dim):
+def draw_curves(path, rows, layers, heads, kv_heads, head_dim, device="cpu", hardware="CPU"):
     """Latency and cache-memory curves labeled by window size."""
     xs = [r["window_tokens"] for r in rows]
     fig, ax = plt.subplots(1, 2, figsize=(10, 4))
@@ -41,7 +41,8 @@ def draw_curves(path, rows, layers, heads, kv_heads, head_dim):
 
     fig.suptitle(
         f"layers={layers}, {heads} query / {kv_heads} KV heads, head dim {head_dim}, "
-        f"float32, CPU, window overridden at inference; heads_wired={HEADS_WIRED}",
+        f"float32, {hardware} ({device}), window overridden at inference; "
+        f"heads_wired={HEADS_WIRED}",
         fontsize=8,
     )
     fig.tight_layout(rect=[0, 0.03, 1, 0.92])
