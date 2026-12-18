@@ -1,0 +1,16 @@
+{
+  "mode": "native_eager",
+  "model": "trained_h8",
+  "history": 8,
+  "replay": "d2b6b16a453a0b1db4c263d5aa0bc683",
+  "map": "Great Divide V1",
+  "phase": "middle",
+  "device": "cuda:0",
+  "repeat": 1,
+  "model_load_ms": 293.568864,
+  "prefill_ms": 2218.937048,
+  "persistent_kv_mib": 0.00439453125,
+  "sampled_host_peak_mib": 1267.125,
+  "peak_allocated_mib": 10.78076171875,
+  "peak_reserved_mib": 24.0
+}

@@ -77,36 +77,6 @@ python scripts/c08/import_c06.py
 This runs H=8 by default; pass `--history 1` for H=1. All outputs go under
 `evidence/c08/` by default.
 
-## Speed up the run
-
-The default matrix is large: 2 candidates × 2 traces × 3 phases × 3 repeats,
-each with 20 warm-up and 100 measured decisions. To reduce runtime:
-
-- **Use `--device cuda:0`**: GPU inference is significantly faster than CPU.
-- **Smoke run**: cut warm-up, measured, and repeats:
-
-  ```sh
-  python scripts/c08/recording.py --inputs tmp/c01-inputs --output-dir tmp/c08-smoke \
-    --history 8 --device cuda:0 --warmup 2 --measured 10 --repeats 1
-  ```
-
-- **Single trace or phase**: limit the scope:
-
-  ```sh
-  python scripts/c08/recording.py --inputs tmp/c01-inputs --output-dir tmp/c08-smoke \
-    --history 8 --device cuda:0 --traces trace_data01.json --phases early --repeats 1
-  ```
-
-- **H=1 instead of H=8**: shorter context, faster per-decision inference:
-
-  ```sh
-  python scripts/c08/recording.py --inputs tmp/c01-inputs --output-dir tmp/c08-smoke \
-    --history 1 --device cuda:0 --warmup 2 --measured 10 --repeats 1
-  ```
-
-Each candidate/trace/phase/repeat combination spawns a fresh subprocess, so
-reducing any of `--warmup`, `--measured`, `--repeats`, `--traces`, or
-`--phases` cuts runtime roughly linearly.
 
 ## Vary the study
 

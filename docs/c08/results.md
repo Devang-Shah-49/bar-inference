@@ -1,105 +1,76 @@
-# C08 serving comparison: initial implementation
+# C08 Serving Comparison: Results
 
-## Purpose
+**Status: controlled measurements only. No live games were run.** Every number below stops at the recording executor or the serving boundary, and none includes engine communication or order application. Live-game integration with Team D's runner is still pending (`game_adapter` is `null` in every package manifest).
 
-Find which checked inference candidate can run in the game, its history length,
-and how reliably valid orders arrive on time. Compare recording-executor and
-live-game timing and outcomes.
+**Setup.** git `ee82d4b2` · checkpoint `temporal_h8.pt` (sha256 `e25b11f7…00b7`) · H = 8, float32 (TF32 off) · Tesla T4 (`cuda:0`; the host has two T4s) · driver 580.178.04, CUDA 13.0 · Python 3.13.16, torch 2.11.0+cu130, numpy 2.1.3, torchao 0.10.0 · recordings `trace_data01` and `trace_pinewood`, phases early / middle / late, 3 fresh-process repeats, 20 warm-up + 100 measured decisions per case. Raw outputs: `recording-h8/` (`candidate_summary.csv`, `phase_summary.csv`, `repeat_summary.csv`, `action_agreement.csv`, `all_timings.csv`, `run_manifest.json`), `packages-h8/`, `c06_capacity_summary.csv`.
 
-## Implemented
+## 1. Candidates and packaging
 
-[`scripts/c08/recording.py`](../../scripts/c08/recording.py) reruns the C07
-recording-executor timing path for the FP32 eager reference and the FP32
-`cuda_graph_decoder` candidate. Its manifest records the revision, checkpoint
-and trace hashes, run settings, commands, stage outcomes and durations. H=1/H=8
-can be selected while keeping all other inputs matched. It automatically
-aggregates pooled and per-phase/per-repeat latency, exact decoded-order
-agreement, and a short report through
-[`scripts/c08/summarize_recording.py`](../../scripts/c08/summarize_recording.py).
-[`scripts/c08/package_candidates.py`](../../scripts/c08/package_candidates.py)
-prepares hash-manifested inference artifact ZIPs for the eager, graph, and C03
-vLLM candidates at both H=1 and H=8. They include the policy checkpoint/code
-but are not yet launchable by Team D.
+| Candidate | Description | Packaged | In recording run | In C06 capacity |
+|---|---|---|---|---|
+| `reference_fp32_eager` | reference implementation | yes | yes | `serial_eager` |
+| `exact_fp32_cuda_graph_decoder` | same outputs, CUDA-graphed decoder | yes | yes | `serial_graphs` |
+| `vllm_stream_inproc` | vLLM streaming, in-process | yes | **no** | `vllm_serial` |
 
-## Status
+Each package is a hash-manifested ZIP with the same checkpoint, encoder, action vocabulary, H and precision as its reported measurements. Only H = 8 was run and packaged here. No approximate (cached-window or quantized) candidate was packaged.
 
-No new C08 recording-executor rerun or live game was run while preparing this
-update. C06's completed recording-executor concurrency measurements are
-included below; no C08 live-game latency, order-application, outcome, or
-concurrency result is claimed. The scripts use the C01 reconstructed
-checkpoint bundle until Team B's final model selection is confirmed. The local
-runtime has CPU-only PyTorch 2.11.0, so it cannot run the matched CUDA graph
-candidate; the recording comparison needs a CUDA environment such as the C07
-T4 setup.
+## 2. Recording-executor benchmark (rerun)
 
-| Work | Status | Unblocker |
+1,800 measured calls per candidate, 0 deadline misses at 100 ms for both. Response time = model work + queue wait.
+
+| Candidate | Mean | p50 | p95 | p99 | Max |
+|---|---|---|---|---|---|
+| Reference eager | 8.73 ms | 8.18 | 12.59 | 19.96 | 43.04 |
+| CUDA-graph decoder | 7.25 ms | 6.73 | 10.89 | 17.43 | 36.77 |
+
+- **The graph decoder is faster at every level**: 17% lower mean, 13% lower p99.
+- **The gap is stable.** Per-repeat means are 7.21-7.29 ms (graph) and 8.73-8.74 ms (eager); p99 ranges 16.5-17.7 vs 19.4-20.2. The 1.5 ms gap is far larger than the repeat spread. The graph decoder had the lower mean in all six recording/phase groups.
+- **Cost rises later in the game and on `trace_pinewood`** (more units). Worst group p99: 29.7 ms (graph) vs 33.4 ms (eager), pinewood middle phase.
+- **Queue wait is negligible** (mean 0.17 ms, max 0.43 ms), because the recording replays at a fixed pace of one decision per 15 frames.
+- **Graph decoder memory and padding.** Mean peak GPU allocation 41.7 MiB vs 10.8 MiB for eager (max 65.7), and 102 vs 24 MiB reserved. It pads the decoder to size buckets and executes 1.37x the real unit slots (515,778 vs 376,554), with 0 fallbacks. Startup is one-time: about 0.3 s model load, about 2.0-2.3 s prefill, and 127 ms to capture the first graph bucket. Host peak is about 1.3 GB for both.
+
+## 3. Action equality
+
+Across all 18 cases (2 recordings x 3 phases x 3 repeats), the graph decoder's decoded orders equal the reference for **2,160 of 2,160 frames (agreement 1.0)**, with no missing frames in either direction. The per-case output-parity files report no mismatches.
+
+## 4. Controlled capacity (C06 extract, 100 ms deadline)
+
+Maximum games sustained (powers of two tested; the true limit lies between this and the first failing count), H = 8, FP32, 3 repeats, 0 client-limited runs.
+
+| Backend / arm | Synchronized | Staggered | Burst |
+|---|---|---|---|
+| Native serial eager (= reference) | 8 | 8 | 4 |
+| Native serial graphs (= graph decoder) | 8 | 8 | 8 |
+| Native serial batched | 4 | 32 | 4 |
+| Native fixed batch 8 | 16 | **1** | 8 |
+| Native dynamic batching, 10 ms wait | 16 | **64** | 16 |
+| Native dynamic batching, 2 ms wait | 16 | 64 | 8 |
+| vLLM in-process, serial | 4 | 16 | **2** |
+
+Every native arm delivered 306,401 decisions with 0 differing from running alone. The vLLM arms delivered 44,787 and ran in a different stack (torch 2.14.0+cu130 vs 2.11.0+cu129), so the vLLM comparison is not like for like.
+
+## 5. Controlled vs live ranking
+
+Not testable yet. In the recording executor the ranking is graph decoder before eager, which agrees with the capacity table (graphs ties eager or beats it, 8 vs 4 games under bursts). A reversal in live play is possible, since C05 showed the cache-vs-recompute ordering depends on hardware and these numbers exclude transport, engine submission and observation age. There is no live data to confirm or rule one out.
+
+## 6. Provisional recommendation (controlled evidence only)
+
+| Item | Value | Basis |
 |---|---|---|
-| Recording-executor comparison | Initial rerun driver added | Run on selected frozen candidates and retain timing outputs |
-| Recording-executor summary | Mean, p50/p95/p99/max, 100 ms misses, per-repeat summaries, and action equality are generated | Run the driver on the selected checkpoints |
-| Candidate artifacts | Six ZIPs built for reference, graph, and vLLM candidates at H=1/H=8 | Confirm Team B checkpoint and connect Team D factory |
-| Candidate set | C07 supports FP32 eager reference and FP32 graph candidate; C07 found no faster quantized path | Confirm final Team B checkpoint and metadata |
-| vLLM comparison | C03 adapter passed C02; C04 found it slower than native optimized execution | Rerun in the pinned C03 runtime and retain versioned trace |
-| Batched serving candidate | C06 recommends `dynamic_w10` for recording-executor capacity; it is not yet part of the Team D game package | Bind its scheduler to the live game protocol and verify checkpoint lineage |
-| Live order submission and per-game timing | TODO | Team D game runner and agreed timing fields |
-| Matched game outcomes | TODO | Approved EVAL-03 game list, settings, and result protocol |
-| Recording-executor concurrency | C06 complete; `dynamic_w10` supports 16 synchronized, 64 staggered, and 16 burst games at 100 ms; `serial_graphs` supports 8/8/8 | Confirm exact checkpoint identity and validate through live game path |
-| Independent reproduction | TODO | Saved live result and second team member run |
+| Supported hardware | Tesla T4 | all runs |
+| Policy | exact CUDA-graph decoder, H = 8, FP32 | identical orders, faster, lowest p99 |
+| Cadence tested | 1 decision per 15 frames | recording replay |
+| p99 latency | 17.4 ms | recording executor only |
+| Sustainable concurrency | 8 games serial; up to 16 synchronized / 64 staggered with dynamic batching | C06, 100 ms deadline |
+| Known failure conditions | fixed batch 8 with staggered games (1 game); vLLM serial under bursts (2 games); serial arms at 4-8 games | C06 |
 
-## Limitations
+The concurrency figure for the *packaged* candidates is the serial one (8). The 64-game dynamic-batching result is not among the packaged candidates, so adopting it would need its own packaging and live check.
 
-The recording rerun stops at the executor boundary. It does not include full
-engine communication or order application. C06 measured sustainable capacity
-at its recording-executor boundary, but C08's live p99 latency, observation
-age, game outcomes, and live sustainable concurrency remain unmeasured here.
-The prepared ZIPs contain model/code assets,
-but not a BAR policy adapter: Team D's available control-loop path is a
-scripted fixture with a small command catalog, and the live observation to
-C01 feature/action codec mapping is not established. EVAL-03's current stand-in
-manifest is a draft. C06's completed concurrency results use H=8 with 394,341
-parameters, but its saved run configuration omits the checkpoint hash; verify
-that lineage before treating its game counts as measurements of these exact
-packages. C06 uses the recording executor and pipe transport, so its timings do
-not include BAR engine order application.
+## 7. Limitations and open items
 
-## C06 capacity evidence
-
-C06 fills the multi-game capacity evidence gap at the recording-executor
-boundary. On one Colab T4 with two vCPUs, FP32 H=8, greedy decoding, and a 100
-ms deadline, its largest passing counts were:
-
-| Serving path | Synchronized | Staggered | Burst |
-|---|---:|---:|---:|
-| `dynamic_w10` batching | 16 | 64 | 16 |
-| `serial_graphs` | 8 | 8 | 8 |
-| `serial_eager` | 8 | 8 | 4 |
-| `vllm_serial`¹ | 4 | 16 | 2 |
-
-¹Separate vLLM 0.34/PyTorch 2.14 runtime. C06's passing rule allows up to 1%
-deadline misses pooled and 3% in any repeat; at `dynamic_w10`, p99 was 76 ms
-(16 synchronized), 49 ms (64 staggered), and 104 ms (16 burst). This is a
-recording-driven capacity result, not a live-match result. See the full
-[C06 report](../c06/results.md) and raw
-[capacity recommendations](../../evidence/c06/recommendation.csv),
-[vLLM recommendations](../../evidence/c06/vllm/recommendation.csv), and
-[per-request timings](../../evidence/c06/requests.csv.gz).
-
-C08's normalized extraction is in
-[c06_capacity_summary.csv](../../evidence/c08/c06_capacity_summary.csv),
-regenerated by [`import_c06.py`](../../scripts/c08/import_c06.py). The C06
-evidence is complete, but `run_config.json` does not include a checkpoint hash;
-the C08 package manifests do. Confirm those hashes match before attributing
-C06's counts to a specific packaged ZIP.
-
-## Prepared artifacts
-
-The H=1 and H=8 package indexes contain per-archive SHA-256 values and the
-shared checkpoint identity:
-
-- [H=1 package manifest](../../evidence/c08/packages-h1/package_manifest.json)
-- [H=8 package manifest](../../evidence/c08/packages-h8/package_manifest.json)
-
-The archives pair each checkpoint and codec bundle with the eager reference,
-exact graph runtime, or C03 vLLM adapter. The checkpoints are the current C01
-reconstructions; replace them if Team B selects different final weights. C06's
-`dynamic_w10` scheduler remains a separate measured capacity candidate and has
-not been added to these game-adapter bundles.
+1. **No live games.** There are no win rates or outcomes, no observation age, stale or rejected orders, queue growth, resets or restarts in game, no matched-seed comparison, and no replays. The issue's central questions about live reliability remain open.
+2. **No per-stage breakdown.** The timings record only wall time, response time and queue wait. Observation acquisition, history preparation, transport, decoding and engine submission are not separated.
+3. **vLLM is missing from the recording benchmark** and its C06 arm is confounded (Section 4).
+4. **H = 1 was not run** for the recording benchmark or packaged here.
+5. **Reproducibility gaps.** `git status` lists `bar_policy/` and `evidence/c08/` as untracked, so the commit alone does not capture the model code (the run manifest hashes the codec and script files, which covers most of it). The C06 CSV leaves checkpoint hash and repo commit blank and covers only the 100 ms deadline. A second person has not yet reproduced a headline number; the steps are in `reproduce.md`.
+6. The recommendation covers one GPU model, one checkpoint and two recordings; confirm it holds live before treating it as final.

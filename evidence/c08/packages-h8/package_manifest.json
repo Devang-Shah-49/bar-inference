@@ -1,0 +1,26 @@
+{
+  "issue": "C08",
+  "history": 8,
+  "checkpoint_sha256": "e25b11f73ac85a4149ee58c4ed99d2cecdb921a72a8e91904856bc947fb200b7",
+  "packages": [
+    {
+      "candidate": "reference_fp32_eager",
+      "path": "reference_fp32_eager_h8.zip",
+      "sha256": "007241f7fbd500c5f5d2097f0954fec240e47404148dd2ebd27355f1c95adfbc",
+      "bytes": 1502550
+    },
+    {
+      "candidate": "exact_fp32_cuda_graph_decoder",
+      "path": "exact_fp32_cuda_graph_decoder_h8.zip",
+      "sha256": "3bb24ae48b03e0f1796a9e755fdd325afeff64d02652eb3809bd0e8a3d383325",
+      "bytes": 1502556
+    },
+    {
+      "candidate": "vllm_stream_inproc",
+      "path": "vllm_stream_inproc_h8.zip",
+      "sha256": "c190365ad81a64135f1532c7dba24c39f4ebf85a27dde1993ba1f215b9c201bc",
+      "bytes": 1559962
+    }
+  ],
+  "status": "artifacts_packaged_game_adapter_pending"
+}
