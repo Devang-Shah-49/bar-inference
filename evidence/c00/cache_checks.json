@@ -1,0 +1,92 @@
+{
+  "ring_checkpoints": [
+    {
+      "step": 1,
+      "valid_length": 1,
+      "next_write_slot": 1,
+      "next_position": 1,
+      "layer0_eviction_checked": false
+    },
+    {
+      "step": 255,
+      "valid_length": 255,
+      "next_write_slot": 255,
+      "next_position": 255,
+      "layer0_eviction_checked": false
+    },
+    {
+      "step": 256,
+      "valid_length": 256,
+      "next_write_slot": 0,
+      "next_position": 256,
+      "layer0_eviction_checked": false
+    },
+    {
+      "step": 257,
+      "valid_length": 256,
+      "next_write_slot": 1,
+      "next_position": 257,
+      "layer0_eviction_checked": true
+    },
+    {
+      "step": 512,
+      "valid_length": 256,
+      "next_write_slot": 0,
+      "next_position": 512,
+      "layer0_eviction_checked": false
+    },
+    {
+      "step": 513,
+      "valid_length": 256,
+      "next_write_slot": 1,
+      "next_position": 513,
+      "layer0_eviction_checked": true
+    }
+  ],
+  "cache_storage": {
+    "kv_elements": 327680,
+    "kv_bytes": 1310720,
+    "metadata_elements": 3,
+    "metadata_bytes": 24,
+    "elements": 327683,
+    "bytes": 1310744
+  },
+  "mixed_reset": {
+    "metadata": {
+      "valid_length": [
+        1,
+        9
+      ],
+      "write_position": [
+        1,
+        9
+      ],
+      "next_position": [
+        1,
+        9
+      ]
+    },
+    "fresh_slot": {
+      "ref_buttons": 0,
+      "candidate_buttons": 0,
+      "ref_stick": 0,
+      "candidate_stick": 0,
+      "buttons_max_abs": 7.62939453125e-06,
+      "stick_max_abs": 3.814697265625e-06,
+      "stick_condition_matches": true,
+      "packed_controller_matches": true,
+      "pass": true
+    },
+    "continuing_slot": {
+      "ref_buttons": 0,
+      "candidate_buttons": 0,
+      "ref_stick": 0,
+      "candidate_stick": 0,
+      "buttons_max_abs": 3.814697265625e-06,
+      "stick_max_abs": 3.814697265625e-06,
+      "stick_condition_matches": true,
+      "packed_controller_matches": true,
+      "pass": true
+    }
+  }
+}

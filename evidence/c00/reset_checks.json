@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "cached_native",
+    "fresh": {
+      "buttons_max_abs": 7.62939453125e-06,
+      "stick_max_abs": 5.7220458984375e-06,
+      "buttons_match": true,
+      "stick_match": true,
+      "packed_match": true,
+      "pass": true
+    },
+    "continuing": {
+      "buttons_max_abs": 7.62939453125e-06,
+      "stick_max_abs": 7.62939453125e-06,
+      "buttons_match": true,
+      "stick_match": true,
+      "packed_match": true,
+      "pass": true
+    },
+    "pass": true
+  },
+  {
+    "variant": "cached_gather",
+    "fresh": {
+      "buttons_max_abs": 7.62939453125e-06,
+      "stick_max_abs": 5.7220458984375e-06,
+      "buttons_match": true,
+      "stick_match": true,
+      "packed_match": true,
+      "pass": true
+    },
+    "continuing": {
+      "buttons_max_abs": 7.62939453125e-06,
+      "stick_max_abs": 7.62939453125e-06,
+      "buttons_match": true,
+      "stick_match": true,
+      "packed_match": true,
+      "pass": true
+    },
+    "pass": true
+  }
+]

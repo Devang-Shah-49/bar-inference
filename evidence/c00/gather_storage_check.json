@@ -1,0 +1,14 @@
+{
+  "layers": 5,
+  "lane_lengths": [
+    0,
+    1,
+    8,
+    32,
+    128,
+    255,
+    256,
+    256
+  ],
+  "exact_storage_match": true
+}

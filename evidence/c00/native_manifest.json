@@ -1,0 +1,103 @@
+{
+  "harness": "faynt-c00-kaggle-v1",
+  "harness_commit": null,
+  "run_id": "20261120T012925_061696Z",
+  "started_utc": "2026-11-20T01:29:25.061696+00:00",
+  "device": "cuda:0",
+  "hardware": "Tesla T4",
+  "visible_cuda_devices": 2,
+  "cuda_capability": [
+    7,
+    5
+  ],
+  "nvidia_driver": "580.178.04",
+  "torch": "2.11.0+cu130",
+  "torch_cuda_build": "13.0",
+  "torch_cpu_threads": 2,
+  "float32_matmul_precision": "highest",
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "transformers": "4.57.6",
+    "safetensors": "0.8.0",
+    "PyYAML": "6.0.3",
+    "melee": "0.47.3",
+    "py-ubjson": "0.16.1",
+    "numpy": "2.1.3",
+    "huggingface-hub": "0.36.2",
+    "pyenet-vladfi": "1.3.20"
+  },
+  "ubjson_native_extension": false,
+  "model_id": "frisson-labs/Faynt-10M-Expert",
+  "model_revision": "2314a8c675503f8325653b6dc407b8d4ef6d62c4",
+  "model_files_sha256": {
+    "config.json": "90803e638eed0615487caead9c10c47547b6176f86d48b6faec2e2899c25d5ea",
+    "configuration_faynt.py": "4c8c7132a216d08ab6ecead6a9bdca54c81207e6081186a1ff5cac8f25da6631",
+    "controller_codec.py": "4a51a6eb2bd1da48a1a7c852194d914ab6e5072b7d353096f351e89b24252286",
+    "faynt_native.py": "92038859a67f7db5853eb43b75c4cb0900cd0d8c0fb5a75b7b77641ad748e77d",
+    "modeling_faynt.py": "c1bb3134c740c602a85a1200333763f0c920c9bf89a252dd494cb639e08ec297",
+    "tensor_batch.py": "07c39e9e5d5152b9d8d73aa74edf77c690db53f45b6ec03c6d4e64c80f4814ed",
+    "model.safetensors": "f56d7055cdcc9e2a4187f2ed9475d89fc51ec2c61ccbb7ae98f68ed9361d27b0"
+  },
+  "precision": "FP32 weights, compute, and cache",
+  "seed": 2026,
+  "batch_size": 1,
+  "repeats": 3,
+  "native_measured_frames_per_repeat": 768,
+  "comparison_clip_start_frames": [
+    64,
+    640
+  ],
+  "logit_tolerance": {
+    "atol": 0.0005,
+    "rtol": 0.0001
+  },
+  "timing_requested": true,
+  "model_load_and_place_ms": 17050.348532999975,
+  "cache_capacity_frames": 256,
+  "checkpoint_step": 195248,
+  "parameters": 10163629,
+  "replay": {
+    "file": "itemExport.slp",
+    "source": "https://raw.githubusercontent.com/project-slippi/slippi-js/ff815345e641836a331191320c0f6eae21542a5f/slp/itemExport.slp",
+    "source_revision": "ff815345e641836a331191320c0f6eae21542a5f",
+    "sha256": "db92955b1155f17420d46c71494709ee8a5e475d6a1eb3d28671cc0a3f2eedfa",
+    "slippi_version": "3.7.0",
+    "verified_contiguous_replay_frames": [
+      -123,
+      1867
+    ],
+    "used_playable_frames": [
+      0,
+      1023
+    ],
+    "controlled_port": 1,
+    "opponent_port": 2,
+    "fighters": [
+      "FALCO",
+      "SAMUS"
+    ],
+    "stage": "BATTLEFIELD",
+    "distinct_p0_action_states": 25,
+    "max_active_projectiles": 3,
+    "parse_and_field_conversion_ms": 340.87239900003397
+  },
+  "parity": {
+    "checked_pairs": 512,
+    "stock_forward_spot_checks": 10,
+    "failures": 0,
+    "passed": true
+  },
+  "native_timing_rows": 2304,
+  "comparison_timing_rows": 3072,
+  "native_timing": "host wall time with stage fences; continuous unpaced FP32 native sampling",
+  "comparison_timing": "host wall time to device-ready greedy controller; device-resident growing prefixes 1\u2013256",
+  "serial_rate_definition": "one decision per timed B=1 call, divided by mean call duration",
+  "batch8": {
+    "parity_passed": true,
+    "timing_rows": 3072,
+    "batch_size": 8,
+    "batch_contents": "Eight copies of each recorded history",
+    "timing_boundary": "Device-resident input to completed packed controller, per batch"
+  }
+}
