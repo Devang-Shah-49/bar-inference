@@ -241,11 +241,10 @@ Native cached serving matched **1,818/1,818 decisions**; streaming vLLM matched 
 - [ ] No, we did not use any AI tool.
 - [x] Yes, as described below.
 
-**Pending:** the team must complete the disclosure before submission and include the same table in the report appendix.
-
 | Tool | What we used it for | Files or sections affected | How we checked the result |
 | --- | --- | --- | --- |
-| | | | |
+| Claude Code | Debugging and optimising harness scripts, environment setup error fixing, running small diagnostic checks, and formatting slide and report text. | Source scripts, documentation | Reviewed generated code thoroughly, checked outputs against logged experiment metrics, and reviewed slide and report formatting. |
+| OpenAI Codex | Copyediting, tightening prose, and adjusting LaTeX layout, figures, and table formatting on our initial self-drafted notes. | Documentation, Final report | Checked every edit against our draft and raw result tables to ensure no numbers, interpretations, or conclusions were altered. |
 
 ## 10. License and Citation
 
