@@ -1,0 +1,16 @@
+{
+  "mode": "native_eager",
+  "model": "trained_h8",
+  "history": 8,
+  "replay": "4693b26ab0bf32c982b0cb1598f8aaa6",
+  "map": "Pinewood_Derby_V1",
+  "phase": "middle",
+  "device": "cuda:0",
+  "repeat": 2,
+  "model_load_ms": 295.982209,
+  "prefill_ms": 2325.578136,
+  "persistent_kv_mib": 0.00537109375,
+  "sampled_host_peak_mib": 1308.61328125,
+  "peak_allocated_mib": 10.79150390625,
+  "peak_reserved_mib": 24.0
+}

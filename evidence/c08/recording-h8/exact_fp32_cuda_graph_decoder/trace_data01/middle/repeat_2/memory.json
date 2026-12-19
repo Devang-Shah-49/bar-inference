@@ -1,0 +1,39 @@
+{
+  "mode": "cuda_graph_decoder",
+  "model": "trained_h8",
+  "history": 8,
+  "replay": "d2b6b16a453a0b1db4c263d5aa0bc683",
+  "map": "Great Divide V1",
+  "phase": "middle",
+  "device": "cuda:0",
+  "repeat": 2,
+  "model_load_ms": 296.728863,
+  "prefill_ms": 1850.293963,
+  "persistent_kv_mib": 0.00439453125,
+  "sampled_host_peak_mib": 1291.76171875,
+  "peak_allocated_mib": 48.1669921875,
+  "peak_reserved_mib": 118.0,
+  "decoder_calls": 354,
+  "decoder_fallbacks": 0,
+  "actual_unit_slots": 16964,
+  "executed_unit_slots": 24512,
+  "shape_startups": [
+    {
+      "bucket": 32,
+      "startup_ms": 93.82856599995648
+    },
+    {
+      "bucket": 64,
+      "startup_ms": 7.447923000199808
+    },
+    {
+      "bucket": 128,
+      "startup_ms": 8.049899000070582
+    }
+  ],
+  "shape_calls": {
+    "32": 54,
+    "64": 244,
+    "128": 56
+  }
+}

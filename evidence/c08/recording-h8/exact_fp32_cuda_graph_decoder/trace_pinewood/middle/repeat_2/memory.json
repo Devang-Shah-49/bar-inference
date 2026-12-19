@@ -1,0 +1,34 @@
+{
+  "mode": "cuda_graph_decoder",
+  "model": "trained_h8",
+  "history": 8,
+  "replay": "4693b26ab0bf32c982b0cb1598f8aaa6",
+  "map": "Pinewood_Derby_V1",
+  "phase": "middle",
+  "device": "cuda:0",
+  "repeat": 2,
+  "model_load_ms": 295.028119,
+  "prefill_ms": 2055.88395,
+  "persistent_kv_mib": 0.00537109375,
+  "sampled_host_peak_mib": 1332.81640625,
+  "peak_allocated_mib": 38.8544921875,
+  "peak_reserved_mib": 94.0,
+  "decoder_calls": 354,
+  "decoder_fallbacks": 0,
+  "actual_unit_slots": 24913,
+  "executed_unit_slots": 40640,
+  "shape_startups": [
+    {
+      "bucket": 64,
+      "startup_ms": 92.29953599970031
+    },
+    {
+      "bucket": 128,
+      "startup_ms": 8.267249000255106
+    }
+  ],
+  "shape_calls": {
+    "64": 73,
+    "128": 281
+  }
+}
