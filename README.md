@@ -23,7 +23,7 @@
 Drafts for each member to review before submission.
 
 - **Devang Shah:** I built the native Faynt benchmark and the BAR inference harness which includes the CPU/T4 history sweep (`scripts/c00`, `scripts/c01`, `evidence/c00`, `docs/c00`, `docs/c01`, `evidence/c01`). Using perfetto, I profiled one decision trace to diagnose bottlenecks. Then implemented KV-cache slicing, tensor decoding and bucketed CUDA graphs (`scripts/c04`, `evidence/c04`, `docs/c04`) to optimize latency by ~17%. I further optimzed under the quantization ticket (`scripts/c07`, `evidence/c07`, `docs/c07`). There I compared FP32, FP16 and INT8 across eager and graph execution along with correctness validation. The selected FP32 graph path reduced H=8 mean latency by ~18.3% in comparison to its matched eager baseline. I also documented the results and reproduction steps, organized the supporting evidence and built the public Weights & Biases experiment tracking dashboard.
-- **Hasan Berk Zengin:** 
+- **Hasan Berk Zengin:** I built the decision parity checks (scripts/c02, evidence/c02, docs/c02), which confirm that the served model makes the same decisions as the original model. All 1,818 decisions matched on CPU and T4, and the checks caught all five servers we broke on purpose. I then completed the concurrent serving study (scripts/c06, evidence/c06, docs/c06), including a server with dynamic batching. Within the 100 ms deadline, this raised capacity from 8 to 16 for synchronized games and from 8 to 64 for staggered games. I also documented the results and reproduction steps, and contributed to several parts of the paper including but not limited to Literature Review, Discussion and Conclusion.
 - **Jeeho Shin:** 
 - **Keir Dorchen:** 
 
