@@ -1,77 +1,266 @@
-# hpml
+# HPML Final Project: Real-Time Inference for BAR Policies
 
-## What we are trying to learn
+> **Course:** COMS 6998 High Performance Machine Learning, Columbia University
+>
+> **Semester:** Fall 2026
+>
+> **Instructor:** Dr. Kaoutar El Maghraoui
+>
+> **Mentor:** Ali Janati Idrissi
 
-How much history does a real-time BAR policy need, and what does that history cost us in data processing, training and inference?
+## Team Information
 
-We will build an imitation-learning policy from recorded Beyond All Reason matches. A useful result is a reproducible account of where longer history improves decisions, how much compute and memory it needs, and whether the resulting policy can issue useful orders on time. The first learned policy can be small. We need to understand its observations, targets and behavior well enough to trust the comparisons that follow.
+- **Team ID:** 26
+- **Project:** Janati_3, Team C: Inference and serving for BAR Policies 
+- **Members:**
+  - Devang Shah (dvs2130, GitHub: [@Devang-Shah-49](https://github.com/Devang-Shah-49)): baselines, profiling, execution optimization, quantization and experiment tracking.
+  - Hasan Berk Zengin (hbz2106, GitHub: [@hbzengin](https://github.com/hbzengin)): decision parity, concurrent serving and dynamic batching.
+  - Jeeho Shin (js7145, GitHub: [@JHshin6688](https://github.com/JHshin6688)): vLLM adapter, streaming inference and backend comparisons.
+  - Keir Dorchen (kd2878, GitHub: [@kdorch11](https://github.com/kdorch11)): cache study, candidate packaging and replay verification.
 
-Faynt provides a useful example of the whole research process: constructing a replay dataset, defining the state and action representation, comparing training choices, measuring the complete inference path, and evaluating behavior. Eric Gu's HAL gives us another implementation and a set of focused experiments to read. We will adapt their methods to BAR's changing unit population, partial visibility and event-driven commands.
+### Contribution Statements
 
-## How the teams fit together
+Drafts for each member to review before submission.
 
-- **Team A, data:** scale the usable corpus, make state extraction comprehensive, and measure quality and alignment. Build the shared loader and document the information each player can see.
-- **Team B, model and training:** choose a representation and action decoder, establish a small baseline, and study context, training cost and quality.
-- **Team C, inference:** measure the full decision path, compare PyTorch execution choices, investigate vLLM, and find a useful operating point for latency and concurrent games.
-- **Team D, evaluation:** connect the policy to the engine, test order semantics, and run repeatable games that show how prediction quality and runtime behavior affect play.
+- **Devang Shah:** I built the native Faynt benchmark and the BAR inference harness which includes the CPU/T4 history sweep (`scripts/c00`, `scripts/c01`, `evidence/c00`, `docs/c00`, `docs/c01`, `evidence/c01`). Using perfetto, I profiled one decision trace to diagnose bottlenecks. Then implemented KV-cache slicing, tensor decoding and bucketed CUDA graphs (`scripts/c04`, `evidence/c04`, `docs/c04`) to optimize latency by ~17%. I further optimzed under the quantization ticket (`scripts/c07`, `evidence/c07`, `docs/c07`). There I compared FP32, FP16 and INT8 across eager and graph execution along with correctness validation. The selected FP32 graph path reduced H=8 mean latency by ~18.3% in comparison to its matched eager baseline. I also documented the results and reproduction steps, organized the supporting evidence and built the public Weights & Biases experiment tracking dashboard.
+- **Hasan Berk Zengin:** 
+- **Jeeho Shin:** 
+- **Keir Dorchen:** 
 
-All four groups have started. Everyone should be able to follow one example from the original replay packet to the order submitted to the engine. Begin with SHARED-01 and a small demonstration from your own part of that path.
+## Submission Links
 
-## The first version we should build
+| Item | Link |
+| --- | --- |
+| GitHub branch | [team-c/consolidated](https://github.com/Na00s/hpml/tree/team-c/consolidated) |
+| Public experiment dashboard | [BAR Inference Experiments](https://forge.coreweave.com/wandb/devang16-cu/bar-policy-inference?nw=72f4f149e2z) |
+| Final report | `deliverables/Team26_HPML_Final_Report.pdf` |
+| Final presentation | `deliverables/Team26_HPML_Final_Presentation.pptx` |
 
-Start with one validated complete match and a representative 20-match release. Make a one-snapshot model learn a small set of decisions, then establish held-out baseline results. Team C can begin immediately with released action policies in C00, then use random weights for the first BAR architecture while Team D builds the control loop with a scripted policy.
+The report and presentation in `deliverables/` are the same files uploaded to CourseWorks.
 
-Use a compact state encoder, preserve the current-unit mapping for recipient and target heads, and write down the action factorization. Expand to H=1/8/32/128 once the baseline and timing are understood. Keep observation rate, policy decision rate and the allowed response time separate. Two policy decisions per second is an initial experiment. Raw states remain at 30 Hz and command timestamps remain event-driven.
+## 1. Problem Statement
 
-Scale the data toward 1,000 validated games and repeat the most informative model comparisons. Profile before choosing an optimization. Bring measured runs, traces and examples to the discussion, including the cases where a change does little or makes the system worse.
+We optimize **inference** for a Beyond All Reason game policy on one NVIDIA T4. The server must turn game observations into commands within **100 ms**, even when several games share the GPU. Repeated CPU/GPU synchronization and small kernel launches slow individual decisions, while queueing limits concurrent games. We target lower decision latency and higher serving capacity without changing the policy's outputs.
 
-## What we will borrow from Faynt and HAL
+## 2. Model and Setup
 
-Use whole-match splits, fixed validation examples, explicit counts of unique data and processed targets, and a record of sampler state. Make model shapes and action-head conditioning visible. Compare learning choices under matched exposure and measured compute budgets. Preserve optimizer and scheduler state when continuing runs.
+- **Model:** Frozen [B04 temporal policy](https://github.com/Na00s/hpml/blob/1cca97da573ca25f4579d8147f0a4d547f1fbadf/docs/b04/README.md#what-runs), 394,341 parameters. Two history layers, width 64, four query heads and two KV heads, followed by a conditional action decoder. Trained H=1/H=8 checkpoints, with a 128-unit cap.
+- **Framework:** Python 3.13.16, PyTorch 2.11.0+cu129 and TorchAO 0.18.0 for the main precision study. vLLM 0.34.0 uses a separate PyTorch 2.14.0+cu130 environment and its own native reference. The cache and fresh replay studies use PyTorch 2.11.0+cu130.
+- **Dataset:** Recorded observations and commands from Great Divide V1 and Pinewood Derby. Timing covers early, middle and late windows. Quality checks use 203 recorded validation orders per checkpoint and reset/eviction cases. [Input preparation](docs/c01/reproduce.md#setup-and-inputs) gives the pinned sources. External data retains its original terms; see [NOTICE.md](NOTICE.md).
+- **Changes from the upstream implementation:** Added measurement and parity harnesses, contiguous KV views, tensor decoding, bucketed decoder CUDA graphs, a vLLM adapter, batching and precision comparisons. Model training recipes come from [Team B](https://github.com/Na00s/hpml/blob/1cca97da573ca25f4579d8147f0a4d547f1fbadf/docs/b04/README.md#what-runs).
+- **Hardware:** One NVIDIA Tesla T4, 16 GB, Linux, one PyTorch CPU thread. The native precision study uses CUDA runtime 12.9 and driver 580.178.04. The capacity study ran on a Colab host with two vCPUs. C02 parity checks used four PyTorch CPU threads.
+- **Run configuration:** FP32, TF32 off, greedy decoding, batch one for execution measurements. Serving offers one decision every 500 ms per game. H counts observation steps containing observation and command tokens.
 
-For inference, measure input preparation, transfers, queueing, model execution, decoding and order submission. Check logits, distributions and decoded actions when changing the implementation. A cached policy may retain information beyond a freshly rebuilt rolling window. Describe the actual computation and evaluate its quality when the context changes.
+## 3. Baseline, Bottleneck and Optimizations
 
-The reading list distinguishes HAL's revision cited by Faynt from its later work. Its pinned O48 scaling document is a proposed study marked canceled before launch. Treat it as protocol reading. Results from Melee need their own BAR experiment before they support a claim about this project.
+- **Baseline:** Native FP32 eager PyTorch with the original cached history and decoder. H=8 mean decision latency was **7.92 ms**, with **19.23 ms p99**, in the paired precision study.
+- **Bottleneck:** Repeated host reads and many small GPU launches. Across four matched late-game decisions, scalar reads fell from **20 to 0** and stream synchronizations from **137 to 71** with the graph path. [Profiler counts](evidence/c07/profile_counts.csv).
 
-## Existing policies the inference team can use now
+**Scalar-read detail (C04):** native decoder reads line up with device-to-host copies and stream waits.
 
-Start with Faynt 10M and its public Transformers example, then measure a short recorded-state trace. HAL's public 247M checkpoint offers a larger game-policy comparison and a maintained offline replay benchmark. SmolVLA provides a compact robotics policy with recorded LIBERO inputs. OpenVLA 7B is a larger action-token model listed in the current vLLM supported-model documentation.
+![Perfetto zoom showing scalar reads, device-to-host copies and stream waits](evidence/c04/perfetto_scalar_reads.png)
 
-Choose one checkpoint for the first native inference measurement. Add a second architecture when the input path and available GPU are understood. C00 links code, weights and sample-data sources. Keep each policy's original observation and action representation, and report backend comparisons within the same checkpoint and workload. Once Team B has a BAR policy, use the same measurement conventions for it.
+**Decoder comparison (C04):** traces aligned at decoder start. The profiled CPU decoder span falls from **3.129 to 1.001 ms**.
 
-## Where vLLM fits
+![Perfetto comparison of eager and CUDA-graph decoder CPU and GPU tracks](evidence/c04/perfetto_decoder_comparison.png)
 
-Begin with a short compatibility study for the chosen architecture. State features, unit pointers and conditional action heads need an explicit adapter. A registered model or token/embedding path should preserve the selected policy and its action semantics. Compare the smallest working path with eager PyTorch using the same checkpoint and inputs.
+| Hypothesis | Optimization | Predicted effect | Measured effect | Source |
+| --- | --- | --- | --- | --- |
+| Cached serving must keep the training computation | Full-pass fixtures, reset checks and broken-path controls | Catch output and per-game state errors | Decisions matched; deliberately broken paths were detected | [Parity checks](docs/c02/results.md) |
+| BAR's window counts timesteps, not tokens | vLLM embedding adapter and timestep-aware mask | Preserve attention and action behavior | Greedy and same-seed sampled orders matched | [vLLM adapter](docs/c03/results.md) |
+| Eviction can leave older information in cached keys | Compare streaming, masked full pass and rolling recomputation | Identify equivalent cache paths | Streaming matched the full pass; strict rolling recomputation differed after eviction | [Cache study](docs/c05/results.md) |
+| Host reads and small launches add delay | KV views, tensor decoding and bucketed CUDA graphs | Less indexing, fewer waits and launches | Lower latency in both paired studies | [Execution](docs/c04/results.md), [precision](docs/c07/results.md) |
+| Several small requests can share GPU work | Dynamic batching with a 10 ms wait limit | More games meet the deadline | Higher synchronized and staggered capacity | [Serving study](docs/c06/results.md) |
+| Lower precision may reduce memory and compute cost | FP16 autocast and INT8 PTQ | Smaller state or lower latency | Storage savings, but no latency win over FP32 graphs | [Precision study](docs/c07/results.md) |
+| The selected path should retain its gain in a fresh run | Recording-executor replay and saved-order checks | Confirm speed and exact actions before packaging | Faster responses with identical orders | [Replay verification](docs/c08/results.md) |
 
-If that path is sound and the implementation effort fits the course, include vLLM in the cache, graph, batching and concurrency studies. Measure the full decision latency and valid orders arriving within the deadline. Record startup cost, memory, the actual prefix reuse, and any representation changes. A precise explanation of an incompatible operation is also a useful result of the feasibility study.
+## 4. Results Summary
 
-## Working on an issue
+Each study keeps its own baseline, inputs and environment.
 
-Pick one accountable owner and name the teammate reviewing the result. The issue should tell you what question to answer, how to start, which comparisons matter and what evidence to bring back. Large tickets can be split into student-sized subtasks once the first implementation is understood.
+**Decision latency and memory (C04/C07).** The values below use the paired H=8 precision study.
 
-Use Backlog, Ready, In progress, In review and Done. Use Blocked when a named missing input prevents the next step, and record what would unblock it. Keep the four extension studies Parked until the core comparison and resource plan justify them. Team D is part of the main project.
+**Mean** averages all calls and is affected by slow calls. **p50** is the median: 50% of calls finish within that time.
 
-At the weekly meeting, show one result or inspectable example, explain what it changes in your understanding, and choose the next experiment. Close an issue when its stated question has a documented answer and another student can reproduce the key result. A measured negative or inconclusive result can be useful if its limits are explained.
+| Metric | Baseline | Optimized | Change | Source (run or file) |
+| --- | ---: | ---: | ---: | --- |
+| Mean decision latency | 7.92 ms | 6.48 ms | 18.3% lower | [Latency CSV](evidence/c07/latency_summary.csv) |
+| Latency (p50) | 7.35 ms | 6.02 ms | 18.1% lower | [Latency CSV](evidence/c07/latency_summary.csv) |
+| Latency (p99) | 19.23 ms | 16.86 ms | 12.3% lower | [Latency CSV](evidence/c07/latency_summary.csv) |
+| Peak allocated GPU memory | 10.86 MiB | 65.70 MiB | 54.84 MiB more | [Memory CSV](evidence/c07/memory_peaks.csv) |
 
-## Experiment records and data
+**Serving capacity (C06).** H=8, serial eager versus dynamic batching with a 10 ms wait limit.
 
-Record code commit, data and split versions, architecture, action vocabulary, seed, hardware, precision, batch, context, cadence, schedule and checkpoint. Keep large data, checkpoints and traces in agreed storage and link their manifests. Keep privileged engine audit state separate from player observations. Check that every training input precedes its target.
+| Metric | Baseline | Optimized | Change | Source (run or file) |
+| --- | ---: | ---: | ---: | --- |
+| Synchronized capacity, 100 ms deadline | 8 games | 16 games | 2x | [Capacity CSV](evidence/c06/recommendation.csv) |
+| Staggered capacity, 100 ms deadline | 8 games | 64 games | 8x | [Capacity CSV](evidence/c06/recommendation.csv) |
 
-The repository starts from bar-replay-tools at e8b43083e90ba978c1ae11e62f1183451eb506dd. Its current measured proof covers a short paired extraction, with full replay command decoding documented separately. Treat full-match validation, model training and evaluation as work requiring new evidence.
+Capacity compares serial eager with dynamic batching. A passing count has at most 1% pooled deadline misses, at most 3% in each repeat, and identical delivered decisions. Counts were tested in powers of two. Graphs and dynamic batching were measured separately.
 
-## Scope and schedule
+**Backend correctness, cache cost and replay verification (C02/C03/C05/C08).**
 
-The main study covers data, a small baseline, context and representation comparisons, training performance, inference performance and closed-loop evaluation. Model-size scaling, demonstration selection, distillation and action chunks are extensions. The default optimizer can be AdamW; Muon is a bounded comparison once the baseline is stable. Choose feasible backends and precisions based on available hardware.
+| Study | Main result | Source |
+| --- | --- | --- |
+| Native serving parity (C02) | 1,818 decisions matched across CPU/T4 and three weight sets. Max logit difference 4.8e-6, below the 1e-4 tolerance. | [Parity CSV](evidence/c02/parity_summary.csv), [negative controls](evidence/c02/controls.csv) |
+| vLLM streaming adapter (C03) | 909 decisions matched, with max logit difference 5.2e-6. Warmed in-process latency was 19.07 ms versus 11.11 ms for native eager in that study. | [Parity CSV](evidence/c03/c02_vllm_stream/parity_summary.csv), [latency results](docs/c03/results.md) |
+| History cost at H=8 (C05) | Stream: 3.53 ms/token and 24.0 KiB peak extra allocation. Rolling recompute: 2.87 ms/token and 62.5 KiB. Their older context differs after eviction. | [Cache sweep](evidence/c05/sweep.csv), [semantics](docs/c05/results.md) |
+| Fresh recording replay (C08) | Mean response 8.73 to 7.25 ms; p99 19.96 to 17.43 ms. All 2,160 paired orders matched, including warm-up. | [Timings](evidence/c08/recording-h8/candidate_summary.csv), [order checks](evidence/c08/recording-h8/action_agreement.csv) |
 
-Kickoff was October 19-25. The dates below schedule the work remaining from October 29 through the final deadline on December 23, 2026. Start dates are planned work windows; the board should record actual progress as the teams report it. Finish the main experiments by December 11, the live comparisons and report draft by December 18, and use the remaining days for reproduction, corrections and the final handoff.
+C05 times the history path only. C08 includes queue wait and uses its own PyTorch build. 
 
-| Check-in | What we should have |
-|---|---|
-| Nov 13 | Validate the first 20-match release, agree schema v1, demonstrate the H=1 baseline, and run the scripted engine loop. Team C brings measurements from a released policy. |
-| Nov 20 | Check the loader, history semantics, checkpoint resume, command decoder and serving parity together. Complete the first vLLM compatibility result. |
-| Dec 4 | Release the measured corpus and finish the main history comparison. Choose one focused representation comparison and retain the runs and raw measurements. |
-| Dec 11 | Finish the main experiment matrix, training profiles, serving capacity and precision comparisons. Admit extensions only when their prerequisites and compute leave room for this deadline. |
-| Dec 18 | Complete matched live evaluation, inspect failures and reproduce the headline results. Bring a complete report draft and traceable figures. |
-| Dec 23 | Submit the final report, code, experiment manifests and instructions for reproducing the main findings. Use the last days for corrections and packaging. |
+**Measurement method:** Execution uses 20 warm-ups & 100 measured calls per recording/phase/path, repeated in 3 fresh processes. Each complete cell pools 1800 measured calls. Synchronized host timing includes preprocessing, transfers, model work, decoding and local JSON output. Profiles run separately. Serving uses four warm-up and 40 measured ticks, with 3 repeats and queue-inclusive response times. Study documents record the cold-cache and vLLM exceptions.
 
-Each issue has a planned start, a concrete checkpoint and a due date. Early fixtures and the 20-match release let other teams start before the larger study finishes. Use November 23-27 for consolidation and limited reruns, with the next main review on December 4. The four extension tickets remain Parked until their prerequisites and remaining time justify them.
+**Headline result:** *On one T4, FP32 decoder graphs cut H=8 mean decision latency by 18.3%, and a separate dynamic-batching study raised staggered capacity from 8 to 64 games with reference decisions preserved.*
+
+## 5. Repository Structure
+
+```text
+.
+├── README.md
+├── LICENSE
+├── requirements.txt          # Shared pinned native BAR environment
+├── NOTICE.md
+├── scripts/c00/ ... c08/    # Benchmark code and environment setup
+├── docs/c00/ ... c08/       # Results & reproduction documentation
+├── evidence/c00/ ... c08/   # Measured tables, figures and checks
+├── tests/                   # Shared model and backend checks
+├── lua/                     # Replay extraction tools
+└── examples/                # Replay and schema examples
+└── deliverables/            # final report PDF and presentation
+```
+
+C00 covers Faynt; C01 establishes the BAR baseline; C02 checks parity; C03 adds vLLM; C04 studies execution; C05 studies caches; C06 measures serving capacity; C07 compares precision; C08 verifies and packages candidates. Each study has its own results and reproduction document under `docs/`.
+
+## 6. How to Reproduce
+
+### 6.1 Environment
+
+```bash
+git clone --branch team-c/consolidated https://github.com/Na00s/hpml.git
+cd hpml
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+The root requirements combine the shared native BAR packages, CUDA pins and quantization dependency. Original study requirements remain unchanged. Faynt uses its [separate setup](docs/c00/faynt-reproduce.md).
+
+**Requirements:** Linux, Python 3.13, Git and an NVIDIA GPU with a compatible CUDA driver. Reported main results use a T4 with 16 GB. Keep vLLM in a separate environment:
+
+```bash
+bash scripts/c04/setup.sh vllm tmp/vllm-env
+```
+
+### 6.2 Data
+
+```bash
+python scripts/c01/prepare_inputs.py --output-dir tmp/c01-inputs
+```
+
+The script retrieves pinned source/data revisions and reconstructs seed-0 checkpoints on CPU using the published training commands. It creates both traces, validation orders, matching model code and H=1/H=8 weights. No existing local ZIP is needed. Allow 6 GB for preparation, plus the environment. Reconstructed weights can vary slightly across platforms. [Input details](docs/c01/reproduce.md#setup-and-inputs), [data attribution](NOTICE.md).
+
+### 6.3 Baseline and Optimized Runs
+
+```bash
+python scripts/c04/run_study.py \
+  --inputs tmp/c01-inputs --output-dir tmp/reproduce-execution \
+  --study baseline --configs trained_h8 \
+  --modes native_eager cuda_graph_decoder
+```
+
+Run the separate capacity study, about 2.5 hours on T4:
+
+```bash
+python scripts/c06/run_capacity.py \
+  --inputs tmp/c01-inputs --output-dir tmp/reproduce-capacity
+```
+
+Additional runs: [vLLM adapter and latency](docs/c03/reproduce.md), [cache semantics and cost](docs/c05/reproduce.md), and [replay verification and candidate packages](docs/c08/reproduce.md).
+
+### 6.4 Evaluation
+
+```bash
+python scripts/c02/check_parity.py \
+  --inputs tmp/c01-inputs --devices cpu cuda:0 --output-dir tmp/reproduce-parity
+```
+
+This compares the training-pass and served paths, including resets and eviction. The fresh replay comparison has separate [commands and environment](docs/c08/reproduce.md).
+
+### 6.5 Profiling
+
+```bash
+for backend in eager graph; do
+  python scripts/c07/case.py profile \
+    --inputs tmp/c01-inputs --output "tmp/reproduce-profile-$backend" \
+    --history 8 --mode fp32 --backend "$backend" \
+    --trace trace_data01.json --phase late
+done
+```
+
+Open the saved trace JSON in [Perfetto](https://ui.perfetto.dev/). Use unprofiled timing runs for the latency results.
+
+### 6.6 Quickstart: Headline Result
+
+After environment and input preparation, run the paired precision study:
+
+```bash
+python scripts/c07/study.py --inputs tmp/c01-inputs --output tmp/reproduce-precision
+```
+
+The measured full study took **2.30 hours on T4**, excluding setup and input preparation. It covers H=1/H=8, eager/graphs and seven precision recipes. It saves timings, actions, memory, profiles, summaries and a ZIP. The two unsupported dynamic-INT8 capture attempts remain recorded failures. Reproduce capacity separately with Section 6.3.
+
+**Checkpoints:** reconstructed by Section 6.2 from the [published B04 commands](https://github.com/Na00s/hpml/blob/1cca97da573ca25f4579d8147f0a4d547f1fbadf/docs/b04/README.md#what-runs).
+
+## 7. Experiment Tracking
+
+- **Dashboard:** [BAR Inference Experiments](https://forge.coreweave.com/wandb/devang16-cu/bar-policy-inference).
+- **Platform:** Weights & Biases.
+- **Run tags:** `Baseline`, `Candidate`, `Ours` and `Failed`. Runs keep their measured settings, saved outputs and available logs.
+- **Saved view:** [Baseline and optimized comparisons](https://forge.coreweave.com/wandb/devang16-cu/bar-policy-inference?nw=72f4f149e2z). The left sidebar separates baseline, execution, precision, serving,  validation, and replay verification.
+
+## 8. Correctness, Trade-offs and Observations
+
+**Correctness or quality check:** each runtime is compared with its reference using the same weights, observations and feedback. The native/vLLM parity suite uses `atol=rtol=1e-4` for logits and a maximum KL divergence of `1e-6`. Unit mappings and masks must match exactly. Sampled checks use the same random numbers. [Check criteria](scripts/c02/tolerances.json).
+
+Native cached serving matched **1,818/1,818 decisions**; streaming vLLM matched **909/909**. Checks cover reset, eviction, retries and separate game histories. All **306,401 delivered native serving decisions** matched each game served alone. The fresh graph/eager replay matched **2,160/2,160 orders**, including warm-up. [Native parity](evidence/c02/parity_summary.csv), [vLLM parity](evidence/c03/c02_vllm_stream/parity_summary.csv), [serving](docs/c06/results.md), [replay](evidence/c08/recording-h8/action_agreement.csv).
+
+- **vLLM adapter:** preserved the timestep window and conditional action heads. The warmed in-process path averaged 19.07 ms per decision, versus 11.11 ms for native eager in that study. [Backend results](docs/c03/results.md).
+- **Graphs:** combined KV views, tensor decoding and bucketed decoder capture. Encoder/history updates ran in eager mode. Mean decision latency fell by 18.3%, and peak allocation increased from 10.86 to 65.70 MiB.
+- **Dynamic batching:** the 10 ms wait setting served 16 synchronized or 64 staggered games within the acceptance rule. CPU input preparation became the largest stage at high synchronized load. [Serving results](docs/c06/results.md).
+- **Precision:** weight-only INT8 reduced serialized state by 58.5%; its H=8 graph path was 24.1% slower than FP32 graphs. History-only INT8 matched 99.58% of FP32 sampled-feedback actions. All-layer dynamic INT8 failed graph capture. [Precision results](docs/c07/results.md).
+- **Cache behavior:** streaming matched the controlled masked full pass within 1.2e-6. Fresh rolling-window logits differed by up to 9.8e-3 after eviction. [Cache results](docs/c05/results.md).
+- **Replay verification:** C08 replayed recorded observations at one decision per 15 game frames and saved the output orders. Both eager and graph paths had zero 100 ms deadline misses across 1,800 measured calls each. [Replay results](docs/c08/results.md).
+
+![Latency across precision and execution paths](evidence/c07/quality_latency.png)
+
+![Serving capacity, repeat ranges and deadline](evidence/c06/capacity_curves.png)
+
+## 9. AI Use Disclosure
+
+**Did your team use any AI tool in this project?**
+
+- [ ] No, we did not use any AI tool.
+- [x] Yes, as described below.
+
+**Pending:** the team must complete the disclosure before submission and include the same table in the report appendix.
+
+| Tool | What we used it for | Files or sections affected | How we checked the result |
+| --- | --- | --- | --- |
+| | | | |
+
+## 10. License and Citation
+
+Released under the [MIT License](LICENSE). See [NOTICE.md](NOTICE.md) for upstream and data attribution. External data and dependencies retain their own licenses.
+
+```bibtex
+@misc{team262026hpml,
+  title  = {Real-Time Inference for BAR Policies},
+  author = {Shah, Devang and Zengin, Hasan Berk and Shin, Jeeho and Dorchen, Keir},
+  year   = {2026},
+  note   = {HPML Fall 2026 Final Project, Columbia University},
+  url    = {https://github.com/Na00s/hpml/tree/team-c/consolidated}
+}
+```
+
+**Contact:** [Open a GitHub issue](https://github.com/Na00s/hpml/issues).
