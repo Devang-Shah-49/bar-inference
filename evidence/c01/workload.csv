@@ -1,0 +1,601 @@
+replay,map,phase,source_frame,source_seconds,units_total,units_retained,own_retained,enemy_retained,requested_orders_previous_tick
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4050,135.0,17,17,17,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4065,135.5,17,17,17,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4080,136.0,17,17,17,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4095,136.5,17,17,17,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4110,137.0,17,17,17,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4125,137.5,18,18,18,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4140,138.0,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4155,138.5,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4170,139.0,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4185,139.5,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4200,140.0,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4215,140.5,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4230,141.0,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4245,141.5,18,18,18,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4260,142.0,18,18,18,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4275,142.5,18,18,18,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4290,143.0,19,19,19,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4305,143.5,20,20,20,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4320,144.0,20,20,20,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4335,144.5,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4350,145.0,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4365,145.5,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4380,146.0,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4395,146.5,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4410,147.0,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4425,147.5,20,20,20,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4440,148.0,21,21,21,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4455,148.5,21,21,21,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4470,149.0,21,21,21,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4485,149.5,21,21,21,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4500,150.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4515,150.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4530,151.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4545,151.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4560,152.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4575,152.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4590,153.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4605,153.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4620,154.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4635,154.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4650,155.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4665,155.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4680,156.0,22,22,22,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4695,156.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4710,157.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4725,157.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4740,158.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4755,158.5,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4770,159.0,22,22,22,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4785,159.5,23,23,23,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4800,160.0,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4815,160.5,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4830,161.0,23,23,23,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4845,161.5,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4860,162.0,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4875,162.5,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4890,163.0,23,23,23,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4905,163.5,24,24,24,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4920,164.0,24,24,24,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4935,164.5,24,24,24,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4950,165.0,24,24,24,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4965,165.5,24,24,24,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4980,166.0,25,25,25,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,4995,166.5,25,25,25,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5010,167.0,25,25,25,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5025,167.5,25,25,25,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5040,168.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5055,168.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5070,169.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5085,169.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5100,170.0,26,26,26,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5115,170.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5130,171.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5145,171.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5160,172.0,26,26,26,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5175,172.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5190,173.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5205,173.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5220,174.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5235,174.5,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5250,175.0,26,26,26,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5265,175.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5280,176.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5295,176.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5310,177.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5325,177.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5340,178.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5355,178.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5370,179.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5385,179.5,27,27,27,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5400,180.0,27,27,27,0,2
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5415,180.5,27,27,27,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5430,181.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5445,181.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5460,182.0,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5475,182.5,27,27,27,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5490,183.0,28,28,28,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5505,183.5,29,29,29,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5520,184.0,29,29,29,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,early,5535,184.5,29,29,29,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9000,300.0,60,60,51,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9015,300.5,60,60,51,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9030,301.0,60,60,51,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9045,301.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9060,302.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9075,302.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9090,303.0,61,61,52,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9105,303.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9120,304.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9135,304.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9150,305.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9165,305.5,61,61,52,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9180,306.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9195,306.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9210,307.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9225,307.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9240,308.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9255,308.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9270,309.0,61,61,52,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9285,309.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9300,310.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9315,310.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9330,311.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9345,311.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9360,312.0,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9375,312.5,61,61,52,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9390,313.0,62,62,53,9,6
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9405,313.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9420,314.0,63,63,54,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9435,314.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9450,315.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9465,315.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9480,316.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9495,316.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9510,317.0,63,63,54,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9525,317.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9540,318.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9555,318.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9570,319.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9585,319.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9600,320.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9615,320.5,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9630,321.0,63,63,54,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9645,321.5,64,64,55,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9660,322.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9675,322.5,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9690,323.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9705,323.5,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9720,324.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9735,324.5,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9750,325.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9765,325.5,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9780,326.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9795,326.5,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9810,327.0,65,65,56,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9825,327.5,66,66,57,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9840,328.0,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9855,328.5,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9870,329.0,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9885,329.5,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9900,330.0,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9915,330.5,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9930,331.0,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9945,331.5,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9960,332.0,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9975,332.5,66,66,57,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,9990,333.0,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10005,333.5,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10020,334.0,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10035,334.5,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10050,335.0,67,67,58,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10065,335.5,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10080,336.0,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10095,336.5,67,67,58,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10110,337.0,68,68,59,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10125,337.5,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10140,338.0,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10155,338.5,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10170,339.0,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10185,339.5,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10200,340.0,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10215,340.5,68,68,59,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10230,341.0,69,69,60,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10245,341.5,69,69,60,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10260,342.0,69,69,60,9,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10275,342.5,70,70,61,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10290,343.0,70,70,61,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10305,343.5,70,70,61,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10320,344.0,70,70,61,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10335,344.5,71,71,61,10,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10350,345.0,73,73,61,12,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10365,345.5,73,73,61,12,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10380,346.0,73,73,61,12,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10395,346.5,74,74,61,13,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10410,347.0,74,74,61,13,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10425,347.5,75,75,61,14,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10440,348.0,75,75,61,14,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10455,348.5,75,75,61,14,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10470,349.0,75,75,61,14,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,middle,10485,349.5,76,76,62,14,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18000,600.0,95,95,86,9,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18015,600.5,93,93,86,7,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18030,601.0,93,93,86,7,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18045,601.5,93,93,86,7,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18060,602.0,91,91,86,5,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18075,602.5,91,91,86,5,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18090,603.0,91,91,86,5,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18105,603.5,86,86,86,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18120,604.0,86,86,86,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18135,604.5,86,86,86,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18150,605.0,86,86,86,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18165,605.5,86,86,86,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18180,606.0,86,86,86,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18195,606.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18210,607.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18225,607.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18240,608.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18255,608.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18270,609.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18285,609.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18300,610.0,87,87,87,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18315,610.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18330,611.0,87,87,87,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18345,611.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18360,612.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18375,612.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18390,613.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18405,613.5,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18420,614.0,87,87,87,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18435,614.5,89,89,89,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18450,615.0,89,89,89,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18465,615.5,89,89,89,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18480,616.0,89,89,89,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18495,616.5,90,90,90,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18510,617.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18525,617.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18540,618.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18555,618.5,90,90,90,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18570,619.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18585,619.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18600,620.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18615,620.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18630,621.0,90,90,90,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18645,621.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18660,622.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18675,622.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18690,623.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18705,623.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18720,624.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18735,624.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18750,625.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18765,625.5,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18780,626.0,90,90,90,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18795,626.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18810,627.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18825,627.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18840,628.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18855,628.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18870,629.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18885,629.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18900,630.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18915,630.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18930,631.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18945,631.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18960,632.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18975,632.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,18990,633.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19005,633.5,91,91,91,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19020,634.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19035,634.5,91,91,91,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19050,635.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19065,635.5,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19080,636.0,91,91,91,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19095,636.5,92,92,92,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19110,637.0,92,92,92,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19125,637.5,92,92,92,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19140,638.0,92,92,92,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19155,638.5,92,92,92,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19170,639.0,92,92,92,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19185,639.5,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19200,640.0,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19215,640.5,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19230,641.0,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19245,641.5,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19260,642.0,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19275,642.5,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19290,643.0,93,93,93,0,1
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19305,643.5,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19320,644.0,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19335,644.5,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19350,645.0,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19365,645.5,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19380,646.0,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19395,646.5,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19410,647.0,93,93,93,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19425,647.5,94,94,94,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19440,648.0,94,94,94,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19455,648.5,94,94,94,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19470,649.0,94,94,94,0,0
+d2b6b16a453a0b1db4c263d5aa0bc683,Great Divide V1,late,19485,649.5,94,94,94,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6270,209.0,23,23,23,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6285,209.5,23,23,23,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6300,210.0,23,23,23,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6315,210.5,23,23,23,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6330,211.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6345,211.5,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6360,212.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6375,212.5,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6390,213.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6405,213.5,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6420,214.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6435,214.5,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6450,215.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6465,215.5,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6480,216.0,24,24,24,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6495,216.5,24,24,24,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6510,217.0,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6525,217.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6540,218.0,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6555,218.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6570,219.0,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6585,219.5,25,25,25,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6600,220.0,25,25,25,0,3
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6615,220.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6630,221.0,25,25,25,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6645,221.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6660,222.0,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6675,222.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6690,223.0,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6705,223.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6720,224.0,25,25,25,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6735,224.5,25,25,25,0,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6750,225.0,25,25,25,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6765,225.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6780,226.0,25,25,25,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6795,226.5,25,25,25,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6810,227.0,26,26,26,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6825,227.5,26,26,26,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6840,228.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6855,228.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6870,229.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6885,229.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6900,230.0,27,27,27,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6915,230.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6930,231.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6945,231.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6960,232.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6975,232.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,6990,233.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7005,233.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7020,234.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7035,234.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7050,235.0,27,27,27,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7065,235.5,27,27,27,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7080,236.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7095,236.5,27,27,27,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7110,237.0,27,27,27,0,3
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7125,237.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7140,238.0,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7155,238.5,27,27,27,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7170,239.0,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7185,239.5,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7200,240.0,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7215,240.5,28,28,28,0,4
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7230,241.0,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7245,241.5,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7260,242.0,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7275,242.5,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7290,243.0,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7305,243.5,28,28,28,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7320,244.0,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7335,244.5,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7350,245.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7365,245.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7380,246.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7395,246.5,30,30,30,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7410,247.0,30,30,30,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7425,247.5,30,30,30,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7440,248.0,30,30,30,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7455,248.5,30,30,30,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7470,249.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7485,249.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7500,250.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7515,250.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7530,251.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7545,251.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7560,252.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7575,252.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7590,253.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7605,253.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7620,254.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7635,254.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7650,255.0,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7665,255.5,30,30,30,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7680,256.0,29,29,29,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7695,256.5,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7710,257.0,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7725,257.5,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7740,258.0,29,29,29,0,3
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,early,7755,258.5,29,29,29,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23550,785.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23565,785.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23580,786.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23595,786.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23610,787.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23625,787.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23640,788.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23655,788.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23670,789.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23685,789.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23700,790.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23715,790.5,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23730,791.0,75,75,75,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23745,791.5,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23760,792.0,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23775,792.5,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23790,793.0,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23805,793.5,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23820,794.0,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23835,794.5,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23850,795.0,76,76,76,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23865,795.5,76,76,76,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23880,796.0,76,76,76,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23895,796.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23910,797.0,77,77,77,0,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23925,797.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23940,798.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23955,798.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23970,799.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,23985,799.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24000,800.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24015,800.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24030,801.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24045,801.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24060,802.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24075,802.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24090,803.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24105,803.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24120,804.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24135,804.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24150,805.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24165,805.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24180,806.0,77,77,77,0,6
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24195,806.5,77,77,77,0,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24210,807.0,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24225,807.5,77,77,77,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24240,808.0,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24255,808.5,78,78,78,0,8
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24270,809.0,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24285,809.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24300,810.0,78,78,78,0,6
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24315,810.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24330,811.0,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24345,811.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24360,812.0,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24375,812.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24390,813.0,78,78,78,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24405,813.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24420,814.0,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24435,814.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24450,815.0,78,78,78,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24465,815.5,78,78,78,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24480,816.0,79,79,79,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24495,816.5,80,80,80,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24510,817.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24525,817.5,80,80,80,0,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24540,818.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24555,818.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24570,819.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24585,819.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24600,820.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24615,820.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24630,821.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24645,821.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24660,822.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24675,822.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24690,823.0,80,80,80,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24705,823.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24720,824.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24735,824.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24750,825.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24765,825.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24780,826.0,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24795,826.5,80,80,80,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24810,827.0,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24825,827.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24840,828.0,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24855,828.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24870,829.0,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24885,829.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24900,830.0,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24915,830.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24930,831.0,81,81,81,0,6
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24945,831.5,81,81,81,0,3
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24960,832.0,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24975,832.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,24990,833.0,81,81,81,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,25005,833.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,25020,834.0,81,81,81,0,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,middle,25035,834.5,81,81,81,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41880,1396.0,116,116,113,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41895,1396.5,116,116,113,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41910,1397.0,116,116,113,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41925,1397.5,116,116,113,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41940,1398.0,114,114,113,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41955,1398.5,114,114,113,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41970,1399.0,114,114,113,1,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,41985,1399.5,114,114,113,1,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42000,1400.0,114,114,113,1,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42015,1400.5,114,114,113,1,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42030,1401.0,116,116,113,3,2
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42045,1401.5,115,115,113,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42060,1402.0,115,115,113,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42075,1402.5,115,115,113,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42090,1403.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42105,1403.5,116,116,114,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42120,1404.0,116,116,114,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42135,1404.5,116,116,114,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42150,1405.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42165,1405.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42180,1406.0,116,116,114,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42195,1406.5,116,116,114,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42210,1407.0,115,115,114,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42225,1407.5,115,115,114,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42240,1408.0,115,115,114,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42255,1408.5,115,115,114,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42270,1409.0,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42285,1409.5,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42300,1410.0,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42315,1410.5,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42330,1411.0,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42345,1411.5,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42360,1412.0,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42375,1412.5,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42390,1413.0,114,114,114,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42405,1413.5,115,115,115,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42420,1414.0,115,115,115,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42435,1414.5,115,115,115,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42450,1415.0,115,115,115,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42465,1415.5,115,115,115,0,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42480,1416.0,116,116,115,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42495,1416.5,116,116,115,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42510,1417.0,116,116,115,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42525,1417.5,116,116,115,1,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42540,1418.0,117,117,115,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42555,1418.5,117,117,115,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42570,1419.0,117,117,115,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42585,1419.5,117,117,115,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42600,1420.0,117,117,115,2,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42615,1420.5,117,117,115,2,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42630,1421.0,118,118,115,3,1
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42645,1421.5,118,118,115,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42660,1422.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42675,1422.5,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42690,1423.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42705,1423.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42720,1424.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42735,1424.5,119,119,115,4,4
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42750,1425.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42765,1425.5,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42780,1426.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42795,1426.5,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42810,1427.0,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42825,1427.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42840,1428.0,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42855,1428.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42870,1429.0,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42885,1429.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42900,1430.0,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42915,1430.5,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42930,1431.0,121,121,115,6,4
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42945,1431.5,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42960,1432.0,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42975,1432.5,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,42990,1433.0,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43005,1433.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43020,1434.0,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43035,1434.5,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43050,1435.0,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43065,1435.5,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43080,1436.0,121,121,115,6,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43095,1436.5,119,119,115,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43110,1437.0,118,118,115,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43125,1437.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43140,1438.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43155,1438.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43170,1439.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43185,1439.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43200,1440.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43215,1440.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43230,1441.0,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43245,1441.5,117,117,114,3,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43260,1442.0,118,118,114,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43275,1442.5,118,118,114,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43290,1443.0,118,118,114,4,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43305,1443.5,119,119,114,5,9
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43320,1444.0,119,119,114,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43335,1444.5,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43350,1445.0,120,120,115,5,0
+4693b26ab0bf32c982b0cb1598f8aaa6,Pinewood_Derby_V1,late,43365,1445.5,119,119,115,4,0
