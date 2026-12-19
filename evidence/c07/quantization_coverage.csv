@@ -1,0 +1,17 @@
+precision,history,linear_layers,quantized_linear_layers,linear_parameters,quantized_parameters
+fp16_safe,1,40,0,329344,0
+fp16_safe,8,40,0,329344,0
+fp32,1,40,0,329344,0
+fp32,8,40,0,329344,0
+fp32_safe,1,40,0,329344,0
+fp32_safe,8,40,0,329344,0
+int8_dynamic,1,40,40,329344,329344
+int8_dynamic,8,40,40,329344,329344
+int8_dynamic_history,1,40,14,329344,90624
+int8_dynamic_history,8,40,14,329344,90624
+int8_weight,1,40,40,329344,329344
+int8_weight,8,40,40,329344,329344
+int8_weight_fp16,1,40,40,329344,329344
+int8_weight_fp16,8,40,40,329344,329344
+int8_weight_history,1,40,14,329344,90624
+int8_weight_history,8,40,14,329344,90624

@@ -1,0 +1,1155 @@
+{
+  "validation": [
+    {
+      "precision": "int8_dynamic",
+      "history": 1,
+      "metrics": {
+        "decision": 40,
+        "frame": 13516,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "RECLAIM",
+        "units_retained": 81,
+        "nll_total": 13.650181539356709,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.22956657409668,
+        "nll_recipients": 0.08257497847080231,
+        "nll_radius": 0.07496177405118942,
+        "nll_location": 8.035492897033691,
+        "nll_options": 1.2275853157043457,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          17945
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_dynamic",
+      "history": 1,
+      "metrics": {
+        "decision": 45,
+        "frame": 14137,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 88,
+        "nll_total": 7.796155571937561,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.4533348083496094,
+        "nll_recipients": 0.5285002589225769,
+        "nll_location": 5.371143341064453,
+        "nll_options": 0.44317716360092163,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_dynamic",
+      "history": 1,
+      "metrics": {
+        "decision": 46,
+        "frame": 14195,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "ATTACK",
+        "units_retained": 90,
+        "nll_total": 10.963828146457672,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.9902753829956055,
+        "nll_recipients": 0.5660431981086731,
+        "nll_target": 4.0819411277771,
+        "nll_options": 1.325568437576294,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_dynamic",
+      "history": 1,
+      "metrics": {
+        "decision": 48,
+        "frame": 14296,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 91,
+        "nll_total": 6.602156639099121,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.4514597654342651,
+        "nll_recipients": 0.49213898181915283,
+        "nll_location": 4.221261024475098,
+        "nll_options": 0.43729686737060547,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_dynamic",
+      "history": 8,
+      "metrics": {
+        "decision": 39,
+        "frame": 13476,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "RECLAIM",
+        "units_retained": 81,
+        "nll_total": 15.225465536117554,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.2092695236206055,
+        "nll_recipients": 0.0866057500243187,
+        "nll_radius": 0.08045486360788345,
+        "nll_location": 8.011454582214355,
+        "nll_options": 2.8376808166503906,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          17945
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_dynamic",
+      "history": 8,
+      "metrics": {
+        "decision": 40,
+        "frame": 13516,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "RECLAIM",
+        "units_retained": 81,
+        "nll_total": 13.656974352896214,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.206719875335693,
+        "nll_recipients": 0.08726587891578674,
+        "nll_radius": 0.07852161675691605,
+        "nll_location": 8.024528503417969,
+        "nll_options": 1.2599384784698486,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          17945
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight",
+      "history": 1,
+      "metrics": {
+        "decision": 45,
+        "frame": 14137,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 88,
+        "nll_total": 7.8051013350486755,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.4529837369918823,
+        "nll_recipients": 0.5288779139518738,
+        "nll_location": 5.380954742431641,
+        "nll_options": 0.4422849416732788,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight",
+      "history": 1,
+      "metrics": {
+        "decision": 46,
+        "frame": 14195,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "ATTACK",
+        "units_retained": 90,
+        "nll_total": 10.9961958527565,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.995575904846191,
+        "nll_recipients": 0.5664294362068176,
+        "nll_target": 4.105180740356445,
+        "nll_options": 1.329009771347046,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight",
+      "history": 1,
+      "metrics": {
+        "decision": 48,
+        "frame": 14296,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 91,
+        "nll_total": 6.608209043741226,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.451233983039856,
+        "nll_recipients": 0.4919077157974243,
+        "nll_location": 4.226240634918213,
+        "nll_options": 0.43882670998573303,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight",
+      "history": 8,
+      "metrics": {
+        "decision": 39,
+        "frame": 13476,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "RECLAIM",
+        "units_retained": 81,
+        "nll_total": 15.226505376398563,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.21511173248291,
+        "nll_recipients": 0.08669543266296387,
+        "nll_radius": 0.07848105579614639,
+        "nll_location": 8.010323524475098,
+        "nll_options": 2.8358936309814453,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          17945
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight_fp16",
+      "history": 1,
+      "metrics": {
+        "decision": 45,
+        "frame": 14137,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 88,
+        "nll_total": 7.80455282330513,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.4524812698364258,
+        "nll_recipients": 0.5287230610847473,
+        "nll_location": 5.381186485290527,
+        "nll_options": 0.44216200709342957,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight_fp16",
+      "history": 1,
+      "metrics": {
+        "decision": 46,
+        "frame": 14195,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "ATTACK",
+        "units_retained": 90,
+        "nll_total": 10.997146546840668,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.995180130004883,
+        "nll_recipients": 0.5662402510643005,
+        "nll_target": 4.106645107269287,
+        "nll_options": 1.3290810585021973,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight_fp16",
+      "history": 1,
+      "metrics": {
+        "decision": 48,
+        "frame": 14296,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": ">10 enemies visible",
+        "family": "MOVE",
+        "units_retained": 91,
+        "nll_total": 6.607575684785843,
+        "type_correct": true,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 1.4504127502441406,
+        "nll_recipients": 0.4917987883090973,
+        "nll_location": 4.226633071899414,
+        "nll_options": 0.4387310743331909,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          22543
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    },
+    {
+      "precision": "int8_weight_fp16",
+      "history": 8,
+      "metrics": {
+        "decision": 39,
+        "frame": 13476,
+        "view_team": 0,
+        "phase": "mid (4-8 min)",
+        "units": "65-96",
+        "visibility": "1-10 enemies visible",
+        "family": "RECLAIM",
+        "units_retained": 81,
+        "nll_total": 15.223343566060066,
+        "type_correct": false,
+        "recipients_correct": false,
+        "rejected": false,
+        "modified": false,
+        "target_required": false,
+        "invalid_target": false,
+        "nll_type": 4.214838981628418,
+        "nll_recipients": 0.08669924736022949,
+        "nll_radius": 0.07831473648548126,
+        "nll_location": 8.008546829223633,
+        "nll_options": 2.8349437713623047,
+        "order_agreement": false,
+        "type_changed": false,
+        "recipients_changed": true,
+        "options_changed": false,
+        "parameters_changed": false,
+        "target_changed": false
+      },
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          17945
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          6590
+        ],
+        "params": [
+          1600.0,
+          null,
+          1856.0
+        ],
+        "options": 16,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1600.0,
+            null,
+            1856.0
+          ]
+        ]
+      }
+    }
+  ],
+  "own_feedback_examples": {
+    "target_switch": {
+      "precision": "int8_dynamic",
+      "history": 8,
+      "case": "several_orders_one_frame",
+      "decoding": "sampled",
+      "index": 22,
+      "frame": 9330,
+      "reference": {
+        "command_id": 40,
+        "command_name": "REPAIR",
+        "unit_ids": [
+          4330,
+          29620,
+          31066
+        ],
+        "params": [
+          6459.0
+        ],
+        "options": 32,
+        "pairwise": false
+      },
+      "candidate": {
+        "command_id": 40,
+        "command_name": "REPAIR",
+        "unit_ids": [
+          4330,
+          29620,
+          31066
+        ],
+        "params": [
+          6455.0
+        ],
+        "options": 32,
+        "pairwise": false
+      }
+    },
+    "options_only": {
+      "precision": "int8_dynamic",
+      "history": 8,
+      "case": "game_reset",
+      "decoding": "sampled",
+      "index": 23,
+      "frame": 18045,
+      "reference": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          7059,
+          11949,
+          12443,
+          21061
+        ],
+        "params": [
+          1728.0,
+          null,
+          2624.0
+        ],
+        "options": 20,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1728.0,
+            null,
+            2624.0
+          ],
+          [
+            1344.0,
+            null,
+            1728.0
+          ],
+          [
+            1600.0,
+            null,
+            2496.0
+          ],
+          [
+            2752.0,
+            null,
+            320.0
+          ]
+        ]
+      },
+      "candidate": {
+        "command_id": 10,
+        "command_name": "MOVE",
+        "unit_ids": [
+          7059,
+          11949,
+          12443,
+          21061
+        ],
+        "params": [
+          1728.0,
+          null,
+          2624.0
+        ],
+        "options": 4,
+        "pairwise": true,
+        "params_per_unit": [
+          [
+            1728.0,
+            null,
+            2624.0
+          ],
+          [
+            1344.0,
+            null,
+            1728.0
+          ],
+          [
+            1600.0,
+            null,
+            2496.0
+          ],
+          [
+            2752.0,
+            null,
+            320.0
+          ]
+        ]
+      }
+    }
+  }
+}

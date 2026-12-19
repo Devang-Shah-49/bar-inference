@@ -1,0 +1,111 @@
+Case: graph_quality/int8_dynamic/h8
+Torch 2.11.0+cu129; TorchAO 0.18.0; Tesla T4
+
+Traceback (most recent call last):
+  File "/kaggle/working/c07-paired-work/code/c04/bar_runtime.py", line 165, in decode
+    result = self.module(*buffers)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/kaggle/working/c07-paired-work/code/c04/bar_runtime.py", line 22, in forward
+    type_logits = d.type_head(state)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torchao/utils.py", line 673, in _dispatch__torch_function__
+    return cls._TORCH_FN_TABLE[cls][func](func, types, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torchao/utils.py", line 472, in wrapper
+    return _func(f, types, args, kwargs)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torchao/quantization/quantize_/workflows/int8/int8_tensor.py", line 315, in _
+    y_dot_scaled = int_scaled_matmul(
+                   ~~~~~~~~~~~~~~~~~^
+        tmp, w_vals_int8_t, x_scales.reshape(-1, 1).to(intermediate_dtype)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).to(output_dtype)
+    ^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torchao/kernel/intmm.py", line 182, in int_scaled_matmul
+    c = safe_int_mm(a, b)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torchao/kernel/intmm.py", line 51, in safe_int_mm
+    if dynamo_is_compiling() or "FakeTensor" in input.__repr__():
+                                                ~~~~~~~~~~~~~~^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor.py", line 574, in __repr__
+    return torch._tensor_str._str(self, tensor_contents=tensor_contents)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor_str.py", line 726, in _str
+    return _str_intern(self, tensor_contents=tensor_contents)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor_str.py", line 643, in _str_intern
+    tensor_str = _tensor_str(self, indent)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor_str.py", line 375, in _tensor_str
+    formatter = _Formatter(get_summarized_data(self) if summarize else self)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor_str.py", line 142, in __init__
+    value_str = f"{value}"
+                  ^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/_tensor.py", line 1150, in __format__
+    return self.detach().item().__format__(format_spec)
+           ~~~~~~~~~~~~~~~~~~^^
+torch.AcceleratorError: CUDA error: operation not permitted when stream is capturing
+Search for `cudaErrorStreamCaptureUnsupported' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/kaggle/working/c07-paired-work/code/case.py", line 44, in <module>
+    evaluate(
+    ~~~~~~~~^
+        args.inputs,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        args.backend == "graph",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/kaggle/working/c07-paired-work/code/quality.py", line 120, in evaluate
+    fields = R.greedy(backend)
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/kaggle/working/c07-paired-work/code/c02/parity_reference.py", line 154, in greedy
+    return backend.policy.decoder.decode(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        {"state_token": state["h"], "unit_repr": state["unit_repr"]},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        sample=False,
+        ^^^^^^^^^^^^^
+    )[0]
+    ^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/kaggle/working/c07-paired-work/code/c04/bar_runtime.py", line 164, in decode
+    with torch.cuda.graph(graph):
+         ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/cuda/graphs.py", line 265, in __exit__
+    self.cuda_graph.capture_end()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/kaggle/temp/c07-paired-env/lib/python3.13/site-packages/torch/cuda/graphs.py", line 126, in capture_end
+    super().capture_end()
+    ~~~~~~~~~~~~~~~~~~~^^
+torch.AcceleratorError: CUDA error: operation failed due to a previous error during capture
+Search for `cudaErrorStreamCaptureInvalidated' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
