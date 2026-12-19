@@ -18,7 +18,12 @@ def main():
         default=None,
         help="Existing fixtures directory. Without it, fixtures are built in the output directory",
     )
-    parser.add_argument("--backend", choices=["stream", "reference"], default="stream")
+    parser.add_argument(
+        "--backend",
+        choices=["stream", "reference", "vllm", "vllm_stream"],
+        default="stream",
+        help="vllm, vllm_stream: the C03 backends (scripts/c03/vllm_backend.py); need the vLLM runtime",
+    )
     parser.add_argument(
         "--devices", nargs="+", choices=["cpu", "cuda:0"], default=["cpu", "cuda:0"]
     )
@@ -28,6 +33,16 @@ def main():
     args = parser.parse_args()
 
     study = Study(args)
+    engine_stats = None
+    if args.backend.startswith("vllm"):
+        import sys
+
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "c03"))
+        import parity_reference
+        import vllm_backend
+
+        vllm_backend.register(parity_reference.BACKENDS)
+        engine_stats = vllm_backend.engine_stats
     from parity_fixtures import build_fixtures
     from parity_checks import run_parity, run_controls
     from parity_service import run_service_checks
@@ -60,6 +75,8 @@ def main():
             ),
         }
 
+        if engine_stats is not None:
+            study.save_json("vllm_engines.json", engine_stats())
         study.save_json("completion.json", completion)
         study.archive_results()
         print("Finished:", study.run_dir, "PASSED" if passed else "FAILED", flush=True)

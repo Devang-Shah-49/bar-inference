@@ -1,0 +1,22 @@
+{
+  "path": "eager_cuda",
+  "backend": "stream",
+  "host_device": "cuda:0",
+  "config": "trained_h8",
+  "window": 8,
+  "gpu_used_before_mib": 108.875,
+  "backend_ready_s": 0.0,
+  "gpu_used_after_start_mib": 108.875,
+  "cold_prefill_ms": {
+    "trace_data01.json/early/1": 3709.7,
+    "trace_data01.json/middle/1": 1654.8,
+    "trace_data01.json/late/1": 2218.7,
+    "trace_pinewood.json/early/1": 1622.5,
+    "trace_pinewood.json/middle/1": 1790.0,
+    "trace_pinewood.json/late/1": 1990.6
+  },
+  "host_peak_allocated_mib": 9.8681640625,
+  "gpu_used_end_mib": 154.875,
+  "rss_mib": 1735.5625,
+  "rss_with_children_mib": 1735.5625
+}

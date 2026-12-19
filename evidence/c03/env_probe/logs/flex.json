@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "tokens": 256,
+  "timesteps": 99,
+  "window": 8,
+  "eager": {
+    "max_abs_diff": 4.76837158203125e-07,
+    "passed": true
+  },
+  "compiled": {
+    "max_abs_diff": 1.7881393432617188e-07,
+    "passed": true
+  }
+}

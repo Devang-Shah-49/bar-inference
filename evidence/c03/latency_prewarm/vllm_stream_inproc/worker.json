@@ -1,0 +1,67 @@
+{
+  "path": "vllm_stream_inproc",
+  "backend": "vllm_stream",
+  "host_device": "cuda:0",
+  "config": "trained_h8",
+  "window": 8,
+  "gpu_used_before_mib": 108.9375,
+  "backend_ready_s": 29.0,
+  "engine_startup_s": 11.32,
+  "gpu_used_after_start_mib": 474.9375,
+  "cold_prefill_ms": {
+    "trace_data01.json/early/1": 556.5,
+    "trace_data01.json/middle/1": 633.4,
+    "trace_data01.json/late/1": 925.5,
+    "trace_pinewood.json/early/1": 538.7,
+    "trace_pinewood.json/middle/1": 741.0,
+    "trace_pinewood.json/late/1": 957.5
+  },
+  "host_peak_allocated_mib": 314.52880859375,
+  "gpu_used_end_mib": 474.9375,
+  "rss_mib": 2662.5234375,
+  "rss_with_children_mib": 2662.5234375,
+  "engine": {
+    "startup_s": 11.32,
+    "window": 8,
+    "inproc": true,
+    "block_size": 64,
+    "prewarm": {
+      "tokens": 1024,
+      "requests": 179,
+      "seconds": 3.56,
+      "slowest_ms": [
+        12.0,
+        347.1,
+        440.1,
+        452.6,
+        481.8
+      ],
+      "last_ms": [
+        10.9,
+        10.9,
+        11.3,
+        11.6,
+        10.7
+      ]
+    },
+    "requests": 720,
+    "table_loads": 6,
+    "table_appends": 714,
+    "prompt_tokens": 260724,
+    "cached_tokens": 235520,
+    "mask": [
+      {
+        "layers": [
+          "model.layers.0.self_attn.attn",
+          "model.layers.1.self_attn.attn"
+        ],
+        "window": 8,
+        "table_size": 8192,
+        "device": "cuda:0"
+      }
+    ],
+    "note": "prompt/cached tokens are per engine; vllm:prefix_cache_* metrics are process-wide",
+    "vllm:prefix_cache_queries": 375697,
+    "vllm:prefix_cache_hits": 343872
+  }
+}

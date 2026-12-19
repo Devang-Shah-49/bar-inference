@@ -1,0 +1,91 @@
+{
+  "repo_commit": "b4d890224fa0d032e626dc51a4f7796d98447880",
+  "team_b_sources": {
+    "snapshot_source": "81cfdac33b116d1b2d611da0d71110f8fcb9fa2f",
+    "temporal_source": "1cca97da573ca25f4579d8147f0a4d547f1fbadf",
+    "data_source": "bfb6bb82b0b0e99f3906a2551fff0bcdd55fdc5c",
+    "seed": 0,
+    "training_device": "cpu",
+    "threads": 1
+  },
+  "python": "3.13.16",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "devices": [
+    "cuda:0"
+  ],
+  "backend": "vllm",
+  "precision": "FP32",
+  "cpu_threads": 4,
+  "seed": 2026,
+  "fixtures": "fixtures",
+  "tolerances": {
+    "_note": "Fixed before any C02 result was produced. Basis: B04 measured stream vs masked full pass at about 1e-6 and C01 used atol=rtol=1e-4 for conditioned heads.",
+    "logit_abs": 0.0001,
+    "logit_rel": 0.0001,
+    "encoder_abs": 0.0001,
+    "kl_max": 1e-06,
+    "tie_margin": 0.0001,
+    "unit_mapping_and_masks": "exact",
+    "decoded_orders": "exact, unless the reference top-two margin of the differing choice is below tie_margin",
+    "same_seed_sampled_orders": "exact under the common-random-number policy in scripts/c02/parity_lib.py"
+  },
+  "versions": {
+    "random_h8": {
+      "fixture_schema": "c02-parity-fixture-v1",
+      "checkpoint": {
+        "file": "random_temporal.pt",
+        "sha256": "6a78d6c8b9a6a9c5cd10e57887eb3f4bdeab73b3d2b7ff9d42a83e92af9fe794",
+        "format": "b04-history-checkpoint-v1"
+      },
+      "feature_codec": {
+        "version": 2,
+        "sha256": "ba8986d71a4c7cd14b163d31e0de112aca5aae7b813a1be7bf492d7a14e5f3ed"
+      },
+      "action_codec": {
+        "version": 1,
+        "sha256": "b398309f7964d92a96fefd785cc7e06da8288169f1b1d62330a5a9385685e8b4"
+      }
+    },
+    "trained_h1": {
+      "fixture_schema": "c02-parity-fixture-v1",
+      "checkpoint": {
+        "file": "temporal_h1.pt",
+        "sha256": "3c70d089e3291fbb634e5d1970e93f109fd86985107a0b91b578ad22eba78903",
+        "format": "b04-history-checkpoint-v1"
+      },
+      "feature_codec": {
+        "version": 2,
+        "sha256": "ba8986d71a4c7cd14b163d31e0de112aca5aae7b813a1be7bf492d7a14e5f3ed"
+      },
+      "action_codec": {
+        "version": 1,
+        "sha256": "b398309f7964d92a96fefd785cc7e06da8288169f1b1d62330a5a9385685e8b4"
+      }
+    },
+    "trained_h8": {
+      "fixture_schema": "c02-parity-fixture-v1",
+      "checkpoint": {
+        "file": "temporal_h8.pt",
+        "sha256": "911be9ce82adddc1bf725c82a17beb9dd1fe4ab82088a1e29f9b74a93ba92f57",
+        "format": "b04-history-checkpoint-v1"
+      },
+      "feature_codec": {
+        "version": 2,
+        "sha256": "ba8986d71a4c7cd14b163d31e0de112aca5aae7b813a1be7bf492d7a14e5f3ed"
+      },
+      "action_codec": {
+        "version": 1,
+        "sha256": "b398309f7964d92a96fefd785cc7e06da8288169f1b1d62330a5a9385685e8b4"
+      }
+    }
+  },
+  "traces": {
+    "trace_data01.json": "0f24b2da6a1394a7f2206005735b7347f1633e203e43ca67104284992a6abaa2",
+    "trace_pinewood.json": "8d39663e10873d6bc21dc752149c20cc868ade010b54d8ed82755516ec1ca25e"
+  }
+}
