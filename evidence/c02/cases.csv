@@ -1,0 +1,19 @@
+config,case,replay,first_frames,snapshots,decisions,recorded_orders,most_orders_after_one_snapshot,skipped_orders,skip_reasons,max_units,reference_padding_masked
+random_h8,quiet_opening,d2b6b16a453a0b1db4c263d5aa0bc683,240,40,40,0,0,3,"{""unsupported_form"": 3}",5,True
+random_h8,construction,d2b6b16a453a0b1db4c263d5aa0bc683,2700,40,69,29,26,2,"{""unsupported_form"": 2}",12,True
+random_h8,several_orders_one_frame,d2b6b16a453a0b1db4c263d5aa0bc683,9000,40,48,8,6,3,"{""unsupported_form"": 3}",63,True
+random_h8,combat,4693b26ab0bf32c982b0cb1598f8aaa6,38070,40,51,11,5,12,"{""unsupported_form"": 12}",119,True
+random_h8,disappearing_target,d2b6b16a453a0b1db4c263d5aa0bc683,14715,40,50,10,1,0,{},92,True
+random_h8,game_reset,d2b6b16a453a0b1db4c263d5aa0bc683,4050 18000,40,45,5,1,4,"{""unsupported_form"": 4}",95,True
+trained_h1,quiet_opening,d2b6b16a453a0b1db4c263d5aa0bc683,240,40,40,0,0,3,"{""unsupported_form"": 3}",5,True
+trained_h1,construction,d2b6b16a453a0b1db4c263d5aa0bc683,2700,40,69,29,26,2,"{""unsupported_form"": 2}",12,True
+trained_h1,several_orders_one_frame,d2b6b16a453a0b1db4c263d5aa0bc683,9000,40,48,8,6,3,"{""unsupported_form"": 3}",63,True
+trained_h1,combat,4693b26ab0bf32c982b0cb1598f8aaa6,38070,40,51,11,5,12,"{""unsupported_form"": 12}",119,True
+trained_h1,disappearing_target,d2b6b16a453a0b1db4c263d5aa0bc683,14715,40,50,10,1,0,{},92,True
+trained_h1,game_reset,d2b6b16a453a0b1db4c263d5aa0bc683,4050 18000,40,45,5,1,4,"{""unsupported_form"": 4}",95,True
+trained_h8,quiet_opening,d2b6b16a453a0b1db4c263d5aa0bc683,240,40,40,0,0,3,"{""unsupported_form"": 3}",5,True
+trained_h8,construction,d2b6b16a453a0b1db4c263d5aa0bc683,2700,40,69,29,26,2,"{""unsupported_form"": 2}",12,True
+trained_h8,several_orders_one_frame,d2b6b16a453a0b1db4c263d5aa0bc683,9000,40,48,8,6,3,"{""unsupported_form"": 3}",63,True
+trained_h8,combat,4693b26ab0bf32c982b0cb1598f8aaa6,38070,40,51,11,5,12,"{""unsupported_form"": 12}",119,True
+trained_h8,disappearing_target,d2b6b16a453a0b1db4c263d5aa0bc683,14715,40,50,10,1,0,{},92,True
+trained_h8,game_reset,d2b6b16a453a0b1db4c263d5aa0bc683,4050 18000,40,45,5,1,4,"{""unsupported_form"": 4}",95,True

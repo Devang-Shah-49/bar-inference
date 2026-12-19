@@ -1,0 +1,6 @@
+control,cases_failed,cases,caught,first_failure
+unit_reorder,6,6,True,quiet_opening: unit mapping or masks changed; same-seed sampled order differs; sampled closed loop diverges at decision 7
+padding_unmasked,6,6,True,quiet_opening: crashed: IndexError: index 4 is out of bounds for dimension 1 with size 4
+target_mask_own_only,4,6,True,several_orders_one_frame: unit mapping or masks changed; same-seed sampled order differs; sampled closed loop diverges at decision 26
+sampling_temperature,6,6,True,quiet_opening: same-seed sampled order differs; sampled closed loop diverges at decision 0
+stale_history,1,6,True,game_reset: logits beyond tolerance; same-seed sampled order differs; sampled closed loop diverges at decision 20

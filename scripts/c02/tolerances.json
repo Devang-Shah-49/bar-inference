@@ -1,0 +1,11 @@
+{
+  "_note": "Fixed before any C02 result was produced. Basis: B04 measured stream vs masked full pass at about 1e-6 and C01 used atol=rtol=1e-4 for conditioned heads.",
+  "logit_abs": 1e-4,
+  "logit_rel": 1e-4,
+  "encoder_abs": 1e-4,
+  "kl_max": 1e-6,
+  "tie_margin": 1e-4,
+  "unit_mapping_and_masks": "exact",
+  "decoded_orders": "exact, unless the reference top-two margin of the differing choice is below tie_margin",
+  "same_seed_sampled_orders": "exact under the common-random-number policy in scripts/c02/parity_lib.py"
+}
