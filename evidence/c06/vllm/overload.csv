@@ -1,0 +1,3 @@
+arm,games_at_peak,miss_rate_low_load,miss_rate_high_load,miss_rate_after,replaced_high_load,late_high_load,backlog_max,oldest_wait_max_ms,recovery_s
+serial_eager,16,0.0,0.029687499999999978,0.0,0,19,10,333.253968,0.0
+vllm_serial,32,0.0,0.91171875,0.043749999999999956,192,975,31,880.454052,3.0
