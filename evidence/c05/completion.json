@@ -1,0 +1,846 @@
+{
+  "schema": "c05-cache-study-v3",
+  "checkpoint": "/kaggle/working/hpml/tmp/c01-inputs/temporal_h8.pt",
+  "device": "cuda:0",
+  "hardware": {
+    "name": "Tesla T4",
+    "capability": "7.5",
+    "total_memory_bytes": 15636037632
+  },
+  "torch": "2.11.0+cu130",
+  "torch_cuda_build": "13.0",
+  "cuda_available": true,
+  "timing_synchronizes_cuda": true,
+  "b04_commit": "1cca97da573ca25f4579d8147f0a4d547f1fbadf",
+  "H": 8,
+  "layers": 2,
+  "n_timesteps": 24,
+  "n_tokens": 50,
+  "complete_windows": 3,
+  "heads_wired": true,
+  "c02_procedure_used": true,
+  "recorded_games_run": true,
+  "vllm_prefix_cache_run": true,
+  "vllm_prefix_cache": {
+    "backend": "vllm_apc_hash_semantics_simulation",
+    "vllm_version": "0.11.0",
+    "vllm_commit": "b8b302cde434df8c9289a2b465406b47ebab1c2d",
+    "source": "https://github.com/vllm-project/vllm/tree/b8b302cde434df8c9289a2b465406b47ebab1c2d/vllm/v1/core",
+    "hash": "sha256(parent_block_hash, block_start, serialized_float32_embeddings)",
+    "block_size": 16,
+    "input_serialization": "contiguous little-endian float32 embedding bytes",
+    "equality_reuse_verified": true,
+    "preceding_context_change_invalidates_hash": true,
+    "mean_prefix_hit_rate_by_phase": {
+      "first_eviction": 0.47058823529411764,
+      "repeated_eviction": 0.31080151358789126,
+      "reset": 0.0625,
+      "warm_up": 0.0
+    },
+    "runtime_executed": false,
+    "note": "Hash-level estimate only; this custom B04 architecture is not run by vLLM."
+  },
+  "faynt_comparison_run": true,
+  "faynt_ring_buffer": {
+    "cached": "per-layer projected keys and values (K/V); token inputs and hidden states are not retained",
+    "visible_history": "all tokens in the most recent H timesteps, including every OBS/CMD token in those timesteps",
+    "semantics": "same layerwise incremental computation as HistoryStream; circular storage changes allocation and ordering only",
+    "tokens_compared": 50,
+    "max_abs_vs_b04_stream": 7.152557373046875e-07,
+    "exact_match": false,
+    "max_active_tokens": 19,
+    "ring_capacity_tokens": 32,
+    "ring_storage_bytes": 16384
+  },
+  "hal_comparison_run": true,
+  "hal_temporal_cache": {
+    "reference": "HAL",
+    "reference_commit": "cdf84f904d322d2a8c342fe3ea75d926e10346ba",
+    "comparison": "incremental temporal KV cache vs exact rolling-window recomputation",
+    "cached": "per-layer projected K/V; evict tokens older than H timesteps",
+    "rolling_recompute": "recompute each prediction from only the latest H timesteps",
+    "receptive_field_timesteps": {
+      "rolling_recompute": 8,
+      "incremental_cache_max": 15,
+      "incremental_cache_formula": "1 + layers * (H - 1)"
+    },
+    "tokens_compared": 50,
+    "summary_by_phase_and_head": {
+      "first_eviction|facing": {
+        "max_abs": 0.001251220703125,
+        "mean_abs": 0.0005575269460678101,
+        "kl_max": 5.301764727137445e-08,
+        "tv_max": 0.0001360864759331155,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|location": {
+        "max_abs": 0.003225564956665039,
+        "mean_abs": 0.0007526078239876639,
+        "kl_max": 5.321715625957315e-07,
+        "tv_max": 0.0004150613594408258,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|options": {
+        "max_abs": 0.001624464988708496,
+        "mean_abs": 0.0009391605854034424,
+        "kl_max": 9.492583404596818e-07,
+        "tv_max": 0.0006240805118869442,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|radius": {
+        "max_abs": 0.0011636018753051758,
+        "mean_abs": 0.0003727658518723079,
+        "kl_max": 7.097457653198829e-08,
+        "tv_max": 0.00016444006644979192,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|recipients": {
+        "max_abs": 0.0008208751678466797,
+        "mean_abs": 0.0006480962038040161,
+        "kl_max": 2.616021110015364e-09,
+        "tv_max": 3.0800143374143385e-05,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|target": {
+        "max_abs": 0.0012885630130767822,
+        "mean_abs": 0.0010156556963920593,
+        "kl_max": 5.027053830799523e-07,
+        "tv_max": 0.0004998940636783411,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "first_eviction|type": {
+        "max_abs": 0.0024269819259643555,
+        "mean_abs": 0.0007185231790774398,
+        "kl_max": 8.890637562266075e-07,
+        "tv_max": 0.0005679141461878284,
+        "action_disagreement": 0.0,
+        "tokens": 2
+      },
+      "repeated_eviction|facing": {
+        "max_abs": 0.006525993347167969,
+        "mean_abs": 0.0014002772513777018,
+        "kl_max": 6.207652182875023e-06,
+        "tv_max": 0.0016797466559613887,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|location": {
+        "max_abs": 0.009746313095092773,
+        "mean_abs": 0.0014674596097089911,
+        "kl_max": 4.259502182543678e-06,
+        "tv_max": 0.0011692840994519083,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|options": {
+        "max_abs": 0.005872607231140137,
+        "mean_abs": 0.001641759276390076,
+        "kl_max": 1.0299581104811044e-05,
+        "tv_max": 0.0021097602828615697,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|radius": {
+        "max_abs": 0.006318330764770508,
+        "mean_abs": 0.0011716091207095555,
+        "kl_max": 7.927662563069371e-06,
+        "tv_max": 0.0015561003815110636,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|recipients": {
+        "max_abs": 0.004459381103515625,
+        "mean_abs": 0.0011391416192054749,
+        "kl_max": 2.9956175353354703e-07,
+        "tv_max": 0.0003805219885064104,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|target": {
+        "max_abs": 0.0059996843338012695,
+        "mean_abs": 0.001499596401117742,
+        "kl_max": 3.4986085916440934e-06,
+        "tv_max": 0.0013074729705259969,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "repeated_eviction|type": {
+        "max_abs": 0.006906330585479736,
+        "mean_abs": 0.0012342144085171942,
+        "kl_max": 6.028742026244693e-06,
+        "tv_max": 0.0015414153279839325,
+        "action_disagreement": 0.0,
+        "tokens": 32
+      },
+      "warm-up|facing": {
+        "max_abs": 4.76837158203125e-07,
+        "mean_abs": 1.0477378964424133e-07,
+        "kl_max": 1.591999643132372e-14,
+        "tv_max": 5.7124324267816134e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|location": {
+        "max_abs": 1.1920928955078125e-06,
+        "mean_abs": 1.1643849709933554e-07,
+        "kl_max": 2.7486996618694674e-14,
+        "tv_max": 8.276712903857299e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|options": {
+        "max_abs": 4.76837158203125e-07,
+        "mean_abs": 7.450580596923828e-08,
+        "kl_max": 7.15464872671608e-15,
+        "tv_max": 5.180185388715258e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|radius": {
+        "max_abs": 2.384185791015625e-07,
+        "mean_abs": 5.960464477539061e-08,
+        "kl_max": 9.912206889435015e-15,
+        "tv_max": 6.180502831742984e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|recipients": {
+        "max_abs": 4.76837158203125e-07,
+        "mean_abs": 4.7497451305389404e-08,
+        "kl_max": 5.9440380008515815e-15,
+        "tv_max": 4.37678941422881e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|target": {
+        "max_abs": 4.76837158203125e-07,
+        "mean_abs": 6.367918103933334e-08,
+        "kl_max": 1.0734605248266435e-14,
+        "tv_max": 5.286480922461756e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      },
+      "warm-up|type": {
+        "max_abs": 2.384185791015625e-07,
+        "mean_abs": 4.444801662531163e-08,
+        "kl_max": 9.175973883605325e-15,
+        "tv_max": 5.688590068182037e-08,
+        "action_disagreement": 0.0,
+        "tokens": 16
+      }
+    }
+  },
+  "todo": [],
+  "phase_summary": {
+    "first_eviction|recomp_vs_full|facing": {
+      "max_abs": 0.001251220703125,
+      "kl_max": 5.2992819090549154e-08,
+      "tv_max": 0.00013603609257982745,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|location": {
+      "max_abs": 0.003225088119506836,
+      "kl_max": 5.321361330194496e-07,
+      "tv_max": 0.0004150413523559171,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|options": {
+      "max_abs": 0.0016242265701293945,
+      "kl_max": 9.49419431127722e-07,
+      "tv_max": 0.0006240081045018574,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|radius": {
+      "max_abs": 0.0011637210845947266,
+      "kl_max": 7.098297699026867e-08,
+      "tv_max": 0.00016445370518315336,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|recipients": {
+      "max_abs": 0.0008206367492675781,
+      "kl_max": 2.6160989638018784e-09,
+      "tv_max": 3.0800143374143385e-05,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|target": {
+      "max_abs": 0.0012884773313999176,
+      "kl_max": 5.026659322717722e-07,
+      "tv_max": 0.0004998616548935741,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|recomp_vs_full|type": {
+      "max_abs": 0.0024269819259643555,
+      "kl_max": 8.88969019198862e-07,
+      "tv_max": 0.0005679152528485906,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|facing": {
+      "max_abs": 3.5762786865234375e-07,
+      "kl_max": 6.33259536341146e-15,
+      "tv_max": 5.038335328805266e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|location": {
+      "max_abs": 9.5367431640625e-07,
+      "kl_max": 1.522536055344356e-14,
+      "tv_max": 6.82017908025531e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|options": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.3534088691410068e-14,
+      "tv_max": 7.278813389435118e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|radius": {
+      "max_abs": 1.1920928955078125e-07,
+      "kl_max": 1.2643456109550559e-15,
+      "tv_max": 2.3205605857029576e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|recipients": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 1.1873176010564135e-15,
+      "tv_max": 2.1896550905786683e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|target": {
+      "max_abs": 1.7881393432617188e-07,
+      "kl_max": 2.0939511018194215e-15,
+      "tv_max": 3.240878476695741e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_full|type": {
+      "max_abs": 1.7881393432617188e-07,
+      "kl_max": 1.1655529763597655e-15,
+      "tv_max": 1.8036973113005894e-08,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|facing": {
+      "max_abs": 0.001251220703125,
+      "kl_max": 5.301764727137445e-08,
+      "tv_max": 0.0001360864759331155,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|location": {
+      "max_abs": 0.003225564956665039,
+      "kl_max": 5.321715625957315e-07,
+      "tv_max": 0.0004150613594408258,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|options": {
+      "max_abs": 0.001624464988708496,
+      "kl_max": 9.492583404596818e-07,
+      "tv_max": 0.0006240805118869442,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|radius": {
+      "max_abs": 0.0011636018753051758,
+      "kl_max": 7.097457653198829e-08,
+      "tv_max": 0.00016444006644979192,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|recipients": {
+      "max_abs": 0.0008208751678466797,
+      "kl_max": 2.616021110015364e-09,
+      "tv_max": 3.0800143374143385e-05,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|target": {
+      "max_abs": 0.0012885630130767822,
+      "kl_max": 5.027053830799523e-07,
+      "tv_max": 0.0004998940636783411,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "first_eviction|stream_vs_recomp|type": {
+      "max_abs": 0.0024269819259643555,
+      "kl_max": 8.890637562266075e-07,
+      "tv_max": 0.0005679141461878284,
+      "n": 2,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|facing": {
+      "max_abs": 0.00652623176574707,
+      "kl_max": 6.211923261038909e-06,
+      "tv_max": 0.0016797013173570213,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|location": {
+      "max_abs": 0.009746313095092773,
+      "kl_max": 4.257915848579697e-06,
+      "tv_max": 0.0011692748706628178,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|options": {
+      "max_abs": 0.005872607231140137,
+      "kl_max": 1.0314406175491661e-05,
+      "tv_max": 0.0021097758750053645,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|radius": {
+      "max_abs": 0.006318569183349609,
+      "kl_max": 7.924224023914518e-06,
+      "tv_max": 0.0015561186816688624,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|recipients": {
+      "max_abs": 0.0044596195220947266,
+      "kl_max": 2.995048996099327e-07,
+      "tv_max": 0.00038049376276168625,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|target": {
+      "max_abs": 0.005999743938446045,
+      "kl_max": 3.5010157942816193e-06,
+      "tv_max": 0.001307515321518099,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|recomp_vs_full|type": {
+      "max_abs": 0.006906270980834961,
+      "kl_max": 6.030911705460172e-06,
+      "tv_max": 0.0015414065814586403,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|facing": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.481155673034425e-14,
+      "tv_max": 8.01737605263253e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|location": {
+      "max_abs": 9.5367431640625e-07,
+      "kl_max": 1.512708086657421e-14,
+      "tv_max": 6.711171512200747e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|options": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.4211994345092975e-14,
+      "tv_max": 7.41566899623014e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|radius": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 6.559740302782128e-15,
+      "tv_max": 5.5459350549458275e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|recipients": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.1219245267111236e-14,
+      "tv_max": 6.719900824334046e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|target": {
+      "max_abs": 9.5367431640625e-07,
+      "kl_max": 2.0734882760623492e-14,
+      "tv_max": 9.117896382360158e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_full|type": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 6.995003040546913e-15,
+      "tv_max": 4.500261904447078e-08,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|facing": {
+      "max_abs": 0.006525993347167969,
+      "kl_max": 6.207652182875023e-06,
+      "tv_max": 0.0016797466559613887,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|location": {
+      "max_abs": 0.009746313095092773,
+      "kl_max": 4.259502182543678e-06,
+      "tv_max": 0.0011692840994519083,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|options": {
+      "max_abs": 0.005872607231140137,
+      "kl_max": 1.0299581104811044e-05,
+      "tv_max": 0.0021097602828615697,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|radius": {
+      "max_abs": 0.006318330764770508,
+      "kl_max": 7.927662563069371e-06,
+      "tv_max": 0.0015561003815110636,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|recipients": {
+      "max_abs": 0.004459381103515625,
+      "kl_max": 2.9956175353354703e-07,
+      "tv_max": 0.0003805219885064104,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|target": {
+      "max_abs": 0.0059996843338012695,
+      "kl_max": 3.4986085916440934e-06,
+      "tv_max": 0.0013074729705259969,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "repeated_eviction|stream_vs_recomp|type": {
+      "max_abs": 0.006906330585479736,
+      "kl_max": 6.028742026244693e-06,
+      "tv_max": 0.0015414153279839325,
+      "n": 32,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|facing": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 5.9037120212016965e-15,
+      "tv_max": 4.99175677771968e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|location": {
+      "max_abs": 1.1920928955078125e-06,
+      "kl_max": 2.3115657565249206e-14,
+      "tv_max": 8.24433835342065e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|options": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 9.901782939680996e-15,
+      "tv_max": 6.835623056651585e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|radius": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 8.851242026918583e-15,
+      "tv_max": 6.148689802275287e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|recipients": {
+      "max_abs": 7.152557373046875e-07,
+      "kl_max": 1.1840252409004622e-14,
+      "tv_max": 6.566975377375606e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|target": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.2978378750320254e-14,
+      "tv_max": 7.602112692128848e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|recomp_vs_full|type": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 9.910846582645866e-15,
+      "tv_max": 6.285099089699958e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|facing": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.2856398791246332e-14,
+      "tv_max": 5.1162034817898994e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|location": {
+      "max_abs": 1.1920928955078125e-06,
+      "kl_max": 3.627024808352385e-14,
+      "tv_max": 9.539889962708676e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|options": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 9.901782939680996e-15,
+      "tv_max": 6.835623056651585e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|radius": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 1.373573668175385e-14,
+      "tv_max": 7.967857149591973e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|recipients": {
+      "max_abs": 7.152557373046875e-07,
+      "kl_max": 1.4094871446646538e-14,
+      "tv_max": 5.472479562562693e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|target": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.2978378750320254e-14,
+      "tv_max": 7.602112692128848e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_full|type": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 7.254200024279039e-15,
+      "tv_max": 4.994029403730671e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|facing": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.591999643132372e-14,
+      "tv_max": 5.7124324267816134e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|location": {
+      "max_abs": 1.1920928955078125e-06,
+      "kl_max": 2.7486996618694674e-14,
+      "tv_max": 8.276712903857299e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|options": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 7.15464872671608e-15,
+      "tv_max": 5.180185388715258e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|radius": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 9.912206889435015e-15,
+      "tv_max": 6.180502831742984e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|recipients": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 5.9440380008515815e-15,
+      "tv_max": 4.37678941422881e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|target": {
+      "max_abs": 4.76837158203125e-07,
+      "kl_max": 1.0734605248266435e-14,
+      "tv_max": 5.286480922461756e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    },
+    "warm-up|stream_vs_recomp|type": {
+      "max_abs": 2.384185791015625e-07,
+      "kl_max": 9.175973883605325e-15,
+      "tv_max": 5.688590068182037e-08,
+      "n": 16,
+      "action_disagreement": 0.0
+    }
+  },
+  "async_reset": [
+    {
+      "reset_point": "after_warmup",
+      "reset_token": 12,
+      "max_abs_vs_fresh": 0.0
+    },
+    {
+      "reset_point": "at_first_eviction",
+      "reset_token": 13,
+      "max_abs_vs_fresh": 0.0
+    },
+    {
+      "reset_point": "mid_timestep",
+      "reset_token": 1,
+      "max_abs_vs_fresh": 0.0
+    },
+    {
+      "reset_point": "steady_state",
+      "reset_token": 43,
+      "max_abs_vs_fresh": 0.0
+    }
+  ],
+  "recorded_games_summary": {
+    "type": {
+      "max_abs": 4.76837158203125e-07,
+      "mean_abs_sum": 2.0459475409653452e-05,
+      "kl_max": 4.0611368449100075e-14,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "recipients": {
+      "max_abs": 1.430511474609375e-06,
+      "mean_abs_sum": 4.7532258749876565e-05,
+      "kl_max": 1.0239704537194915e-12,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "target": {
+      "max_abs": 2.384185791015625e-06,
+      "mean_abs_sum": 6.770215587227744e-05,
+      "kl_max": 5.935251240913419e-13,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "facing": {
+      "max_abs": 9.5367431640625e-07,
+      "mean_abs_sum": 4.445202648639679e-05,
+      "kl_max": 1.0761392881034774e-13,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "radius": {
+      "max_abs": 7.152557373046875e-07,
+      "mean_abs_sum": 2.985421035970961e-05,
+      "kl_max": 1.016113472604614e-13,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "options": {
+      "max_abs": 1.430511474609375e-06,
+      "mean_abs_sum": 5.658566951751711e-05,
+      "kl_max": 4.048842341840549e-14,
+      "disagree": 0.0,
+      "n": 303
+    },
+    "location": {
+      "max_abs": 1.430511474609375e-06,
+      "mean_abs_sum": 4.319113682133505e-05,
+      "kl_max": 9.355111800329641e-14,
+      "disagree": 0.0,
+      "n": 303
+    }
+  },
+  "sweep": [
+    {
+      "H": 4,
+      "window_tokens": 6,
+      "stream_ms": 3.4112908840179443,
+      "stream_sd": 0.033547766506671906,
+      "recompute_ms": 2.8989193439483643,
+      "recompute_sd": 0.02471180260181427,
+      "stream_cache_bytes": 3072,
+      "stream_cache_tokens": 6,
+      "stream_peak_process_rss_bytes": 1327038464,
+      "recompute_peak_process_rss_bytes": 1327042560,
+      "stream_cuda_baseline_allocated_bytes": 11188224,
+      "stream_cuda_peak_allocated_bytes": 11204608,
+      "stream_cuda_peak_extra_allocated_bytes": 16384,
+      "stream_cuda_baseline_reserved_bytes": 52428800,
+      "stream_cuda_peak_reserved_bytes": 52428800,
+      "recompute_cuda_baseline_allocated_bytes": 11183104,
+      "recompute_cuda_peak_allocated_bytes": 11216384,
+      "recompute_cuda_peak_extra_allocated_bytes": 33280,
+      "recompute_cuda_baseline_reserved_bytes": 25165824,
+      "recompute_cuda_peak_reserved_bytes": 25165824
+    },
+    {
+      "H": 8,
+      "window_tokens": 18,
+      "stream_ms": 3.5304698944091797,
+      "stream_sd": 0.07654954493045807,
+      "recompute_ms": 2.8687002658843994,
+      "recompute_sd": 0.09422555565834045,
+      "stream_cache_bytes": 9728,
+      "stream_cache_tokens": 19,
+      "stream_peak_process_rss_bytes": 1327042560,
+      "recompute_peak_process_rss_bytes": 1327042560,
+      "stream_cuda_baseline_allocated_bytes": 11202048,
+      "stream_cuda_peak_allocated_bytes": 11226624,
+      "stream_cuda_peak_extra_allocated_bytes": 24576,
+      "stream_cuda_baseline_reserved_bytes": 27262976,
+      "stream_cuda_peak_reserved_bytes": 27262976,
+      "recompute_cuda_baseline_allocated_bytes": 11190784,
+      "recompute_cuda_peak_allocated_bytes": 11254784,
+      "recompute_cuda_peak_extra_allocated_bytes": 64000,
+      "recompute_cuda_baseline_reserved_bytes": 25165824,
+      "recompute_cuda_peak_reserved_bytes": 25165824
+    },
+    {
+      "H": 16,
+      "window_tokens": 35,
+      "stream_ms": 3.419809579849243,
+      "stream_sd": 0.015438126400113106,
+      "recompute_ms": 2.958097219467163,
+      "recompute_sd": 0.05552254244685173,
+      "stream_cache_bytes": 18944,
+      "stream_cache_tokens": 37,
+      "stream_peak_process_rss_bytes": 1327042560,
+      "recompute_peak_process_rss_bytes": 1327042560,
+      "stream_cuda_baseline_allocated_bytes": 11223040,
+      "stream_cuda_peak_allocated_bytes": 11257856,
+      "stream_cuda_peak_extra_allocated_bytes": 34816,
+      "stream_cuda_baseline_reserved_bytes": 27262976,
+      "stream_cuda_peak_reserved_bytes": 27262976,
+      "recompute_cuda_baseline_allocated_bytes": 11201536,
+      "recompute_cuda_peak_allocated_bytes": 11316224,
+      "recompute_cuda_peak_extra_allocated_bytes": 114688,
+      "recompute_cuda_baseline_reserved_bytes": 25165824,
+      "recompute_cuda_peak_reserved_bytes": 25165824
+    },
+    {
+      "H": 32,
+      "window_tokens": 63,
+      "stream_ms": 3.555086851119995,
+      "stream_sd": 0.09348680824041367,
+      "recompute_ms": 3.000760316848755,
+      "recompute_sd": 0.047647345811128616,
+      "stream_cache_bytes": 32256,
+      "stream_cache_tokens": 63,
+      "stream_peak_process_rss_bytes": 1327042560,
+      "recompute_peak_process_rss_bytes": 1327042560,
+      "stream_cuda_baseline_allocated_bytes": 11260416,
+      "stream_cuda_peak_allocated_bytes": 11328512,
+      "stream_cuda_peak_extra_allocated_bytes": 68096,
+      "stream_cuda_baseline_reserved_bytes": 27262976,
+      "stream_cuda_peak_reserved_bytes": 27262976,
+      "recompute_cuda_baseline_allocated_bytes": 11226624,
+      "recompute_cuda_peak_allocated_bytes": 11523584,
+      "recompute_cuda_peak_extra_allocated_bytes": 296960,
+      "recompute_cuda_baseline_reserved_bytes": 25165824,
+      "recompute_cuda_peak_reserved_bytes": 25165824
+    }
+  ]
+}
