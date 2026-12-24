@@ -29,10 +29,11 @@
 
 | Item | Link |
 | --- | --- |
-| GitHub branch | [team-c/consolidated](https://github.com/Na00s/hpml/tree/team-c/consolidated) |
+| Submission repository (private) | https://github.com/Devang-Shah-49/bar-inference |
+| Original research repository | [Na00s/hpml, Team C branch](https://github.com/Na00s/hpml/tree/team-c/consolidated) (private, owned by our mentor) |
 | Public experiment dashboard | [BAR Inference Experiments](https://forge.coreweave.com/wandb/devang16-cu/bar-policy-inference?nw=72f4f149e2z) |
-| Final report | `deliverables/Team26_HPML_Final_Report.pdf` |
-| Final presentation | `deliverables/Team26_HPML_Final_Presentation.pptx` |
+| Final report | [hpml_report_Team26.pdf](deliverables/hpml_report_Team26.pdf) |
+| Final presentation | [HPML_Final_Project_Team26.pptx](deliverables/HPML_Final_Project_Team26.pptx) |
 
 The report and presentation in `deliverables/` are the same files uploaded to CourseWorks.
 
@@ -135,8 +136,8 @@ C00 covers Faynt; C01 establishes the BAR baseline; C02 checks parity; C03 adds 
 ### 6.1 Environment
 
 ```bash
-git clone --branch team-c/consolidated https://github.com/Na00s/hpml.git
-cd hpml
+git clone --branch main https://github.com/Devang-Shah-49/bar-inference.git
+cd bar-inference
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -256,8 +257,8 @@ Released under the [MIT License](LICENSE). See [NOTICE.md](NOTICE.md) for upstre
   author = {Shah, Devang and Zengin, Hasan Berk and Shin, Jeeho and Dorchen, Keir},
   year   = {2026},
   note   = {HPML Fall 2026 Final Project, Columbia University},
-  url    = {https://github.com/Na00s/hpml/tree/team-c/consolidated}
+  url    = {https://github.com/Devang-Shah-49/bar-inference/tree/main}
 }
 ```
 
-**Contact:** [Open a GitHub issue](https://github.com/Na00s/hpml/issues).
+**Contact:** [Open a GitHub issue](https://github.com/Devang-Shah-49/bar-inference/issues).
